@@ -7,4 +7,4 @@ There are several advantages of this type of testing:
 
 Tests such as these should be included in a clearly named directory in your App's root directory. This directory should include a README.md file clearly stating the intent of the tests, and any necessary instructions on how to run them.
 
-Comments should be provided in code (as they are in these tests) to describe the tests and their execution.
+Comments should be provided in code to describe the tests and how they are to be executed.
