@@ -28,7 +28,9 @@ Being able to read a concise sentence on what an endpoint does is clearer than h
 |@ApiModel|value,description|
 |@ApiModelProperty|value|
 
-The following code two code snippets from the Best Practices Sample App demonstrate a few of these:
+The following code two code snippets from the Best Practices Sample App demonstrate a few of these
+
+### Operation Annotations
 
 ```java
 @ApiOperation(
@@ -45,6 +47,8 @@ public Person putTeacher(
 );
 ```
 
+### Model Annotations
+
 ```java
 @ApiModel(value="Person", description="Defines a person by name and age")
 public class Person {
@@ -59,15 +63,16 @@ public class Person {
 
 The annotation above result in the Swagger UI operation shown below:
 
+### Documented Swagger UI Operation
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/swagger_notes.png" width="600">
-
-## Include Parameter Annotations
-
-The ```@ApiParam``` annotation lets you annotate parameters intended to be used by an operation.
 
 ## Use Models
 
 Swagger can use POJOs to provide example JSON for input and output parameters. If your method returns a POJO (Plain Old Java Object), Swagger will use that POJO's class to generate a model for it, and that Model will appear in the Swagger UI. End users of your App's REST API will benefit from being able to see these models.
+
+The two code snippets above, [Operation Annotations](#operation-annotations) and [Model Annotations](#model-annotations), indicate that the ```putTeacher``` operation uses the Person model, and then adds documentation and examples to that model.
+
+As a result, the 
 
 ### Overriding Message Bodies
 
