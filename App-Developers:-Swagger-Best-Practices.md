@@ -12,11 +12,27 @@ public class DiffusionResource {
 }
 ```
 
-## Use Implementation Notes for more complex Operations
+## Use Descriptive Fields in your Swagger Annotations
 
-## Document Parameters
+Being able to read a concise sentence on what an endpoint does is clearer than having to guess from its name or title. Swagger includes the option of using Markdown syntax enhance the appearance of your documentation, which lets you use code snippets, text formatting, and HTTP links. There are several fields in Swagger's annotations that will appear prominently in the Swagger UI:
+
+|Tag|Descriptive Fields|
+|---|---|
+|@ApiOperation|value,notes|
+|@ApiParam|value|
+|@ApiResponse|message|
+|@ApiModel|value,description|
+|@ApiModelProperty|value|
+
+You should familiarize yourself with these fields in our sample apps, and note how they appear in the Swagger UI.
+
+## Include Parameter Annotations
+
+The ```@ApiParam``` annotation lets you annotate parameters intended to be used by an operation.
 
 ## Use Models
+
+Swagger can use POJOs to provide example JSON for input and output parameters. If your method returns a POJO (Plain Old Java Object), Swagger will use that POJO's class to generate a model for it, and that Model will appear in the Swagger UI. End users of your App's REST API will benefit from being able to see these models.
 
 ### Overriding Message Bodies
 
@@ -71,6 +87,10 @@ public Response diffuseWithOptions(@ApiParam(value = "Diffusion Parameters", req
 }
 ```
 
-## Where possible, include default Parameter example values that always allow an Operation to execute
+## Include sensible default Parameter example values
 
-For some 
+Swagger allows you to provide examples for fields inside your models using the ```example``` field in the ```@ApiModelProperty``` annotation. If possible, make these examples such that they will always be valid (the operation will always execute with them, regardless of the conditions). If you cannot ensure the validity of an example value, use one that a user can reasonably expect to see, and note the requirements in the ```value``` field of the ```ApiModelProperty``` annotation.
+
+You can also limit the expected values to an explicit set by using the ```allowableValues``` field of the ```@ApiModelProperty``` annotation. Note that this will only be enforced by the Swagger UI, and your code must still account for all possible values.
+
+
