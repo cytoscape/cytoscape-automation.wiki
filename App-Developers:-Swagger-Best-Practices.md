@@ -2,15 +2,19 @@
 
 Apps should be given a single, correctly formatted Swagger tag, starting with the ```App: ``` prefix, and containing the App's unique name. This helps keep Apps grouped together in the Swagger UI and makes specific App operations easier to find.
 
-A Java snippet from the Diffusion App illustrates:
+A Java snippet from the Best Practices Sample App illustrates:
 
 ```java
-@Api(tags = {"Apps: Diffusion"})
-@Path("/diffusion/v1/")
-public class DiffusionResource {
+@Api(tags="Apps: Best Practices")
+@Path("/cyrestbestpractices/v1/classroom/")
+public interface ClassroomResource {
    ...
 }
 ```
+
+The operations for the App can then be found under the 'Apps: Best Practices' heading, as shown in the Swagger UI below:
+
+<img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/swagger_tag_conventions.png" width="600">
 
 ## Use Descriptive Fields in your Swagger Annotations
 
@@ -24,7 +28,38 @@ Being able to read a concise sentence on what an endpoint does is clearer than h
 |@ApiModel|value,description|
 |@ApiModelProperty|value|
 
-You should familiarize yourself with these fields in our sample apps, and note how they appear in the Swagger UI.
+The following code two code snippets from the Best Practices Sample App demonstrate a few of these:
+
+```java
+@ApiOperation(
+    value = "Replace the teacher",
+    notes = "Replaces the classes teacher.\n\nYou can use this to 'edit' the teacher's information by replacing their entire record with a newer one.", 
+    response=Person.class)
+@Path("teacher")
+@PUT
+@Produces(MediaType.APPLICATION_JSON)
+@Consumes(MediaType.APPLICATION_JSON)
+public Person putTeacher(
+    @ApiParam(value = "The new teacher data", required = true)
+    Person teacher 
+);
+```
+
+```java
+@ApiModel(value="Person", description="Defines a person by name and age")
+public class Person {
+    @ApiModelProperty(value = "The persons's first name", example="Jeff")
+    public String firstName;
+    @ApiModelProperty(value = "The persons's last name", example="Winger")
+    public String lastName;
+    @ApiModelProperty(value = "The persons's age at the start of the semester", example="42")
+    public int age;
+}
+```
+
+The annotation above result in the Swagger UI operation shown below:
+
+<img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/swagger_notes.png" width="600">
 
 ## Include Parameter Annotations
 
