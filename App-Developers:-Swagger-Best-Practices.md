@@ -28,7 +28,9 @@ Being able to read a concise sentence on what an endpoint does is clearer than h
 |@ApiModel|value,description|
 |@ApiModelProperty|value|
 
-The following code two code snippets from the Best Practices Sample App demonstrate a few of these:
+The following code two code snippets from the Best Practices Sample App demonstrate a few of these
+
+### Operation Annotations
 
 ```java
 @ApiOperation(
@@ -45,6 +47,8 @@ public Person putTeacher(
 );
 ```
 
+### Model Annotations
+
 ```java
 @ApiModel(value="Person", description="Defines a person by name and age")
 public class Person {
@@ -59,23 +63,28 @@ public class Person {
 
 The annotation above result in the Swagger UI operation shown below:
 
+### Documented Swagger UI Operation
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/swagger_notes.png" width="600">
-
-## Include Parameter Annotations
-
-The ```@ApiParam``` annotation lets you annotate parameters intended to be used by an operation.
 
 ## Use Models
 
 Swagger can use POJOs to provide example JSON for input and output parameters. If your method returns a POJO (Plain Old Java Object), Swagger will use that POJO's class to generate a model for it, and that Model will appear in the Swagger UI. End users of your App's REST API will benefit from being able to see these models.
 
-### Overriding Message Bodies
+The two code snippets above, [Operation Annotations](#operation-annotations) and [Model Annotations](#model-annotations), indicate that the ```putTeacher``` operation uses the Person model, and then adds documentation and examples to that model.
+
+As a result, the [Documented Swagger UI Operation](#documented-swagger-ui-operation) includes descriptions of the input and output, as well as common example values.
+
+## Include sensible default Parameter example values
+
+Swagger allows you to provide examples for fields inside your models using the ```example``` field in the ```@ApiModelProperty``` annotation. If possible, make these examples such that they will always be valid (the operation will always execute with them, regardless of the conditions). If you cannot ensure the validity of an example value, use one that a user can reasonably expect to see, and note the requirements in the ```value``` field of the ```ApiModelProperty``` annotation.
+
+You can also limit the expected values to an explicit set by using the ```allowableValues``` field of the ```@ApiModelProperty``` annotation. Note that this will only be enforced by the Swagger UI, and your code must still account for all possible values.
+
+## Use ```@ApiImplicitParams``` when Parameters cannot be Models 
 
 It is possible to manually query the InputStream of the message body in JAX-RS instead of relying on Models. This can provide more advanced logic and efficient execution, but also makes it impossible for Swagger to introspect models for your input.
 
-In cases such as these, it is advised to use the ```@ApiImplicitParam``` field of the ```@ApiOperation``` annotation to explicitly provide a model.
-
-A Java snippet from CyREST illustrates this:
+A Java snippet from CyREST demonstrates this:
 
 ```java
 @POST
@@ -99,11 +108,11 @@ public Response createColumn(
 }
 ```
 
-### Overriding Responses
+In cases such as these, it is advised to use the ```@ApiImplicitParam``` field of the ```@ApiOperation``` annotation to explicitly provide a model, as the above snippet demonstrates.
+
+## Use ```@ApiOperation(response)``` when a Response can't be a Model
 
 It is possible to manually construct Response objects in JAX-RS instead of relying on Models. This can provide more advanced logic to your responses, but also makes it impossible for Swagger to introspect models for your output.
-
-In cases such as these, it is advised to use the ```response``` field of the ```@ApiOperation``` annotation to explicitly provide a model.
 
 A Java snippet from Diffusion illustrates this:
 
@@ -122,10 +131,6 @@ public Response diffuseWithOptions(@ApiParam(value = "Diffusion Parameters", req
 }
 ```
 
-## Include sensible default Parameter example values
-
-Swagger allows you to provide examples for fields inside your models using the ```example``` field in the ```@ApiModelProperty``` annotation. If possible, make these examples such that they will always be valid (the operation will always execute with them, regardless of the conditions). If you cannot ensure the validity of an example value, use one that a user can reasonably expect to see, and note the requirements in the ```value``` field of the ```ApiModelProperty``` annotation.
-
-You can also limit the expected values to an explicit set by using the ```allowableValues``` field of the ```@ApiModelProperty``` annotation. Note that this will only be enforced by the Swagger UI, and your code must still account for all possible values.
+In cases such as these, it is advised to use the ```response``` field of the ```@ApiOperation``` annotation to explicitly provide a model, as the above snippet demonstrates.
 
 
