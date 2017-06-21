@@ -29,7 +29,7 @@ The primary functionality of the Diffusion App is accessed through the ```Diffus
 
 We chose to automate the functionality of selecting either the ```Diffuse-->Selected Nodes``` or ```Diffuse-->Selected Nodes with Options``` menu items. These would add useful data to the graph, and their results could be passed on to the caller for further analysis in R or Python, going beyond the functionality offered by the output panel.
 
-### Choosing an Automation Method
+### Exploring Existing Operations
 
 The original implementation of Diffusion exposed two TaskFactory implementations to perform our two operations: ```DiffuseSelectedTask.java``` and ```DiffuseSelectedWithOptionsTask```. The App author had implemented these with ```Tunable``` annotations, making them relatively simple to add as Commands. By registering them as Commands, we were able to quickly add them to CyREST Command API, as demonstrated in the code snippet below:
 
@@ -52,17 +52,49 @@ wOptsProps.setProperty(COMMAND_DESCRIPTION, "Execute Diffusion with Options");
 
 This made our endpoint available, and accessible via the ```GET /v1/commands/diffusion/diffuse``` and ```GET /v1/commands/diffusion/diffuse_advanced``` paths.
 
-However, the documentation this exposed to users was less informative than we wanted, as is illustrated in the Swagger UI shown below:
+### Improving Input and Output
+
+One limiting aspect of the previous implementation was that ```DiffuseSelectedTask``` and ```DiffuseSelectedWithOptionsTask``` offered no feedback to the Command Line or REST caller. The data produced by the each operation was saved to columns in the node table. To improve this, ```DiffuseSelectedTask``` was expanded to store the names of the new columns, and return them via the ```getResults(Class)``` method of the ```ObservableTask``` interface.
+
+```java
+@Override
+public <R> R getResults(Class<? extends R> type) {
+    if (type.equals(String.class))
+    {
+        return (R)(diffusionResultColumns != null ? "Created result columns: ("+diffusionResultColumns.heatColumn+"),("+diffusionResultColumns.rankColumn+")" : "No result columns available");
+    }
+    else if (type.isAssignableFrom(DiffusionResultColumns.class)){
+        return (R) diffusionResultColumns;
+    }
+    return null;
+}
+```
+
+Take note that ```DiffusionResultColumns``` is a very basic POJO. This was a deliberate choice; structuring the object this way would allow us some options if we chose to use JAX-RS later on.
+
+### Improving the User Experience
+
+Exposing our TaskFactories as commands and offering usable feedback for users was a definite improvement, however, the documentation exposed to users was less informative than we wanted. The state of the documentation at this point is illustrated in the Swagger UI shown below:
 
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_command_swagger.png">
 
-The decision was then made to make a wrapper for both TaskFactories annotated with JAX-RS and Swagger. This wrapper and its supporting classes were created in the new ```org.cytoscape.diffusion.rest``` package. The ```DiffusionResource``` class provided the JAX-RS resource, ```DiffusionTaskObserver``` helped observe the execution of the existing tasks, and ```DiffusionParameters``` and ```DiffusionResultColumns``` provided models for input parameters and output data.
+The decision was then made to make a wrapper for both TaskFactories annotated with JAX-RS and Swagger. This would allow us to provide documentation via Swagger, and to better structure the input and the output. This wrapper and its supporting classes were created in the new ```org.cytoscape.diffusion.rest``` package. The ```DiffusionResource``` class provided the JAX-RS resource, ```DiffusionTaskObserver``` helped observe the execution of the existing tasks, and ```DiffusionParameters``` and the previously mentioned ```DiffusionResultColumns``` provided models for input parameters and output data.
+
+<img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_swagger.png">
 
 ### Adding Necessary Dependencies
 
+We needed to add several dependencies 
+
+
+
+
+
 ### Improving Documentation via Swagger
 
-### Improving Input and Output via Models
+The ```DiffusionResource``` class contains many Swagger annotations, which allow us 
+
+
 
 
  
