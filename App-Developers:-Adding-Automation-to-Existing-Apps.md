@@ -13,3 +13,12 @@ The end result is automation that falls into three categories:
    * The App is the most desirable kind of App for automation. Its code can be updated to add JAX-RS and Swagger Annotations, or to register TaskFactory instances as Commands. This gives ownership of the automation operations directly to the App developers. 
 
 As we previously mentioned, there are many decisions to be made when considering the route we will take to adding automation to an app, and these will all be dependent on the unique situation that each app presents. To illustrate some of this process, we offer a case study of how automation was added to the Diffusion App. 
+
+## App Automation Case Study: Diffusion
+
+The [Diffusion App](http://apps.cytoscape.org/apps/diffusion) allows users of Cytoscape to interact with the Diffusion service to analyze networks. The current code for this app resides in [this GitHub repository](https://github.com/idekerlab/Diffusion).
+
+For the purpose of studying how automation is added, we will use two snapshots of the repository, which be can referenced if necessary with the following links:
+
+* [Before Automation](https://github.com/idekerlab/Diffusion/tree/98f96958c52be05154d5bbd2c1cd0e1f157f509c)
+* [After Automation](https://github.com/idekerlab/Diffusion/tree/0ec3cef81b8c0f0f6b271cbdc278620fe5ed31fa)
