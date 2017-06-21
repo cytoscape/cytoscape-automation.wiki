@@ -80,11 +80,9 @@ Exposing our TaskFactories as commands and offering usable feedback for users wa
 
 The decision was then made to make a wrapper for both TaskFactories annotated with JAX-RS and Swagger. This would allow us to provide documentation via Swagger, and to better structure the input and the output. This wrapper and its supporting classes were created in the new ```org.cytoscape.diffusion.rest``` package. The ```DiffusionResource``` class provided the JAX-RS resource, ```DiffusionTaskObserver``` helped observe the execution of the existing tasks, and ```DiffusionParameters``` and the previously mentioned ```DiffusionResultColumns``` provided models for input parameters and output data.
 
+The results of these changes were a set of REST operations that had well defined and documented functionality, parameters, and output. The Swagger UI for one of those operations is included below.
+
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_swagger.png">
-
-### Adding Necessary Dependencies
-
-We needed to add several dependencies 
 
 
 
