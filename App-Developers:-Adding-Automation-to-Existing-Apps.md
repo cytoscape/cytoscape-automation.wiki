@@ -87,12 +87,4 @@ The results of these changes were a set of REST operations that had well defined
 
 
 
-
-### Improving Documentation via Swagger
-
-The ```DiffusionResource``` class contains many Swagger annotations, which allow us 
-
-
-
-
  
