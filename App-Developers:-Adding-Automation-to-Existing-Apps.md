@@ -80,6 +80,73 @@ Exposing our TaskFactories as commands and offering usable feedback for users wa
 
 The decision was then made to make a wrapper for both TaskFactories annotated with JAX-RS and Swagger. This would allow us to provide documentation via Swagger, and to better structure the input and the output. This wrapper and its supporting classes were created in the new ```org.cytoscape.diffusion.rest``` package. The ```DiffusionResource``` class provided the JAX-RS resource, ```DiffusionTaskObserver``` helped observe the execution of the existing tasks, and ```DiffusionParameters``` and the previously mentioned ```DiffusionResultColumns``` provided models for input parameters and output data.
 
+The code snippet below shows the method responsible for most of the functionality of ```DiffusionResource```:
+
+```java
+@POST
+@Produces("application/json")
+@Consumes("application/json")
+@Path("{networkSUID}/views/{networkViewSUID}/diffuse_with_options")
+@ApiOperation(value = "Execute Diffusion Analysis on a Specific Network View with Options",
+	notes = GENERIC_SWAGGER_NOTES, //These notes are repeated throughout our Swagger, so are defined in a static variable.
+	response = DiffusionAppResponse.class)
+	@ApiResponses(value = { 
+			@ApiResponse(code = 404, message = "Network does not exist", response = CIResponse.class)
+	})
+public Response diffuseWithOptions(
+@ApiParam(value="Network SUID (see GET /v1/networks)") @PathParam("networkSUID") long networkSUID, @ApiParam(value="Network View SUID (see GET /v1/networks/{networkId}/views)") @PathParam("networkViewSUID") long networkViewSUID, 
+@ApiParam(value = "Diffusion Parameters", required = true) DiffusionParameters diffusionParameters) {
+
+	... // Find the current CyNetworkView
+
+	DiffusionTaskObserver taskObserver = new DiffusionTaskObserver(this, "diffuse_with_options", TASK_EXECUTION_ERROR_CODE);
+		
+	... // Create the tunableMap passed to the TaskManager
+
+	TaskIterator taskIterator = diffusionWithOptionsTaskFactory.createTaskIterator(cyNetworkView);
+	taskManager.setExecutionContext(tunableMap);
+	taskManager.execute(taskIterator, taskObserver);
+	return Response.status(taskObserver.response.errors.size() == 0 ? Response.Status.OK : Response.Status.INTERNAL_SERVER_ERROR)
+		.type(MediaType.APPLICATION_JSON)
+		.entity(taskObserver.response).build();
+}
+```
+
+The entire method creates data to pass to the TaskFactory tunables and then returns the generated results. Two areas worth examining in this implementation are how we defined the Input and Output Models.
+
+#### Input Model
+
+From the above code, ```java @ApiParam(value = "Diffusion Parameters", required = true) DiffusionParameters diffusionParameters``` defines the input model as DiffusionParameters.
+
+The code snippet below is from the DiffusionParameters class, and demonstrates all the annotations that build the Swagger documentation for the input model:
+
+```java
+@ApiModel(value="Diffusion Parameters", description="Parameters for Diffusion analysis")
+public class DiffusionParameters {
+	@ApiModelProperty(value = "A node column name intended to override the default table column 'diffusion_input'. This represents the query vector and corresponds to h in the diffusion equation.", example=DiffuseSelectedTask.DIFFUSION_INPUT_COL_NAME)
+	public String heatColumnName;
+	@ApiModelProperty(value = "The extent of spread over the network. This corresponds to t in the diffusion equation.", example="0.1")
+	public Double time;
+}
+```
+
+#### Output Model
+
+Similarly to how DiffusionParameters defines the json, the taskObserver.response field is a CIResponse object, which in turn contains a ```DiffusionResultColumns``` object in the data field. The CIResponse object is defined elsewhere in the CI API, but we define the ```DiffusionResultColumns``` model in the code snippet below:
+
+```java
+@ApiModel(value="Diffusion Result Columns")
+public class DiffusionResultColumns {
+	
+	@ApiModelProperty(value = "The node column containing the result of the diffusion process, corresponding to d in the diffusion equation.", required=true, example="diffusion_output_heat")
+	public String heatColumn;
+	@ApiModelProperty(value = "The node column containing rank according to output heat. This column is recommended for analysis, as it is very robust to parameter choice.", required=true, example="diffusion_output_rank")
+	public String rankColumn;
+}
+```
+
+There are other supporting classes methods in the ```org.cytoscape.diffusion.internal.rest``` package which can be examined in more detail outside of this tutorial. 
+
 The results of these changes were a set of REST operations that had well defined and documented functionality, parameters, and output. The Swagger UI for one of those operations is included below.
 
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_swagger.png">
