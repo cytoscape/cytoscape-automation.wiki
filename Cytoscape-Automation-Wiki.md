@@ -1,3 +1,5 @@
-# Scripters
+This wiki contains supporting documentation for Cytoscape Automation scripters and developers.
 
-# App Developers
+## Scripters
+
+## App Developers
