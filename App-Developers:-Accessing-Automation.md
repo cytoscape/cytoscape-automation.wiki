@@ -1,5 +1,3 @@
-# Accessing Automation
-
 There are a number of methods to access the automation operations you've added to your App. The following requirements are necessary for any of these methods:
 
 Execution requirements:
