@@ -31,7 +31,11 @@ We chose to automate the functionality of selecting either the ```Diffuse-->Sele
 
 ### Exploring Existing Operations
 
-The original implementation of Diffusion exposed two TaskFactory implementations to perform our two operations: ```DiffuseSelectedTask.java``` and ```DiffuseSelectedWithOptionsTask```. The App author had implemented these with ```Tunable``` annotations, making them relatively simple to add as Commands. By registering them as Commands, we were able to quickly add them to CyREST Command API, as demonstrated in the code snippet below:
+The original implementation of Diffusion exposed two TaskFactory implementations to perform our two operations: ```DiffuseSelectedTask.java``` and ```DiffuseSelectedWithOptionsTask```. The App author had implemented these with ```Tunable``` annotations, making them relatively simple to add as Commands. 
+
+### Adding Commands
+
+We registered our two TaskFactories as Commands, adding them to CyREST Command API, as demonstrated in the code snippet below:
 
 ```java
 ...
@@ -51,6 +55,8 @@ wOptsProps.setProperty(COMMAND_DESCRIPTION, "Execute Diffusion with Options");
 ```
 
 This made our endpoint available, and accessible via the ```GET /v1/commands/diffusion/diffuse``` and ```GET /v1/commands/diffusion/diffuse_advanced``` paths.
+
+For a more detailed explanation of adding automation with TaskFactories see the [TaskFactory Sample App](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-taskfactory-sample).
 
 ### Improving Input and Output
 
@@ -113,6 +119,8 @@ public Response diffuseWithOptions(
 ```
 
 The entire method creates data to pass to the TaskFactory tunables and then returns the generated results. Two areas worth examining in this implementation are how we defined the Input and Output Models.
+
+For a more detailed explanation of adding automation with JAX-RS and Swagger see the [CyREST Basic](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-basic-sample) and [CyREST Best Practices](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-best-practices-sample) Sample Apps.
 
 #### Input Model
 
