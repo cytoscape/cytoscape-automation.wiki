@@ -9,3 +9,47 @@ The paths you choose for your resources should be unique in the CyREST API; a pa
 ### Versioning
 
 Since REST APIs may change in future implementations, it is good practice to ensure that future versions of your REST resources can co-exist with the resources you've implemented in the present day. A best practice for ensuring this is to include a version number in your resource (v1 for example). This way, you can add new resources under a new version (v2 for example) and still use the same path elements without breaking existing API contracts (a resource v2/classroom/teacher can change its functionality without impacting v1/classroom/teacher).
+
+## Data Models
+
+### CIResponse
+
+The CIResponse is a standard data model that is used in multiple Cytoscape Cyber Infrastructure services. The model follows the format below:
+
+```json
+{
+  "data": ...,
+  "errors": [
+    {
+	"status": 0,
+	"type": "string",
+	"message": "string",
+	"link": "string"
+    }
+  ]
+}
+```
+
+The ```data``` field must always contain valid JSON, whether null or not.
+
+Successful responses will contain an empty list of errors.
+
+If errors contains entries, the data field should be ignored, and the query should be treated as failed.
+
+#### Errors
+
+If errors are produced, the error entries should satisfy the following structure and requirements:
+
+```json
+{
+  "status": 500,
+  "type": “urn:cytoscape:ci:{service}:{service version}:{resource}:errors:{error #}”,
+  "message": "The thing with the thing broke",
+  "link": "/logresource",
+}
+```
+
+* ```status``` is an HTTP status code.
+* ```type``` is a unique, machine-readable URN, structured to indicate the service of the originating error as well as the resource name and a resource specific code. For example, the Cytoscape Diffusion app returns ‘urn:cytoscape:ci:diffusion-app:v1:diffuse:errors:1’ in this field if a network isn’t found while calling a resource the developer has labelled ‘diffuse’. Note that error# can be any alphanumeric value.
+* ```message``` is a short human readable message indicating what broke.
+* ```link``` is a link to a log resource, possibly with filters, that can offer more insight into the nature of the error.
