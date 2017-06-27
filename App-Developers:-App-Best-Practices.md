@@ -43,7 +43,7 @@ If errors are produced, the error entries should satisfy the following structure
 ```json
 {
   "status": 500,
-  "type": “urn:cytoscape:ci:{service}:{service version}:{resource}:errors:{error #}”,
+  "type": “urn:cytoscape:ci:(service):(service version):(resource):errors:(error #)”,
   "message": "The thing with the thing broke",
   "link": "/logresource",
 }
