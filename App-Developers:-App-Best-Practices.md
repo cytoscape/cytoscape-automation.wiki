@@ -16,7 +16,7 @@ Since REST APIs may change in future implementations, it is good practice to ens
 
 The CIResponse is a standard data model that is used in multiple Cytoscape Cyber Infrastructure services. The model follows the format below:
 
-```json
+```
 {
   "data": ...,
   "errors": [
@@ -40,7 +40,7 @@ If errors contains entries, the data field should be ignored, and the query shou
 
 If errors are produced, the error entries should satisfy the following structure and requirements:
 
-```json
+```
 {
   "status": 500,
   "type": “urn:cytoscape:ci:(service):(service version):(resource):errors:(error #)”,
