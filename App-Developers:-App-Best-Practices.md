@@ -60,4 +60,4 @@ The [Diffusion App](https://github.com/idekerlab/diffusion) makes extensive use 
 
 ## Error Handling
 
-All App automation operations should return meaningful, human interpretable errors when they fail. Returning a stack trace, or worse, returning a generic 500 error with no information at all, should be avoided at all costs. The [CIResponse]() model was designed to coherently report errors, and the use of that model is strongly encouraged.
+All App automation operations should return meaningful, human interpretable errors when they fail. Returning a stack trace, or worse, returning a generic 500 error with no information at all, should be avoided at all costs. The [CIResponse](#ciresponse) model was designed to coherently report errors, and the use of that model is strongly encouraged.
