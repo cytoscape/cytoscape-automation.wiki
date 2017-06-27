@@ -9,6 +9,8 @@ Tests such as these should be included in a clearly named directory in your App'
 
 Comments should be provided in code to describe the tests and how they are to be executed.
 
+### Examples
+
 Examples of Integration Testing can be found in some of our Sample Apps:
 
 * [CyREST Basic Sample App](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-basic-sample/python_tests)
