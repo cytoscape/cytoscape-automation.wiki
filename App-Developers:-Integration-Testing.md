@@ -5,7 +5,7 @@ There are several advantages of this type of testing:
 * It encourages the App writer to view their application from the viewpoint of a likely user (the R/Python/javascript programmer)
 * It can involve code written by App users. Bug reporters can be encouraged to share code that replicates failure conditions, which can later be included as test cases.
 
-Tests such as these should be included in a clearly named directory in your App's root directory. This directory should include a README.md file clearly stating the intent of the tests, and any necessary instructions on how to run them.
+Tests such as these should be included in a clearly named directory in your App's root directory, and shared in a public repository, such as GitHub. This directory should include a README.md file clearly stating the intent of the tests, and any necessary instructions on how to run them.
 
 Comments should be provided in code to describe the tests and how they are to be executed.
 
