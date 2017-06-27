@@ -53,3 +53,11 @@ If errors are produced, the error entries should satisfy the following structure
 * ```type``` is a unique, machine-readable URN, structured to indicate the service of the originating error as well as the resource name and a resource specific code. For example, the Cytoscape Diffusion app returns ‘urn:cytoscape:ci:diffusion-app:v1:diffuse:errors:1’ in this field if a network isn’t found while calling a resource the developer has labelled ‘diffuse’. Note that error# can be any alphanumeric value.
 * ```message``` is a short human readable message indicating what broke.
 * ```link``` is a link to a log resource, possibly with filters, that can offer more insight into the nature of the error.
+
+#### Example App
+
+The [Diffusion App](https://github.com/idekerlab/diffusion) makes extensive use of the CIResponse and CIError models to deliver data and report errors.
+
+## Error Handling
+
+All App automation operations should return meaningful, human interpretable errors when they fail. Returning a stack trace, or worse, returning a generic 500 error with no information at all, should be avoided at all costs. The [CIResponse]() model was designed to coherently report errors, and the use of that model is strongly encouraged.
