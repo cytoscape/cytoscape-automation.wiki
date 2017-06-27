@@ -8,3 +8,9 @@ There are several advantages of this type of testing:
 Tests such as these should be included in a clearly named directory in your App's root directory. This directory should include a README.md file clearly stating the intent of the tests, and any necessary instructions on how to run them.
 
 Comments should be provided in code to describe the tests and how they are to be executed.
+
+Examples of Integration Testing can be found in some of our Sample Apps:
+
+* [CyREST Basic Sample App](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-basic-sample/python_tests)
+* [CyREST Best Practices Sample App](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-best-practices-sample/python_tests)
+* [TaskFactory Sample](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-taskfactory-sample/python_tests)
