@@ -1,8 +1,16 @@
-Apps developed using the [Cytoscape App Ladder](http://wiki.cytoscape.org/Cytoscape_3/AppDeveloper/Cytoscape_App_Ladder) or other paths add functionality to the Cytoscape GUI. App developers can enable apps for use in scripting and external programming environments, and the particular approach depends on how the app code is structured. 
+Apps developed using the [Cytoscape App Ladder](http://wiki.cytoscape.org/Cytoscape_3/AppDeveloper/Cytoscape_App_Ladder) or other paths add functionality to the Cytoscape GUI. App developers can enable apps for use in scripting and external programming environments, and the best approach depends on how the app code is structured and the intended user community.
 
-This page describes approaches and the ease or difficulties involved.
+This page describes trade-offs involving app code structure, target community and effort involved in enabling automation in an app.
 
-With the wide variety of approaches available for adding functionality to Cytoscape through apps, the process of adding automation can involve many decisions. We have organized some of the major ones into the chart below. 
+The main choices focus on whether the app will expose Cytoscape Commands, Cytoscape Functions or both: 
+
+**Cytoscape Commands** are most suited to operations whose parameters have simple structure and are easily expressed in a script. 
+
+**Cytoscape Functions** are best suited for complex parameters and are best accessed from a programming language. 
+
+For more information, see the [Cytoscape Automation FAQ](https://docs.google.com/document/d/1QTrT-9ylhI4OX5DkauMo2ujLIqeg3WDUDwl77KLtfVY/edit#).
+
+With the wide variety of approaches available for adding functionality to Cytoscape through apps, the process of enabling automation can involve many decisions, yielding different results. We have organized some of the major ones into the chart below. 
 
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/add_automation_chart.png">
 
