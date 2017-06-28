@@ -35,6 +35,8 @@ For the purpose of studying how automation was added, we will use two snapshots 
 * [Before Automation](https://github.com/idekerlab/Diffusion/tree/98f96958c52be05154d5bbd2c1cd0e1f157f509c)
 * [After Automation](https://github.com/idekerlab/Diffusion/tree/0ec3cef81b8c0f0f6b271cbdc278620fe5ed31fa)
 
+[BD] Need summary sentence ... something like: We started by leveraging Diffusion's TaskFactories to create Cytoscape Commands and appropriate Swagger documentation pages, but discovered how exposing Cytoscape Functions allowed more complex and natural function calls and cleaner Swagger documentation.
+
 ### Identifying Automatable Operations
 
 In the Cytoscape GUI, the primary functionality of the Diffusion App is accessed through the ```Diffuse``` sub-menu that appears when a popup menu is opened in a Cytoscape Graph View. The two submenu items, ```Selected Nodes``` and ```Selected Nodes with Options``` execute the necessary query to the Diffusion service, and when results are returned, a result panel is shown to aid in analyzing them.
