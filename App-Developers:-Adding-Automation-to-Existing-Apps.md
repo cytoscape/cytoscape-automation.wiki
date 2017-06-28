@@ -43,7 +43,11 @@ We chose to automate the functionality of selecting either the ```Diffuse-->Sele
 
 ### Exploring Existing Operations
 
-The original implementation of Diffusion exposed two TaskFactory implementations to perform our two operations: ```DiffuseSelectedTask.java``` and ```DiffuseSelectedWithOptionsTask```. The App author had implemented these with ```Tunable``` annotations, making them relatively simple to add as Commands. 
+The original implementation of Diffusion exposed two TaskFactory implementations to perform our two operations: ```DiffuseSelectedTask.java``` and ```DiffuseSelectedWithOptionsTask```. The App author had implemented these with ```Tunable``` annotations, making them relatively simple to add as Cytoscape Commands. 
+
+If your app doesn't implement TaskFactories/Tunables, you may want to consider rewriting your app to use them (likely expensive) or skipping to ??????????????????????? to see how to implement Cytoscape Functions.
+
+[BD] add jump section above.
 
 ### Adding Commands
 
@@ -93,13 +97,13 @@ Take note that ```DiffusionResultColumns``` is a very basic POJO. This was a del
 [BD] Where is DiffusionResultColumns defined ... can we see it?
 [BD] Is Diffusion ResultColumns accessible to a Command caller? Who would benefit from this?
 
-### Improving the User Experience
+### Improving the User Experience via Cytoscape Functions
 
 Exposing our TaskFactories as commands and offering usable feedback for users was a definite improvement, however, the documentation exposed to users was less informative than we wanted (or called for in the [App Developer Swagger Best Practices](https://github.com/cytoscape/cytoscape-automation/wiki/App-Developers:-Swagger-Best-Practices)). The state of the documentation at this point is illustrated in the Swagger UI shown below:
 
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_command_swagger.png">
 
-[BD] If you would have stopped with this, could you have achieved our best practices for the Commands endpoints alone? What annotations would have achieved this?
+[BD] If you would have stopped with Cytoscape Commands, could you have achieved our best practices for the Commands endpoints alone? What annotations would have achieved this?
 
 [BD] So, the wrapper decision was to expose Cytoscape Functions (in addition to Commands) for the sake of easier/complex input parameters and output results? Is this where the DiffusionResultColumns comes in?? If so, best to move the DiffusionResultColumns discussion down here.
 
