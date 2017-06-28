@@ -10,6 +10,8 @@ The main choices focus on whether the app will expose Cytoscape Commands, Cytosc
 
 For more information, see the [Cytoscape Automation FAQ](https://docs.google.com/document/d/1QTrT-9ylhI4OX5DkauMo2ujLIqeg3WDUDwl77KLtfVY/edit#).
 
+## Implementation and Functionality Decisions
+
 With the wide variety of approaches available for adding functionality to Cytoscape through apps, the process of enabling automation can involve many decisions, yielding different results. We have organized some of the major ones into the chart below. 
 
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/add_automation_chart.png">
