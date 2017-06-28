@@ -16,28 +16,28 @@ With the wide variety of approaches available for adding functionality to Cytosc
 
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/add_automation_chart.png">
 
-The end result is automation that falls into three categories:
-1. App is GUI Only
-   * This kind of App is the least desirable for automation: either it is reliant on real-time GUI interaction, or it exposes no code or services that would enable automation.
+The end result is automation that falls into three categories (best to worst):
+1. Automated App
+   * This app's code can be updated and re-released with JAX-RS and Swagger Annotations, registered TaskFactory instances as Commands. This gives ownership of the automation operations directly to the App developers. 
 2. Shimmed CyREST App
-   * This App cannot be updated at the code level, possibly because the code is not public. However, it exposes some services to the OSGi context, such as TaskFactories, which we can improve the interface to by writing a JAX-RS shim, which adds Swagger documentation and could better manage parameters and output.
-3. Automated App
-   * The App is the most desirable kind of App for automation. Its code can be updated to add JAX-RS and Swagger Annotations, or to register TaskFactory instances as Commands. This gives ownership of the automation operations directly to the App developers. 
+   * This app cannot be updated at the code level, possibly because the code is not public. However, it exposes some services to the OSGi context, such as TaskFactories, which Cytoscape core developers can improve the interface to by writing a JAX-RS shim as part of CyREST itself. The shim would also add Swagger documentation and manage parameters and output.
+3. App is GUI Only
+   * This app is reliant on real-time GUI interaction, or it exposes no code or services that would enable automation.
 
-As we previously mentioned, there are many decisions to be made when considering the route we will take to adding automation to an app, and these will all be dependent on the unique situation that each app presents. To illustrate some of this process, we offer a case study of how automation was added to the Diffusion App. 
+As we previously mentioned, there are many decisions to be made when considering the route to take in adding automation to an app, and these all depend on the unique situation that each app presents. To illustrate some of this process, we offer a case study of how automation was added to the Diffusion App. 
 
 ## App Automation Case Study: Diffusion
 
-The [Diffusion App](http://apps.cytoscape.org/apps/diffusion) allows users of Cytoscape to interact with the Diffusion service to analyze networks. The current code for this app resides in [this GitHub repository](https://github.com/idekerlab/Diffusion).
+The [Diffusion app](http://apps.cytoscape.org/apps/diffusion) allows users of Cytoscape to interact with the Diffusion web service to analyze networks. The current code for this app resides in [this GitHub repository](https://github.com/idekerlab/Diffusion).
 
-For the purpose of studying how automation is added, we will use two snapshots of the repository, which be can referenced if necessary with the following links:
+For the purpose of studying how automation was added, we will use two snapshots of the repository, which be can referenced if necessary with the following links:
 
 * [Before Automation](https://github.com/idekerlab/Diffusion/tree/98f96958c52be05154d5bbd2c1cd0e1f157f509c)
 * [After Automation](https://github.com/idekerlab/Diffusion/tree/0ec3cef81b8c0f0f6b271cbdc278620fe5ed31fa)
 
 ### Identifying Automatable Operations
 
-The primary functionality of the Diffusion App is accessed through the ```Diffuse``` sub-menu that appears when a popup menu is opened in a Cytoscape Graph View. The two submenu items, ```Selected Nodes``` and ```Selected Nodes with Options``` execute the necessary query to the Diffusion service, and when results are returned, a result panel is shown to aid in analyzing them.
+In the Cytoscape GUI, the primary functionality of the Diffusion App is accessed through the ```Diffuse``` sub-menu that appears when a popup menu is opened in a Cytoscape Graph View. The two submenu items, ```Selected Nodes``` and ```Selected Nodes with Options``` execute the necessary query to the Diffusion service, and when results are returned, a result panel is shown to aid in analyzing them.
 
 We chose to automate the functionality of selecting either the ```Diffuse-->Selected Nodes``` or ```Diffuse-->Selected Nodes with Options``` menu items. These would add useful data to the graph, and their results could be passed on to the caller for further analysis in R or Python, going beyond the functionality offered by the output panel.
 
@@ -66,7 +66,7 @@ wOptsProps.setProperty(COMMAND_DESCRIPTION, "Execute Diffusion with Options");
 
 ```
 
-This made our endpoint available, and accessible via the ```GET /v1/commands/diffusion/diffuse``` and ```GET /v1/commands/diffusion/diffuse_advanced``` paths.
+This made our endpoint available to script writers via the [Cytoscape Command Tool](http://manual.cytoscape.org/en/stable/Command_Tool.html#command-tool), and accessible via REST using the ```GET /v1/commands/diffusion/diffuse``` and ```GET /v1/commands/diffusion/diffuse_advanced``` paths.
 
 For a more detailed explanation of adding automation with TaskFactories see the [TaskFactory Sample App](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-taskfactory-sample).
 
@@ -88,7 +88,7 @@ public <R> R getResults(Class<? extends R> type) {
 }
 ```
 
-Take note that ```DiffusionResultColumns``` is a very basic POJO. This was a deliberate choice; structuring the object this way would allow us some options if we chose to use JAX-RS later on.
+Take note that ```DiffusionResultColumns``` is a very basic POJO. This was a deliberate choice; structuring the object this way would allow us some options if we chose to use JAX-RS later on (to marshall the POJO directly to a JSON structure).
 
 ### Improving the User Experience
 
