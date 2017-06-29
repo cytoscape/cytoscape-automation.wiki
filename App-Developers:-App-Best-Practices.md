@@ -1,14 +1,20 @@
 When developing Apps that enable automation, observing best practices in coding and design can greatly improve the accessibility of that automation, its interaction with other Apps and services, and aid in tracing any errors during testing and in runtime.
 
-This page documents best practices for App developers who are enabling automation features in Cytoscape Apps.
+This page documents best practices for App developers who are enabling automation features as Cytoscape Functions. For Cytoscape Commands, see XXXXXXXXXXXXXXXXXXXXXXX.
 
 ## App Resource Paths
 
-A resource path identifies the REST endpoint associated with an API (e.g., /cyndex2/v1/networks/{suid}) and the caller appends it to the CyREST base URL (e.g., http://localhost:1234) to create an actual REST call (e.g., http://localhost:1234/cyndex2/v1/networks/{suid}). Additionally, if the resource path conforms to the standard REST document model, it can contain object references (e.g., {suid}) that resolve to actual Cytoscape objects. 
+A resource path identifies the REST endpoint associated with an API. To call your endpoint, the caller appends it to the CyREST base URL and uses the result in an actual REST call as shown below: 
 
-[BD] Need a standard REST reference URL for the preceding explanation.
+**Resource path** /cyndex2/v1/networks/{suid}
+**CyREST base URL:** http://localhost:1234
+**Actual REST call:** http://localhost:1234/cyndex2/v1/networks/{suid}
 
-You can use the JAX-RS ```@Path``` annotation to specify the resource path(s) served by your App -- the path structure of your resources in an automated App are important considerations when deciding how your App is to be presented and integrated with other Apps and automation APIs.
+Additionally, if the resource path conforms to the standard REST document model, it can contain object references (e.g., {suid}) that resolve to actual Cytoscape objects.
+
+In the simplest case, a resource path identifies a single function in your app, and the resource path becomes synonymous with a single operation. However, you can arrange for your app to provide different functions for the same resource path, corresponding to different REST commands (e.g., GET, PUT, DELETE). For example, GET could return the resource, PUT could update the resource, and DELETE could remove the resource.
+
+You can use the JAX-RS ```@Path``` annotation to specify the resource path(s) served by your App. You can use the JAX-RS ```@GET```, ```@PUT```, et al to establish which function responds for each HTTP command.
 
 ### Uniqueness
 
