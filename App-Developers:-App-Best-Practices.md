@@ -14,7 +14,9 @@ Since REST APIs may change in future implementations, it is good practice to ens
 
 ### CIResponse
 
-The CIResponse is a standard data model that is used in multiple Cytoscape Cyber Infrastructure services. The model follows the format below:
+The CIResponse is a standardized data model that is used in multiple Cytoscape Cyberinfrastructure services, such as nDEX and Diffusion. It is strongly advised to use this model for Cytoscape App functions to make communications between services and Apps simpler and more efficient.
+
+The model follows the format below:
 
 ```
 {
