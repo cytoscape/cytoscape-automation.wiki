@@ -1,4 +1,4 @@
-When developing Apps that use automation, best practices in coding and design can greatly improve the accessibility of that automation, its interaction with other Apps and services, and aid in tracing any errors during testing and in runtime.
+When developing Apps that use automation, observing best practices in coding and design can greatly improve the accessibility of that automation, its interaction with other Apps and services, and aid in tracing any errors during testing and in runtime.
 
 This page documents best practices for App developers who are creating automation for Cytoscape Apps.
 
