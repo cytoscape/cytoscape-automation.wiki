@@ -70,7 +70,7 @@ For example, an App, while processing a request to a Cytoscape function, may acc
 	"errors":[	
 		{
 			"status":"500",
-			"code":"urn:cytoscape:ci:foo_service:v1:bar_resource:1",
+			"type":"urn:cytoscape:ci:foo_service:v1:bar_resource:1",
 			"message":"Error decoding token from stream, EOF",
 			"link":"http://server.io/foo_service/log"
 		}
@@ -86,7 +86,7 @@ At this point, if the request to the App cannot succeed, the App should produce 
 	"errors":[	
 		{
 			"status":"500",
-			"code":"urn:cytoscape:ci:foo-service:v1:bar-resource:1",
+			"type":"urn:cytoscape:ci:foo-service:v1:bar-resource:1",
 			"message":"Error decoding token from stream, EOF",
 			"link":"http://server.io/foo_service/log"
 		},
