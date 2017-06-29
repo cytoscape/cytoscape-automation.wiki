@@ -4,7 +4,11 @@ This page documents best practices for App developers who are enabling automatio
 
 ## App Resource Paths
 
-The ```@Path``` annotation in JAX-RS and the path structure of your resources in an automated App are important considerations when deciding how your App is to be presented and integrated with other Apps and automation APIs.
+A resource path identifies the REST endpoint associated with an API (e.g., /cyndex2/v1/networks/{suid}) and the caller appends it to the CyREST base URL (e.g., http://localhost:1234) to create an actual REST call (e.g., http://localhost:1234/cyndex2/v1/networks/{suid}). Additionally, if the resource path conforms to the standard REST document model, it can contain object references (e.g., {suid}) that resolve to actual Cytoscape objects. 
+
+[BD] Need a standard REST reference URL for the preceding explanation.
+
+You can use the JAX-RS ```@Path``` annotation to specify the resource path(s) served by your App -- the path structure of your resources in an automated App are important considerations when deciding how your App is to be presented and integrated with other Apps and automation APIs.
 
 ### Uniqueness
 
