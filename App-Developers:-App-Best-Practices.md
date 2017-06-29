@@ -14,7 +14,7 @@ Since REST APIs may change in future implementations, it is good practice to ens
 
 ### CIResponse
 
-The CIResponse is a standardized data model that is used in multiple Cytoscape Cyberinfrastructure services, such as nDEX and Diffusion. It is strongly advised to use this model for Cytoscape App functions to make communications between services and Apps simpler and more efficient.
+The CIResponse is a standardized data model that is used in multiple Cytoscape Cyberinfrastructure services, such as [nDEX](http://www.ndexbio.org/) and [Diffusion](https://github.com/idekerlab/diffusion). It is strongly advised to use this model for Cytoscape App functions to make communications between services and Apps simple and efficient.
 
 The model follows the format below:
 
@@ -38,7 +38,7 @@ Successful responses will contain an empty list of errors.
 
 If errors contains entries, the data field should be ignored, and the query should be treated as failed.
 
-#### Errors
+#### Error Details
 
 If errors are produced, the error entries should satisfy the following structure and requirements:
 
@@ -55,6 +55,8 @@ If errors are produced, the error entries should satisfy the following structure
 * ```type``` is a unique, machine-readable URN, structured to indicate the service of the originating error as well as the resource name and a resource specific code. For example, the Cytoscape Diffusion app returns ‘urn:cytoscape:ci:diffusion-app:v1:diffuse:errors:1’ in this field if a network isn’t found while calling a resource the developer has labelled ‘diffuse’. Note that error# can be any alphanumeric value.
 * ```message``` is a short human readable message indicating what broke.
 * ```link``` is a link to a log resource, possibly with filters, that can offer more insight into the nature of the error.
+
+Apps that access services, such as Diffusion and nDEX, should read any errors received from those services and append them to the error fields of their own responses. When this is implemented it is easier to trace errors that involve multiple services or Apps.
 
 #### Example App
 
