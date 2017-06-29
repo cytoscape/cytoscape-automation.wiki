@@ -20,6 +20,10 @@ Swagger gives readers access to documentation on path parameters, query paramete
 
 HTTP GET operations (i.e., Commands and some Functions) are very easy to execute through a web browser, such as Google Chrome, as they require no message body to be included. Any operation can be requested by entering its path in the browser's URL area (e.g., ```http://localhost:1234/v1/```).
 
+Experiment: Start Cytoscape and a web browser. On the address bar, enter ```http://localhost:1234/v1/``` CyREST operation. The browser should display Cytoscape information: {"apiVersion":"v1","numberOfCores":2,"memoryStatus":{"usedMemory":497,"freeMemory":2112,"totalMemory":2610,"maxMemory":5067}}
+
+[BD] Fill this out with prettier presentation and the Swagger version, too.
+
 Though this method of testing can be convenient for quick tests, it has many limitations. HTTP operations outside of GET (e.g., POST, PUT, DELETE, PATCH) can require message bodies and might not be possible to access as intended through a browser. In addition, browsers normally request HTML data by default, and in some cases may not return other types, such as the plaintext or JSON results returned by Commands and Functions.
 
 ## Accessing through a REST Client
