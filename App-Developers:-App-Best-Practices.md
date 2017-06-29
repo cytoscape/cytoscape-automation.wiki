@@ -24,13 +24,13 @@ The paths you choose for your resources should be unique in the CyREST API; a pa
 
 ### Versioning
 
-Since REST APIs may change in future implementations, it is good practice to ensure that future versions of your REST resources can co-exist with the resources you've implemented in the present day. A best practice for ensuring this is to include a version number in your resource (e.g., v1). This way, you can add new resources under a new version (e.g., v2) and still use the same path elements without breaking existing API contracts -- a resource v2/classroom/teacher can change its functionality without impacting v1/classroom/teacher.
+Since REST APIs may change in future implementations, it is good practice to ensure that future versions of your REST resources can co-exist with the resources you've implemented in the present day. A best practice for ensuring this is to include a version number in your resource (e.g., v1). This way, you can add new resources under a new version (e.g., v2) and still use the same path elements without breaking existing API contracts -- a resource v2/classroom/teacher can change its functionality without impacting v1/classroom/teacher clients.
 
 ## Data Models
 
 ### CIResponse
 
-The CIResponse is a standardized data model that is used in multiple Cytoscape Cyberinfrastructure services, such as [nDEX](http://www.ndexbio.org/) and [Diffusion](https://github.com/idekerlab/diffusion). It is strongly advised to use this model for Cytoscape App functions to make communications between services and Apps simple and efficient.
+The CIResponse is a standardized data model that is used in multiple Cytoscape Cyberinfrastructure services (e.g., [nDEX](http://www.ndexbio.org/) and [Diffusion](https://github.com/idekerlab/diffusion)) to return the results of a function execution. We strongly advise that Cytoscape App functions return this structure in order to make communications between services and Apps simple and efficient.
 
 The model follows the format below:
 
@@ -48,15 +48,13 @@ The model follows the format below:
 }
 ```
 
-The ```data``` field must always contain valid JSON, whether null or not.
+If the function succeeds, it should return a value as valid JSON in the ```data``` field. If it returns no value, the ```data``` field should be empty. Either way, the ```errors``` array should be empty.
 
-Successful responses will contain an empty list of errors.
-
-If errors contains entries, the data field should be ignored, and the query should be treated as failed.
+If the function fails, it should return one or more entry in the ```errors``` array, and the ```data``` field are meaningless.
 
 #### Error Details
 
-If errors are produced, the error entries should satisfy the following structure and requirements:
+If the function produces ```errors``` entries, each entry must satisfy the following structure and requirements:
 
 ```
 {
@@ -69,12 +67,12 @@ If errors are produced, the error entries should satisfy the following structure
 
 * ```status``` is an HTTP status code.
 * ```type``` is a unique, machine-readable URN, structured to indicate the service of the originating error as well as the resource name and a resource specific code. For example, the Cytoscape Diffusion app returns ‘urn:cytoscape:ci:diffusion-app:v1:diffuse:errors:1’ in this field if a network isn’t found while calling a resource the developer has labelled ‘diffuse’. Note that error# can be any alphanumeric value.
-* ```message``` is a short human readable message indicating what broke.
+* ```message``` is a short human readable message explaining the condition describe in ```type```.
 * ```link``` is a link to a log resource, possibly with filters, that can offer more insight into the nature of the error.
 
-Apps that themselves access services or libraries, such as Diffusion and nDEX, should read any errors received from those services and append them to any errors in their own response. When this is implemented it is easier to trace errors that involve multiple services or Apps.
+Apps that themselves access services or libraries (e.g., Diffusion and nDEX) should append any errors received from them after their own error. When this is implemented it is easier to trace errors that involve multiple services or Apps.
 
-For example, an App, while processing a request to a Cytoscape function, may access a service and receive a response that looks like the following:
+For example, an App, while processing a request may access a service and receive a response that looks like the following:
 
 ```
 {
@@ -90,7 +88,7 @@ For example, an App, while processing a request to a Cytoscape function, may acc
 }
 ```
 
-At this point, if the request to the App cannot succeed, the App should produce its own response with the service error, plus its own error, in the errors field. This response would look similar to the following:
+At this point, if the request to the App cannot succeed, the App should produce an ```errors``` array containing its own response plus errors from called services. This response would look similar to the following:
 
 ```
 {
