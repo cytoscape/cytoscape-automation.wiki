@@ -16,7 +16,7 @@ You can use the JAX-RS ```@Path``` annotation to specify the resource path(s) se
 
 In the simplest case, a resource path identifies a single function in your app, and the resource path becomes synonymous with a single operation. However, you can arrange for your app to provide different functions for the same resource path, corresponding to different REST commands (e.g., GET, PUT, DELETE). For example, GET could return the resource, PUT could update the resource, and DELETE could remove the resource.
 
-You can use the JAX-RS ```@GET```, ```@PUT```, et al to establish the function that responds for each HTTP command.
+You can use the JAX-RS ```@GET```, ```@PUT```, and similar annotations to establish the function that responds for each HTTP command.
 
 ### Uniqueness
 
