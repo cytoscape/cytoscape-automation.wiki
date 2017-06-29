@@ -1,3 +1,12 @@
+Excellent API documentation is crucial to a user's ability to easily and successfully use Cytoscape Commands and Functions. Cytoscape enables users to discover and understand APIs (including your app's API) via the _Help --> Automation --> CyREST API_ and _Help --> Automation --> CyREST Command API_ menu items, both of which display Swagger documents in a browser. 
+
+This page explains Cytoscape API conventions that app developers can use to produce Swagger document pages enabling users to quickly understand and apply Cytoscape APIs, focusing on Swagger features that enable users to quickly understand and apply Cytoscape APIs. 
+
+For each API, users benefit most if the documentation explains the purpose and context of the API, parameters that can be used, and results that can be returned. Swagger itself takes care of implementing the _Try it out!_ button that allows users to experiment with an API directly.
+
+The audience for this documentation is both the new and expert user, with the new user trying to understand if and how the API can be used as a component of a specific workflow. The expert user will likely focus on the presence and form of specific parameters and return results. 
+
+
 ## App Tag Conventions
 
 Apps should be given a single, correctly formatted Swagger tag, starting with the ```App: ``` prefix, and containing the App's unique name. This helps keep Apps grouped together in the Swagger UI and makes specific App operations easier to find.
