@@ -56,7 +56,45 @@ If errors are produced, the error entries should satisfy the following structure
 * ```message``` is a short human readable message indicating what broke.
 * ```link``` is a link to a log resource, possibly with filters, that can offer more insight into the nature of the error.
 
-Apps that access services, such as Diffusion and nDEX, should read any errors received from those services and append them to the error fields of their own responses. When this is implemented it is easier to trace errors that involve multiple services or Apps.
+Apps that themselves access services or libraries, such as Diffusion and nDEX, should read any errors received from those services and append them to any errors in their own response. When this is implemented it is easier to trace errors that involve multiple services or Apps.
+
+For example, an App, while processing a request to a Cytoscape function, may access a service and receive a response that looks like the following:
+
+```
+{
+	"data" : ...,
+	"errors":[	
+		{
+			"status":"500",
+			"code":"urn:cytoscape:ci:foo_service:v1:bar_resource:1",
+			"message":"Error decoding token from stream, EOF",
+			"link":"http://server.io/foo_service/log"
+		}
+	]
+}
+```
+
+At this point, if the request to the App cannot succeed, the App should produce its own response with the service error, plus its own error, in the errors field. This response would look similar to the following:
+
+```
+{
+	"data" : ...,
+	"errors":[	
+		{
+			"status":"500",
+			"code":"urn:cytoscape:ci:foo-service:v1:bar-resource:1",
+			"message":"Error decoding token from stream, EOF",
+			"link":"http://server.io/foo_service/log"
+		}
+		{	
+			"status": 500,
+			"type": "urn:cytoscape:ci:foo-app:v1:bar:1",
+			"message": "Request to service failed",
+			"link": "file:/Users/hodor/CytoscapeConfiguration/3/framework-cytoscape.log"
+		}
+	]
+}
+```
 
 #### Example App
 
