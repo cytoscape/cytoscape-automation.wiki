@@ -7,7 +7,9 @@ This page documents best practices for App developers who are enabling automatio
 A resource path identifies the REST endpoint associated with an API. To call your endpoint, the caller appends it to the CyREST base URL and uses the result in an actual REST call as shown below: 
 
 **Resource path** /cyndex2/v1/networks/{suid}
+
 **CyREST base URL:** http://localhost:1234
+
 **Actual REST call:** http://localhost:1234/cyndex2/v1/networks/{suid}
 
 Additionally, if the resource path conforms to the standard REST document model, it can contain object references (e.g., {suid}) that resolve to actual Cytoscape objects.
