@@ -24,11 +24,15 @@ Experiment: See simple CyREST-based Cytoscape access via a browser:
 1. Start Cytoscape and a web browser. 
 2. On the address bar, enter ```http://localhost:1234/v1/``` CyREST operation. 
 3. The browser should display Cytoscape information similar to: 
-    {"apiVersion":"v1",
-     "numberOfCores":2,
-     "memoryStatus": {"usedMemory":497,"freeMemory":2112,"totalMemory":2610,"maxMemory":5067}}
 
-[BD] Fill this out with prettier presentation and the Swagger version, too.
+[BD] Insert clipped picture of browser showing address bar and function result
+
+4. On Cytoscape, use the _Help --> Automation --> CyREST API_ menu to show the CyREST Swagger page in the browser.
+5. Choose _REST Service_ and then _GET /v1_. 
+6. The browser should display the documentation page for the server status API. 
+7. Click the _Try it out!_ button to execute the _GET /v1_ function and see its response.
+
+[BD] Insert picture showing documentation and response.
 
 Though this method of testing can be convenient for quick tests, it has many limitations. HTTP operations outside of GET (e.g., POST, PUT, DELETE, PATCH) can require message bodies and might not be possible to access as intended through a browser. In addition, browsers normally request HTML data by default, and in some cases may not return other types, such as the plaintext or JSON results returned by Commands and Functions.
 
