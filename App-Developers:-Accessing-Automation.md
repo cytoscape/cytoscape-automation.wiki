@@ -24,9 +24,9 @@ Experiment: See simple CyREST-based Cytoscape access via a browser:
 1. Start Cytoscape and a web browser. 
 2. On the address bar, enter ```http://localhost:1234/v1/``` CyREST operation. 
 3. The browser should display Cytoscape information similar to: 
-```{"apiVersion":"v1",
-"numberOfCores":2,
-"memoryStatus": {"usedMemory":497,"freeMemory":2112,"totalMemory":2610,"maxMemory":5067}}```
+    {"apiVersion":"v1",
+     "numberOfCores":2,
+     "memoryStatus": {"usedMemory":497,"freeMemory":2112,"totalMemory":2610,"maxMemory":5067}}
 
 [BD] Fill this out with prettier presentation and the Swagger version, too.
 
