@@ -85,7 +85,7 @@ At this point, if the request to the App cannot succeed, the App should produce 
 			"code":"urn:cytoscape:ci:foo-service:v1:bar-resource:1",
 			"message":"Error decoding token from stream, EOF",
 			"link":"http://server.io/foo_service/log"
-		}
+		},
 		{	
 			"status": 500,
 			"type": "urn:cytoscape:ci:foo-app:v1:bar:1",
