@@ -35,7 +35,7 @@ For the purpose of studying how automation was added, we will use two snapshots 
 * [Before Automation](https://github.com/idekerlab/Diffusion/tree/98f96958c52be05154d5bbd2c1cd0e1f157f509c)
 * [After Automation](https://github.com/idekerlab/Diffusion/tree/0ec3cef81b8c0f0f6b271cbdc278620fe5ed31fa)
 
-[BD] Need summary sentence ... something like: We started by leveraging Diffusion's TaskFactories to create Cytoscape Commands and appropriate Swagger documentation pages, but discovered how exposing Cytoscape Functions allowed more complex and natural function calls and cleaner Swagger documentation.
+Our automation first leverages existing Diffusion TaskFactories to create Cytoscape Commands and appropriate Swagger documentation. When limitations in the available documentation and return values become apparent, we then work to expose Cytoscape Functions through JAX-RS to allow more complex and natural function calls and clearer Swagger documentation.
 
 ### Identifying Automatable Operations
 
@@ -47,9 +47,7 @@ We chose to automate the functionality of selecting either the ```Diffuse-->Sele
 
 The original implementation of Diffusion exposed two TaskFactory implementations to perform our two operations: ```DiffuseSelectedTask.java``` and ```DiffuseSelectedWithOptionsTask```. The App author had implemented these with ```Tunable``` annotations, making them relatively simple to add as Cytoscape Commands. 
 
-If your app doesn't implement TaskFactories/Tunables, you may want to consider rewriting your app to use them (likely expensive) or skipping to ??????????????????????? to see how to implement Cytoscape Functions.
-
-[BD] add jump section above.
+If your app doesn't implement TaskFactories/Tunables, you may want to consider refactoring your app to use them. You can gauge how expensive or appropriate this approach would be by examining the [Adding Commands](#adding-commands) subsection of this example and comparing it to the process of adding Cytoscape Functions via JAX-RS used in the [Improving the User Interface via Cytoscape Functions](#improving-the-user-experience-via-cytoscape-functions) subsection. 
 
 ### Adding Commands
 
