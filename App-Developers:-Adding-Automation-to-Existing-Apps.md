@@ -47,7 +47,7 @@ We chose to automate the functionality of selecting either the ```Diffuse-->Sele
 
 The original implementation of Diffusion exposed two TaskFactory implementations to perform our two operations: ```DiffuseSelectedTask.java``` and ```DiffuseSelectedWithOptionsTask```. The App author had implemented these with ```Tunable``` annotations, making them relatively simple to add as Cytoscape Commands. 
 
-If your app doesn't implement TaskFactories/Tunables, you may want to consider refactoring your app to use them. You can gauge how expensive or appropriate this approach would be by examining the [Adding Commands](#adding-commands) subsection of this example and comparing it to the process of adding Cytoscape Functions via JAX-RS used in the [Improving the User Interface via Cytoscape Functions](#improving-the-user-experience-via-cytoscape-functions) subsection. 
+If your app doesn't implement TaskFactories/Tunables, you may want to consider refactoring your app to use them. You can gauge how expensive or appropriate this approach would be by examining the [TaskFactory Sample App](./../../tree/master/for-app-developers/cy-automation-taskfactory-sample) and comparing it to the process of adding Cytoscape Functions via JAX-RS used in the [CyREST Basic Sample App](./../../tree/master/for-app-developers/cy-automation-cy-rest-basic-sample). 
 
 ### Adding Commands
 
@@ -92,10 +92,7 @@ public <R> R getResults(Class<? extends R> type) {
 }
 ```
 
-Take note that ```DiffusionResultColumns``` is a very basic POJO. This was a deliberate choice; structuring the object this way would allow us some options if we chose to use JAX-RS later on (to marshall the POJO directly to a JSON structure).
-
-[BD] Where is DiffusionResultColumns defined ... can we see it?
-[BD] Is Diffusion ResultColumns accessible to a Command caller? Who would benefit from this?
+Take note that a POJO class called ```DiffusionResultColumns``` is referenced, but is not accessed by the Command Line Dialog directly (only ```String``` results are returned in the Command Line Dialog). We will examine in detail in the [Output Model](#output-model) section below why this was done. 
 
 ### Improving the User Experience via Cytoscape Functions
 
@@ -103,9 +100,7 @@ Exposing our TaskFactories as commands and offering usable feedback for users wa
 
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_command_swagger.png">
 
-[BD] If you would have stopped with Cytoscape Commands, could you have achieved our best practices for the Commands endpoints alone? What annotations would have achieved this?
-
-[BD] So, the wrapper decision was to expose Cytoscape Functions (in addition to Commands) for the sake of easier/complex input parameters and output results? Is this where the DiffusionResultColumns comes in?? If so, best to move the DiffusionResultColumns discussion down here.
+[//]: # (BD If you would have stopped with Cytoscape Commands, could you have achieved our best practices for the Commands endpoints alone? What annotations would have achieved this? DO We can't achieve best practices until the 3.6 API is released, in which case this section should be updated)
 
 The decision was then made to make a wrapper for both TaskFactories annotated with JAX-RS and Swagger. This would allow us to provide documentation via Swagger, and to better structure the input and the output. This wrapper and its supporting classes were created in the new ```org.cytoscape.diffusion.rest``` package. The ```DiffusionResource``` class provided the JAX-RS resource, ```DiffusionTaskObserver``` helped observe the execution of the existing tasks, and ```DiffusionParameters``` and the previously mentioned ```DiffusionResultColumns``` provided models for input parameters and output data.
 
@@ -141,7 +136,7 @@ public Response diffuseWithOptions(
 }
 ```
 
-The entire method creates data to pass to the TaskFactory tunables and then returns the generated results. Two areas worth examining in this implementation are how we defined the Input and Output Models.
+The entire method creates data to pass to the TaskFactory tunables and then returns the generated results. Two areas worth examining in this implementation are how we defined the Input and Output Models, which are used by CyREST to generate the JSON message and response bodies for the function.
 
 For a more detailed explanation of adding automation with JAX-RS and Swagger see the [CyREST Basic](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-basic-sample) and [CyREST Best Practices](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-best-practices-sample) Sample Apps.
 
@@ -161,6 +156,15 @@ public class DiffusionParameters {
 }
 ```
 
+The resulting input JSON will look like the example below:
+
+```json
+{
+  "heatColumnName": "diffusion_input",
+  "time": 0.1
+}
+```
+
 #### Output Model
 
 Similarly to how DiffusionParameters defines the json, the taskObserver.response field is a CIResponse object, which in turn contains a ```DiffusionResultColumns``` object in the data field. The CIResponse object is defined elsewhere in the CI API, but we define the ```DiffusionResultColumns``` model in the code snippet below:
@@ -173,6 +177,34 @@ public class DiffusionResultColumns {
 	public String heatColumn;
 	@ApiModelProperty(value = "The node column containing rank according to output heat. This column is recommended for analysis, as it is very robust to parameter choice.", required=true, example="diffusion_output_rank")
 	public String rankColumn;
+}
+```
+
+The resulting JSON from DiffusionResultColumns will look like the example below:
+
+```json
+{
+    "heatColumn": "diffusion_output_heat",
+    "rankColumn": "diffusion_output_rank"
+}
+```
+
+Before the above JSON reaches the caller, the DiffusionResultColumn JSON will be enclosed in the data field of a CIResponse object, resulting in the final form of the JSON shown in the example below:
+
+```json
+{
+  "data": {
+    "heatColumn": "diffusion_output_heat",
+    "rankColumn": "diffusion_output_rank"
+  },
+  "errors": [
+    {
+      "status": 0,
+      "type": "string",
+      "message": "string",
+      "link": "string"
+    }
+  ]
 }
 ```
 
