@@ -12,7 +12,9 @@ How to add Automaton to an App you are developing.
 How to access an Apps automation features from clients, web browsers, and the Swagger UI. 
 ### [Integration Testing](./App-Developers:-Integration-Testing)
 How to write integration tests in a scripting language to test your App
-### [App Best Practices](./App-Developers:-App-Best-Practices)
-Best practices for App Developers to follow when implementing automation in their Apps.
+### [JAX-RS Best Practices](./App-Developers:-JAX-RS-Best-Practices)
+Best practices for App Developers to follow when implementing Cytoscape Functions through JAX-RS in their Apps.
 ### [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
-Best practices for App Developers to follow when documenting their App's automation functions. 
+Best practices for App Developers to follow when documenting their App's automation functions.
+### [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
+Best practices for App Developers to follow when Implementing Cytoscape Commands.
