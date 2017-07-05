@@ -52,6 +52,15 @@ If the function succeeds, it should return a value as valid JSON in the ```data`
 
 If the function fails, it should return one or more entry in the ```errors``` array, and the ```data``` field are meaningless.
 
+For reference, the relevant code from a Java class that defining CIResponse is shown in the snippet below:
+
+```java
+public class CIResponse<T> {
+    public T data;
+    public List<CIError> errors;
+}
+```
+
 #### Error Details
 
 If the function produces ```errors``` entries, each entry must satisfy the following structure and requirements:
@@ -107,6 +116,17 @@ At this point, if the request to the App cannot succeed, the App should produce 
 			"link": "file:/Users/hodor/CytoscapeConfiguration/3/framework-cytoscape.log"
 		}
 	]
+}
+```
+
+For reference, the relevant code from a Java class defining CIError is shown in the snippet below:
+
+```java
+public class CIError {
+   public Integer status;
+   public String type;
+   public String message;
+   public URI link;
 }
 ```
 
