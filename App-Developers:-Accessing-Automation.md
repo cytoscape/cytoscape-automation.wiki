@@ -27,14 +27,14 @@ Experiment: See simple CyREST-based Cytoscape access via a browser:
 2. On the address bar, enter ```http://localhost:1234/v1/``` CyREST operation. 
 3. The browser should display Cytoscape information similar to: 
 
-<img src="./../resources/browser_get.png">
+<img src="./resources/browser_get.png">
 
 4. On Cytoscape, use the _Help --> Automation --> CyREST API_ menu to show the CyREST Swagger page in the browser.
 5. Choose _REST Service_ and then _GET /v1_. 
 6. The browser should display the documentation page for the server status API. 
 7. Click the _Try it out!_ button to execute the _GET /v1_ function and see its response.
 
-<img src="./../resources/v1_swagger_screenshot.png">
+<img src="./resources/v1_swagger_screenshot.png">
 
 Though this method of testing can be convenient for quick tests, it has many limitations. HTTP operations outside of GET (e.g., POST, PUT, DELETE, PATCH) can require message bodies and might not be possible to access as intended through a browser. In addition, browsers normally request HTML data by default, and in some cases may not return other types, such as the plaintext or JSON results returned by Commands and Functions.
 
@@ -44,14 +44,14 @@ REST clients allow more control over operation access, allowing users to set mes
 
 Simple command-line clients, such as [curl](https://curl.haxx.se/) allow simple, shell access to REST, and may already be included in your operating system.
 
-<img src="./../resources/curl_screenshot.png">
+<img src="./resources/curl_screenshot.png">
 
 Some browsers accept plugins, such as [Advanced REST Client](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo), that implement a full-featured REST testing environment that allows all HTTP operations.
 
-<img src="./../resources/arc_screenshot.png">
+<img src="./resources/arc_screenshot.png">
 
 Dedicated applications such as [Insomnia](https://insomnia.rest/) are also available.
 
-<img src="./../resources/insomnia_screenshot.png">
+<img src="./resources/insomnia_screenshot.png">
 
 Each tool has unique advantages and use cases to offer to the Cytoscape App developer when dealing with App automation.
