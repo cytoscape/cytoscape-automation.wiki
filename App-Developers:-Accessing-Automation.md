@@ -1,10 +1,12 @@
-As you create Commands and Functions, you will likely want to test them and share them with others. This section explains how to access automation features in your app by various methods. The following requirements are necessary for any of these methods:
+As you create Commands and Functions, you will likely want to test them and share them with others. This section explains how to access the automation features in your app by various methods. 
 
-Execution requirements:
+## Execution requirements
+
+The following requirements are necessary for any of these methods:
 
 1. Start Cytoscape from the command line. Be mindful that -R option (normally './cytoscape.sh -R 1234' or 
      './cytoscape.exe -R 1234') sets the REST port that you will use to access the CyREST server.
-2. Using the Cytoscape App Manager, ensure that CyREST is installed, and is up to date -- it is installed by default, but new releases frequently hit the app store.
+2. Using the Cytoscape App Manager, ensure that CyREST is installed, and is up to date -- it is installed by default, but new releases frequently appear in the app store.
 3. Install your sample app jar through the Cytoscape App Manager by using the 'Install from file...' button.
 
 ## Accessing through CyREST's Swagger UI
@@ -25,19 +27,31 @@ Experiment: See simple CyREST-based Cytoscape access via a browser:
 2. On the address bar, enter ```http://localhost:1234/v1/``` CyREST operation. 
 3. The browser should display Cytoscape information similar to: 
 
-[BD] Insert clipped picture of browser showing address bar and function result
+<img src="./../resources/browser_get.png">
 
 4. On Cytoscape, use the _Help --> Automation --> CyREST API_ menu to show the CyREST Swagger page in the browser.
 5. Choose _REST Service_ and then _GET /v1_. 
 6. The browser should display the documentation page for the server status API. 
 7. Click the _Try it out!_ button to execute the _GET /v1_ function and see its response.
 
-[BD] Insert picture showing documentation and response.
+<img src="./../resources/v1_swagger_screenshot.png">
 
 Though this method of testing can be convenient for quick tests, it has many limitations. HTTP operations outside of GET (e.g., POST, PUT, DELETE, PATCH) can require message bodies and might not be possible to access as intended through a browser. In addition, browsers normally request HTML data by default, and in some cases may not return other types, such as the plaintext or JSON results returned by Commands and Functions.
 
 ## Accessing through a REST Client
 
-REST clients (e.g., curl) allow more control over operation access, allowing users to set message bodies, path parameters, query parameters, HTTP headers, etc.
+REST clients allow more control over operation access, allowing users to set message bodies, path parameters, query parameters, HTTP headers, etc.
 
-Some browsers accept plugins that implement a full-featured REST testing environment that allows all HTTP operations (e.g., [Advanced REST Client](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo)).
+Simple command-line clients, such as [curl](https://curl.haxx.se/) allow simple, shell access to REST, and may already be included in your operating system.
+
+<img src="./../resources/curl_screenshot.png">
+
+Some browsers accept plugins, such as [Advanced REST Client](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo), that implement a full-featured REST testing environment that allows all HTTP operations.
+
+<img src="./../resources/arc_screenshot.png">
+
+Dedicated applications such as [Insomnia](https://insomnia.rest/) are also available.
+
+<img src="./../resources/insomnia_screenshot.png">
+
+Each tool has unique advantages and use cases to offer to the Cytoscape App developer when dealing with App automation.
