@@ -110,9 +110,17 @@ At this point, if the request to the App cannot succeed, the App should produce 
 }
 ```
 
-#### Example App
+#### Example Usage
 
-The [Diffusion App](https://github.com/idekerlab/diffusion) makes extensive use of the CIResponse and CIError models to deliver data and report errors.
+The [Diffusion App](https://github.com/idekerlab/diffusion) makes extensive use of the CIResponse and CIError models to deliver data and report errors. Diffusion uses a dependency to import these models, using the following code snippet from the Diffusion pom.xml file:
+
+```xml
+<dependency>
+   <groupId>org.cytoscape-ci</groupId>
+   <artifactId>ci-bridge-impl</artifactId>
+   <version>0.0.1-SNAPSHOT</version>
+</dependency>
+```
 
 ## Error Handling
 
