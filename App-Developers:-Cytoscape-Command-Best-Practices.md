@@ -18,7 +18,7 @@ The above code snippet specifies that the Tunable field is intended for inclusio
 
 ## Documentation 
 [//]: # (DO This section will have to be updated when 3.6 API is released)
-Several fields and parameters exist to provide users with documentation about commands. This documentation becomes available in both the Command Line, and in the CyREST Command API Swagger.
+Several fields and parameters exist to provide users with documentation about commands. This documentation becomes available in both the Command Line, accessible through via _Tools --> Command Line Dialog_ in the Cytoscape menu bar, and in the CyREST Command API Swagger, accessible through via _Help --> Automation --> CyREST Command API_ in the Cytoscape menu bar.
 
 ### Command Description
 
