@@ -5,5 +5,5 @@
 * #### [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps)
 * #### [Accessing Automation](./App-Developers:-Accessing-Automation)
 * #### [Integration Testing](./App-Developers:-Integration-Testing)
-* #### [App Best Practices](./App-Developers:-App-Best-Practices)
+* #### [App Best Practices](./App-Developers:-JAX-RS-Best-Practices)
 * #### [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
