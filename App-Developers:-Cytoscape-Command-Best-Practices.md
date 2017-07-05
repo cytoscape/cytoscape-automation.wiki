@@ -49,6 +49,7 @@ The command description can then be seen in two locations: the Command Line Dial
 
 <img src="./resources/command_description_swagger_ui.png">
 
+
 Since the space allotted to this description is limited in both cases, any text in a description should be kept informative, but brief.
 
 ### Tunable Description
@@ -69,3 +70,5 @@ Tunable descriptions can then be seen in two locations: the Command Line Dialog 
 #### Swagger UI Tunable Descriptions
 
 <img src="./resources/tunable_description_swagger_ui.png">
+
+Since the space allotted to this description is limited in both cases, any text in a description should be kept informative, but brief.
