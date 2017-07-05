@@ -1,6 +1,6 @@
 When developing Apps that enable automation, observing best practices in coding and design can greatly improve the accessibility of that automation, its interaction with other Apps and services, and aid in tracing any errors during testing and in runtime.
 
-This page documents best practices for App developers who are enabling automation features as Cytoscape Functions. For Cytoscape Commands, see XXXXXXXXXXXXXXXXXXXXXXX.
+This page documents best practices for App developers who are enabling automation features as Cytoscape Functions. For Cytoscape Commands, see [Cytoscape Command Best Practices](App-Developers:-Cytoscape-Command-Best-Practices).
 
 ## App Resource Paths
 
@@ -117,3 +117,7 @@ The [Diffusion App](https://github.com/idekerlab/diffusion) makes extensive use 
 ## Error Handling
 
 All App automation operations should return meaningful, human interpretable errors when they fail. Returning a stack trace, or worse, returning a generic 500 error with no information at all, should be avoided at all costs. The [CIResponse](#ciresponse) model was designed to coherently report errors, and the use of that model is strongly encouraged.
+
+## Documentation
+
+CyREST recognizes Swagger annotations, and uses them to create rich and interactive documentation. Using Swagger to annotate your Cytoscape Functions is a highly encouraged best practice and is covered in detail in the [Swagger Best Practices wiki page](./App-Developers:-Swagger-Best-Practices).
