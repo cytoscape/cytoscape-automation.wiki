@@ -14,7 +14,7 @@ For more information, see the [Cytoscape Automation FAQ](https://docs.google.com
 
 With the wide variety of approaches available for adding functionality to Cytoscape through apps, the process of enabling automation can involve many decisions, yielding different results. We have organized some of the major ones into the chart below. 
 
-<img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/add_automation_chart.png">
+<img src="./../resources/add_automation_chart.png">
 
 The end result is automation that falls into three categories (best to worst):
 1. Automated App
@@ -98,7 +98,7 @@ Take note that a POJO class called ```DiffusionResultColumns``` is referenced, b
 
 Exposing our TaskFactories as commands and offering usable feedback for users was a definite improvement, however, the documentation exposed to users was less informative than we wanted (or called for in the [App Developer Swagger Best Practices](https://github.com/cytoscape/cytoscape-automation/wiki/App-Developers:-Swagger-Best-Practices) Page). The state of the documentation at this point is illustrated in the Swagger UI shown below:
 
-<img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_command_swagger.png">
+<img src="./../resources/diffusion_command_swagger.png">
 
 [//]: # (BD If you would have stopped with Cytoscape Commands, could you have achieved our best practices for the Commands endpoints alone? What annotations would have achieved this? DO We can't achieve best practices until the 3.6 API is released, in which case this section should be updated)
 
@@ -138,7 +138,7 @@ public Response diffuseWithOptions(
 
 The result of this code is the Swagger UI that is rendered below:
 
-<img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_swagger.png">
+<img src="./../resources/diffusion_swagger.png">
 
 This is much more in line with our best practices requirements. 
 
@@ -165,7 +165,7 @@ The annotations in the code snippets below are responsible for assigning a short
 
 The resulting section of the Swagger UI is below.
 
-<img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_swagger_notes.png">
+<img src="./../resources/diffusion_swagger_notes.png">
 
 #### Input Models
 
@@ -206,7 +206,7 @@ The resulting input JSON expected by CyREST will look like the example below:
 
 In the Swagger UI, this combination of input Parameters will be presented in the following section:
 
-<img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_swagger_input.png">
+<img src="./../resources/diffusion_swagger_input.png">
 
 #### Output Model
 
@@ -253,7 +253,7 @@ Before the above JSON reaches the caller, the DiffusionResultColumn JSON will be
 
 In the Swagger UI, this will be presented in the following section:
 
-<img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_swagger_output.png">
+<img src="./../resources/diffusion_swagger_output.png">
 
 There are other supporting classes methods in the ```org.cytoscape.diffusion.internal.rest``` package, but examining these are left as an optional exercise for interested developers. 
 
