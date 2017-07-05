@@ -13,6 +13,6 @@ How to access an Apps automation features from clients, web browsers, and the Sw
 ### [Integration Testing](./App-Developers:-Integration-Testing)
 How to write integration tests in a scripting language to test your App
 ### [JAX-RS Best Practices](./App-Developers:-JAX-RS-Best-Practices)
-Best practices for App Developers to follow when implementing automation in their Apps.
+Best practices for App Developers to follow when implementing Cytoscape Functions through JAX-RS in their Apps.
 ### [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
 Best practices for App Developers to follow when documenting their App's automation functions. 
