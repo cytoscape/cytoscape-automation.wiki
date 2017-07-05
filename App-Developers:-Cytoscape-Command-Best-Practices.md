@@ -16,6 +16,56 @@ When creating a task that contains Tunables, it is important to be aware of the 
 
 The above code snippet specifies that the Tunable field is intended for inclusion in both the Cytoscape GUI and in the Cytoscape Command Line. Options exist for Tunables that are in the GUI only (Tunable.GUI_CONTEXT) and non-GUI (Tunable.NOGUI_CONTEXT). It is important that no Tunables required for the execution of the Task via automation are of the Tunable.GUI_CONTEXT type.
 
-## Documentation
-
+## Documentation 
+[//]: # (DO This section will have to be updated when 3.6 API is released)
 Several fields and parameters exist to provide users with documentation about commands. This documentation becomes available in both the Command Line, and in the CyREST Command API Swagger.
+
+### Command Description
+
+The ServiceProperties.COMMAND_DESCRIPTION property is set when a service is registered, and can be seen in the code snippet below:
+
+```java
+String returnAValueDescription = "Add two numbers (a and b) and return their value using ObservableTask.";
+		
+Properties returnAValueTaskFactoryProperties = new Properties();
+
+...
+
+returnAValueTaskFactoryProperties.setProperty(COMMAND_DESCRIPTION,  returnAValueDescription);
+
+...
+
+TaskFactory returnAValueTaskFactory = new ReturnAValueTaskFactory();
+registerAllServices(bc, returnAValueTaskFactory, returnAValueTaskFactoryProperties);
+```
+
+The command description can then be seen in two locations: the Command Line Dialog and the Swagger UI.
+
+#### Command Line Dialog Command Description
+
+<img src="./resources/command_description_cytoscape_ui.png">
+
+#### Swagger UI Command Description
+
+<img src="./resources/command_description_swagger_ui.png">
+
+Since the space allotted to this description is limited in both cases, any text in a description should be kept informative, but brief.
+
+### Tunable Description
+
+The Tunable description field can be set for any Tunable annotation to provide a brief description. An example implementation can be seen in the code snippet below:
+
+```java
+@Tunable (description="Value A")
+public Double a = 0.1;
+```
+
+Tunable descriptions can then be seen in two locations: the Command Line Dialog and the Swagger UI.
+
+#### Command Line Dialog Tunable Descriptions
+
+<img src="./resources/tunable_description_cytoscape_ui.png">
+
+#### Swagger UI Tunable Descriptions
+
+<img src="./resources/tunable_description_swagger_ui.png">
