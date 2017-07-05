@@ -96,7 +96,7 @@ Take note that a POJO class called ```DiffusionResultColumns``` is referenced, b
 
 ### Improving the User Experience via Cytoscape Functions
 
-Exposing our TaskFactories as commands and offering usable feedback for users was a definite improvement, however, the documentation exposed to users was less informative than we wanted (or called for in the [App Developer Swagger Best Practices](https://github.com/cytoscape/cytoscape-automation/wiki/App-Developers:-Swagger-Best-Practices)). The state of the documentation at this point is illustrated in the Swagger UI shown below:
+Exposing our TaskFactories as commands and offering usable feedback for users was a definite improvement, however, the documentation exposed to users was less informative than we wanted (or called for in the [App Developer Swagger Best Practices](https://github.com/cytoscape/cytoscape-automation/wiki/App-Developers:-Swagger-Best-Practices) Page). The state of the documentation at this point is illustrated in the Swagger UI shown below:
 
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_command_swagger.png">
 
@@ -136,13 +136,52 @@ public Response diffuseWithOptions(
 }
 ```
 
-The entire method creates data to pass to the TaskFactory tunables and then returns the generated results. Two areas worth examining in this implementation are how we defined the Input and Output Models, which are used by CyREST to generate the JSON message and response bodies for the function.
+The result of this code is the Swagger UI that is rendered below:
 
-For a more detailed explanation of adding automation with JAX-RS and Swagger see the [CyREST Basic](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-basic-sample) and [CyREST Best Practices](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-best-practices-sample) Sample Apps.
+<img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_swagger.png">
 
-#### Input Model
+This is much more in line with our best practices requirements. 
 
-From the above code, ```java @ApiParam(value = "Diffusion Parameters", required = true) DiffusionParameters diffusionParameters``` defines the input model as DiffusionParameters.
+Functionally, the ```diffuseWithOptions(...)``` method creates data to pass to the TaskFactory Tunables and then returns the generated results. The Input and Output Models, defined by the DiffusionParameters and DiffusionResultColumns, are used by CyREST to generate the JSON message and response bodies for the function.
+
+Below, we will examine the various annotations and models in the code above and see how they were used to create our function and its documentation. For a more detailed explanation of adding automation with JAX-RS and Swagger see the [CyREST Basic](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-basic-sample) and [CyREST Best Practices](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-best-practices-sample) Sample Apps.
+
+#### Operation Annotations
+
+The annotations in the code snippets below are responsible for assigning a short summary of the operation as well as implementation notes to be included in the Swagger UI.
+
+```java
+   public static final String GENERIC_SWAGGER_NOTES = "Diffusion will send the selected network view and its selected nodes to "
+      + "a web-based REST service to calculate network propagation. Results are returned and represented by columns "
+      + "in the node table." + '\n' + '\n'
+      + "Columns are created for each execution of Diffusion and their names are returned in the response."  + '\n' + '\n';
+```
+
+```java
+@ApiOperation(value = "Execute Diffusion Analysis on a Specific Network View with Options",
+	notes = GENERIC_SWAGGER_NOTES, //These notes are repeated throughout our Swagger, so are defined in a static variable.
+	...)
+```
+
+The resulting section of the Swagger UI is below.
+
+<img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_swagger_notes.png">
+
+#### Input Models
+
+The annotations in the code below are responsible for setting several input parameters for our operation:
+
+```java
+@Path("{networkSUID}/views/{networkViewSUID}/diffuse_with_options")
+...
+public Response diffuseWithOptions(
+@ApiParam(value="Network SUID (see GET /v1/networks)") @PathParam("networkSUID") long networkSUID, @ApiParam(value="Network View SUID (see GET /v1/networks/{networkId}/views)") @PathParam("networkViewSUID") long networkViewSUID, 
+@ApiParam(value = "Diffusion Parameters", required = true) DiffusionParameters diffusionParameters)
+```
+
+```networkSUID``` and ```networkViewSUID``` are automatically derived from the path of the request, which is defined by ```@Path("{networkSUID}/views/{networkViewSUID}/diffuse_with_options")```. For example, a call to ```/diffusion/v1/52/views/770/diffuse_with_options``` will call the method with a networkSUID of 52 and a networkViewSUID of 770.
+
+The code, ```java @ApiParam(value = "Diffusion Parameters", required = true) DiffusionParameters diffusionParameters``` defines the input model for ```diffuseWithOptions(...)``` as DiffusionParameters.
 
 The code snippet below is from the DiffusionParameters class, and demonstrates all the annotations that build the Swagger documentation for the input model:
 
@@ -156,7 +195,7 @@ public class DiffusionParameters {
 }
 ```
 
-The resulting input JSON will look like the example below:
+The resulting input JSON expected by CyREST will look like the example below:
 
 ```json
 {
@@ -164,6 +203,10 @@ The resulting input JSON will look like the example below:
   "time": 0.1
 }
 ```
+
+In the Swagger UI, this combination of input Parameters will be presented in the following section:
+
+<img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_swagger_input.png">
 
 #### Output Model
 
@@ -208,11 +251,13 @@ Before the above JSON reaches the caller, the DiffusionResultColumn JSON will be
 }
 ```
 
-There are other supporting classes methods in the ```org.cytoscape.diffusion.internal.rest``` package which can be examined in more detail outside of this tutorial. 
+In the Swagger UI, this will be presented in the following section:
 
-The results of these changes were a set of REST operations that had well defined and documented functionality, parameters, and output. The Swagger UI generated by the code above is shown below.
+<img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_swagger_output.png">
 
-<img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/diffusion_swagger.png">
+There are other supporting classes methods in the ```org.cytoscape.diffusion.internal.rest``` package, but examining these are left as an optional exercise for interested developers. 
+
+The results of these changes were a set of REST operations that had well defined and documented functionality, parameters, and output.
 
 
 
