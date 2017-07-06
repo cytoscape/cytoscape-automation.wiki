@@ -1,4 +1,4 @@
-Apps developed using the [Cytoscape App Ladder](http://wiki.cytoscape.org/Cytoscape_3/AppDeveloper/Cytoscape_App_Ladder) or other paths add functionality to the Cytoscape GUI. App developers can enable apps for use in scripting and external programming environments, and the best approach depends on how the app code is structured and the intended user community.
+Apps developed using the [Cytoscape App Ladder](http://wiki.cytoscape.org/Cytoscape_3/AppDeveloper/Cytoscape_App_Ladder) or other paths add functionality to the Cytoscape GUI. App developers can now enable apps for use in scripting and external programming environments, and the best approach depends on how the app code is structured and the intended user community.
 
 This page describes trade-offs involving app code structure, target community and effort involved in enabling automation in an app.
 
