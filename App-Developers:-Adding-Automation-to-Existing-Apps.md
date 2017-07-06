@@ -1,6 +1,6 @@
 Apps developed using the [Cytoscape App Ladder](http://wiki.cytoscape.org/Cytoscape_3/AppDeveloper/Cytoscape_App_Ladder) or other paths add functionality to the Cytoscape GUI. App developers can now enable apps for use in scripting and external programming environments, and the best approach depends on how the app code is structured and the intended user community.
 
-This page describes trade-offs involving app code structure, target community and effort involved in enabling automation in an app.
+This page describes trade-offs involving app code structure, target community and effort involved in enabling automation in an app. 
 
 The main choices focus on whether the app will expose Cytoscape Commands, Cytoscape Functions or both: 
 
@@ -171,6 +171,8 @@ The resulting section of the Swagger UI is below.
 
 #### Input Models
 
+[BD] Let's talk more about the @Path, @Get (etc), and params ... and how they form the input model. It needs to be clear how to build a path, that a path is appended to "http://localhost:1234/" by the user, etc. I think we document this elsewhere ... let's find it and reference it from here.
+
 The annotations in the code below are responsible for setting several input parameters for our operation:
 
 ```java
@@ -213,6 +215,8 @@ In the Swagger UI, this combination of input Parameters will be presented in the
 #### Output Model
 
 Similarly to how DiffusionParameters defines the json, the taskObserver.response field is a CIResponse object, which in turn contains a ```DiffusionResultColumns``` object in the data field. The CIResponse object is defined elsewhere in the CI API, but we define the ```DiffusionResultColumns``` model in the code snippet below:
+
+[BD] link to CIResponse definition
 
 ```java
 @ApiModel(value="Diffusion Result Columns")
