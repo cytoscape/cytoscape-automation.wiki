@@ -18,11 +18,11 @@ With the wide variety of approaches available for adding functionality to Cytosc
 
 The end result is automation that falls into three categories (best to worst):
 1. Automated App
-   * This app's code can be updated and re-released with JAX-RS and Swagger Annotations, registered TaskFactory instances as Commands. This gives ownership of the automation operations directly to the App developers. 
+   * You can update your app's code to contain JAX-RS and Swagger Annotations (to implement Functions) and registered TaskFactory instances (to implement Commands).  
 2. Shimmed CyREST App
-   * This app cannot be updated at the code level, possibly because the code is not public. However, it exposes some services to the OSGi context, such as TaskFactories, which Cytoscape core developers can improve the interface to by writing a JAX-RS shim as part of CyREST itself. The shim would also add Swagger documentation and manage parameters and output.
+   * Your app's code cannot be updated, possibly because you don't have the source or it cannot be rebuilt. However, it exposes some services to the OSGi context, such as TaskFactories. Cytoscape core developers can create JAX-RS and Swagger annotations as part of CyREST itself.
 3. App is GUI Only
-   * This app is reliant on real-time GUI interaction, or it exposes no code or services that would enable automation.
+   * Your app is reliant on real-time GUI interaction, or it exposes no code or services that would enable automation.
 
 As we previously mentioned, there are many decisions to be made when considering the route to take in adding automation to an app, and these all depend on the unique situation that each app presents. To illustrate some of this process, we offer a case study of how automation was added to the Diffusion App. 
 
@@ -30,12 +30,12 @@ As we previously mentioned, there are many decisions to be made when considering
 
 The [Diffusion app](http://apps.cytoscape.org/apps/diffusion) allows users of Cytoscape to interact with the Diffusion web service to analyze networks. The current code for this app resides in [this GitHub repository](https://github.com/idekerlab/Diffusion).
 
-For the purpose of studying how automation was added, we will use two snapshots of the repository, which be can referenced if necessary with the following links:
+For the purpose of studying how automation was added, we maintain two snapshots of the repository, which be can referenced if necessary with the following links:
 
 * [Before Automation](https://github.com/idekerlab/Diffusion/tree/98f96958c52be05154d5bbd2c1cd0e1f157f509c)
 * [After Automation](https://github.com/idekerlab/Diffusion/tree/0ec3cef81b8c0f0f6b271cbdc278620fe5ed31fa)
 
-Our automation first leverages existing Diffusion TaskFactories to create Cytoscape Commands and appropriate Swagger documentation. When limitations in the available documentation and return values become apparent, we then work to expose Cytoscape Functions through JAX-RS to allow more complex and natural function calls and clearer Swagger documentation.
+Our automation first leverages existing Diffusion TaskFactories to create Cytoscape Commands and appropriate Swagger documentation. When limitations of Commands become apparent (e.g., limited choices for documentation, parameter and return value complexity, and granularity), we then work to expose Cytoscape Functions through explicit JAX-RS and Swagger annotations.
 
 ### Identifying Automatable Operations
 
@@ -92,7 +92,7 @@ public <R> R getResults(Class<? extends R> type) {
 }
 ```
 
-Take note that a POJO class called ```DiffusionResultColumns``` is referenced, but is not accessed by the Command Line Dialog directly (only ```String``` results are returned in the Command Line Dialog). We will examine in detail in the [Output Model](#output-model) section below why this was done. 
+Take note that a POJO class called ```DiffusionResultColumns``` is referenced, but is not accessible by Cytoscape's [Command Line Dialog](http://manual.cytoscape.org/en/stable/Command_Tool.html#command-tool) directly (only ```String``` results are returned in the Command Line Dialog). We will examine in detail in the [Output Model](#output-model) section below why this was done. 
 
 ### Improving the User Experience via Cytoscape Functions
 
