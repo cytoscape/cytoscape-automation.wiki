@@ -76,7 +76,7 @@ For a more detailed explanation of adding automation with TaskFactories see the 
 
 ### Improving Input and Output
 
-One limiting aspect of the previous implementation was that ```DiffuseSelectedTask``` and ```DiffuseSelectedWithOptionsTask``` offered no feedback to the Command Line or REST caller. The data produced by the each operation was saved to columns in the node table. To return this data, ```DiffuseSelectedTask``` was expanded to store the names of the new columns, and return them via the ```getResults(Class)``` method of the ```ObservableTask``` interface.
+One limiting aspect of the previous implementation was that ```DiffuseSelectedTask``` and ```DiffuseSelectedWithOptionsTask``` offered no feedback to the Command Line or REST caller (e.g., the data produced by the each operation, which was saved to columns in the node table). To return this data, ```DiffuseSelectedTask``` was expanded to store the names of the new columns, and return them via the ```getResults(Class)``` method of the ```ObservableTask``` interface.
 
 ```java
 @Override
