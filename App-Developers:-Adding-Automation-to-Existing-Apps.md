@@ -4,7 +4,7 @@ This page describes trade-offs involving app code structure, target community an
 
 The main choices focus on whether the app will expose Cytoscape Commands, Cytoscape Functions or both: 
 
-**Cytoscape Commands** are most suited to operations whose parameters have simple structure and are easily accessed via a script, though they can be accessed from a programming language.
+**[Cytoscape Commands](http://manual.cytoscape.org/en/stable/Command_Tool.html#command-tool)** are most suited to operations whose parameters have simple structure and are easily accessed via a script, though they can be accessed from a programming language.
 
 **Cytoscape Functions** are best suited for complex parameters and are best accessed from a programming language. 
 
