@@ -2,7 +2,7 @@
 # Cytoscape Automation Wiki
 
 This wiki contains supporting documentation for Cytoscape Automation scripters and developers.
-## Scripters
+## Scripter Writers
 ### [Workflow Index](./Workflow-Index)
 An index of links to useful Workflows in scripting languages such as R and Python
 ## App Developers
