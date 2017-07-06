@@ -76,7 +76,7 @@ For a more detailed explanation of adding automation with TaskFactories see the 
 
 ### Improving Input and Output
 
-One limiting aspect of the previous implementation was that ```DiffuseSelectedTask``` and ```DiffuseSelectedWithOptionsTask``` offered no feedback to the Command Line or REST caller. The data produced by the each operation was saved to columns in the node table. To improve this, ```DiffuseSelectedTask``` was expanded to store the names of the new columns, and return them via the ```getResults(Class)``` method of the ```ObservableTask``` interface.
+One limiting aspect of the previous implementation was that ```DiffuseSelectedTask``` and ```DiffuseSelectedWithOptionsTask``` offered no feedback to the Command Line or REST caller. The data produced by the each operation was saved to columns in the node table. To return this data, ```DiffuseSelectedTask``` was expanded to store the names of the new columns, and return them via the ```getResults(Class)``` method of the ```ObservableTask``` interface.
 
 ```java
 @Override
@@ -96,7 +96,7 @@ Take note that a POJO class called ```DiffusionResultColumns``` is referenced, b
 
 ### Improving the User Experience via Cytoscape Functions
 
-Exposing our TaskFactories as commands and offering usable feedback for users was a definite improvement, however, the documentation exposed to users was less informative than we wanted (or called for in the [App Developer Swagger Best Practices](https://github.com/cytoscape/cytoscape-automation/wiki/App-Developers:-Swagger-Best-Practices) Page). The state of the documentation at this point is illustrated in the Swagger UI shown below:
+Exposing our TaskFactories as Commands and offering usable feedback for users was a definite improvement, however, the documentation exposed to users was less informative than we wanted (or called for in the [App Developer Swagger Best Practices](https://github.com/cytoscape/cytoscape-automation/wiki/App-Developers:-Swagger-Best-Practices) Page). The state of the documentation at this point is illustrated in the Swagger UI shown below:
 
 <img src="./resources/diffusion_command_swagger.png">
 
@@ -214,7 +214,7 @@ In the Swagger UI, this combination of input Parameters will be presented in the
 
 #### Output Model
 
-Similarly to how DiffusionParameters defines the json, the taskObserver.response field is a CIResponse object, which in turn contains a ```DiffusionResultColumns``` object in the data field. The CIResponse object is defined elsewhere in the CI API, but we define the ```DiffusionResultColumns``` model in the code snippet below:
+Similarly to how DiffusionParameters defines the JSON, the taskObserver.response field is a CIResponse object, which in turn contains a ```DiffusionResultColumns``` object in the data field. The CIResponse object is defined elsewhere in Cytoscape, but we define the ```DiffusionResultColumns``` model in the code snippet below:
 
 [BD] link to CIResponse definition
 
