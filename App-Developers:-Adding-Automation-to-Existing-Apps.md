@@ -185,7 +185,8 @@ public Response diffuseWithOptions(
 
 ```networkSUID``` and ```networkViewSUID``` are automatically derived from the path of the request, which is defined by ```@Path("{networkSUID}/views/{networkViewSUID}/diffuse_with_options")```. For example, a call to ```/diffusion/v1/52/views/770/diffuse_with_options``` will call the method with a networkSUID of 52 and a networkViewSUID of 770.
 
-The code, ```java @ApiParam(value = "Diffusion Parameters", required = true) DiffusionParameters diffusionParameters``` defines the input model for ```diffuseWithOptions(...)``` as DiffusionParameters.
+The code is ```@ApiParam(value = "Diffusion Parameters", required = true) DiffusionParameters diffusionParameters``` 
+ defines the input model for ```diffuseWithOptions(...)``` as DiffusionParameters.
 
 The code snippet below is from the DiffusionParameters class, and demonstrates all the annotations that build the Swagger documentation for the input model:
 
@@ -199,7 +200,7 @@ public class DiffusionParameters {
 }
 ```
 
-The resulting input JSON expected by CyREST will look like the example below:
+This code enables CyREST to construct a JSON structure corresponding to the input model below:
 
 ```json
 {
@@ -208,13 +209,13 @@ The resulting input JSON expected by CyREST will look like the example below:
 }
 ```
 
-In the Swagger UI, this combination of input Parameters will be presented in the following section:
+In the Swagger UI, this combination of input parameters will be presented in the following section:
 
 <img src="./resources/diffusion_swagger_input.png">
 
 #### Output Model
 
-Similarly to how DiffusionParameters defines the JSON, the taskObserver.response field is a CIResponse object, which in turn contains a ```DiffusionResultColumns``` object in the data field. The CIResponse object is defined elsewhere in Cytoscape, but we define the ```DiffusionResultColumns``` model in the code snippet below:
+Similarly to how DiffusionParameters defines the input model, the taskObserver.response value is a CIResponse object, which in turn contains a ```DiffusionResultColumns``` object in the data field or a history in the errors field. The CIResponse object is defined elsewhere in Cytoscape, but we define the ```DiffusionResultColumns``` model in the code snippet below:
 
 [BD] link to CIResponse definition
 
@@ -229,7 +230,7 @@ public class DiffusionResultColumns {
 }
 ```
 
-The resulting JSON from DiffusionResultColumns will look like the example below:
+The JSON corresponding to DiffusionResultColumns will look like the example below:
 
 ```json
 {
@@ -246,20 +247,32 @@ Before the above JSON reaches the caller, the DiffusionResultColumn JSON will be
     "heatColumn": "diffusion_output_heat",
     "rankColumn": "diffusion_output_rank"
   },
-  "errors": [
-    {
-      "status": 0,
-      "type": "string",
-      "message": "string",
-      "link": "string"
-    }
-  ]
+  "errors": []
 }
 ```
 
 In the Swagger UI, this will be presented in the following section:
 
 <img src="./resources/diffusion_swagger_output.png">
+
+Had the Function call returned an error, no data value would have been returned, but the cause of the error would have been:
+
+```json
+{
+  "data": {},
+  "errors": [
+    {
+      "status": 500,
+      "type": "asdfasdfasdfasdfsd",
+      "message": "asdfasdfasdfasdfa",
+      "link": "adsfadsfasdfasd"
+    }
+  ]
+}
+```
+
+For more information on the CIResponse structure, see xxxxxxxxxxxxxxxxxxx.
+[BD] link to CIResponse definition
 
 There are other supporting classes methods in the ```org.cytoscape.diffusion.internal.rest``` package, but examining these are left as an optional exercise for interested developers. 
 
