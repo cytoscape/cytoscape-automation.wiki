@@ -236,9 +236,7 @@ In the Swagger UI, this combination of input parameters will be presented in the
 
 #### Output Model
 
-Similarly to how DiffusionParameters defines the input model, the taskObserver.response value is a CIResponse object, which in turn contains a ```DiffusionResultColumns``` object in the data field or a history in the errors field. The CIResponse object is defined elsewhere in Cytoscape, but we define the ```DiffusionResultColumns``` model in the code snippet below:
-
-[BD] link to CIResponse definition
+Similarly to how DiffusionParameters defines the input model, the taskObserver.response value is a CIResponse object, which is defined in the [CIResponse section of the JAX RS Best Practices](./App-Developers:-JAX-RS-Best-Practices#ciresponse). The CIResponse contains a ```DiffusionResultColumns``` object in the data field or, if an error occurred, a list of errors in the errors field. We define the ```DiffusionResultColumns``` model in the code snippet below:
 
 ```java
 @ApiModel(value="Diffusion Result Columns")
@@ -292,8 +290,7 @@ Had the Function call returned an error, no data value would have been returned,
 }
 ```
 
-For more information on the CIResponse structure, see xxxxxxxxxxxxxxxxxxx.
-[BD] link to CIResponse definition
+For more information on errors in the CIResponse structure, see the [Error Details section of the JAX-RS Best Practices page](./App-Developers:-JAX-RS-Best-Practices#error-details).
 
 There are other supporting classes methods in the ```org.cytoscape.diffusion.internal.rest``` package, but examining these are left as an optional exercise for interested developers. 
 
