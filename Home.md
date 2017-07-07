@@ -22,9 +22,9 @@ How to write integration tests in a scripting language to test your App
 ### [Sample Apps](./../tree/master/for-app-developers)
 A collection of sample Apps that implement Cytoscape Automation
 ### Best Practices
-#### [JAX-RS Best Practices](./App-Developers:-JAX-RS-Best-Practices)
-Best practices for App Developers to follow when implementing Cytoscape Functions through JAX-RS in their Apps.
-### [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
-Best practices for App Developers to follow when documenting their App's automation functions.
-### [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
-Best practices for App Developers to follow when Implementing Cytoscape Commands.
+* [JAX-RS Best Practices](./App-Developers:-JAX-RS-Best-Practices)
+... to follow when implementing Cytoscape Functions through JAX-RS in their Apps.
+* [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
+... to follow when documenting automation functions.
+* [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
+... to follow when implementing Cytoscape Commands.
