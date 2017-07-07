@@ -6,8 +6,8 @@ To submit your own workflow, [open a new Issue with a 'workflow submission' labe
 
 ## Cytoscape Command Line Script
 
-## R 
+## [R](./../../tree/master/for-scripters/R) 
 
-## Python 
+## [Python](./../../tree/master/for-scripters/Python) 
 
 ## JavaScript 
