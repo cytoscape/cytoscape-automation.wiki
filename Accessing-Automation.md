@@ -1,4 +1,6 @@
-As you create Commands and Functions, you will likely want to test them and share them with others. This section explains how to access the automation features in your app by various methods. 
+Sometimes it is necessary to use Commands and Functions outside of a scripting environment, to explore the features of existing automation or test automation that you have developed in your App. This section explains how to access the automation features in an app by various methods.
+
+For accessing Commands and Functions through scripts, see [Cytoscape Automation for Script Writers](https://github.com/cytoscape/cytoscape-automation/tree/master/for-scripters).
 
 ## Execution requirements
 
@@ -11,7 +13,7 @@ The following requirements are necessary for any of these methods:
 
 ## Accessing through CyREST's Swagger UI
 
-If you have implemented valid Swagger annotations for your Functions, or included the necessary documentation for TaskFactories registered as Commands, your automation features will be exposed in CyREST's in-application Swagger UI. The CyREST App provides a Help sub-menu called Automation, accessible through via _Help --> Automation_ in the Cytoscape menu bar, which allows access to two API's that cab be displayed as Swagger pages in your web browser.
+If you are accessing a Function with Swagger documentation, or a well documented Command, automation features will be exposed in CyREST's in-application Swagger UI. The CyREST App provides a Help sub-menu called Automation, accessible through via _Help --> Automation_ in the Cytoscape menu bar, which allows access to two API's that cab be displayed as Swagger pages in your web browser.
 
 * Functions (as JAX-RS annotated operations) are available through the _CyREST API_ menu item.
 * Commands (as TaskFactories implementing the commands API) are available through the _CyREST Command API_ menu item.
@@ -20,7 +22,7 @@ Swagger gives readers access to documentation on path parameters, query paramete
 
 ## Accessing through a Web Browser
 
-HTTP GET operations (i.e., Commands and some Functions) are very easy to execute through a web browser, such as Google Chrome, as they require no message body to be included. Any operation can be requested by entering its path in the browser's URL area (e.g., ```http://localhost:1234/v1/```).
+HTTP GET operations (i.e., Commands and some Functions) are very easy to execute through a web browser, such as Google Chrome, as they require no message body to be included. Any operation can be requested by entering its path in the browser's URL area (e.g., ```http://localhost:1234/v1/```). If you are an App developer, you will have set the path for your function or command yourself. To find a list of existing operations and paths, you can [explore the Swagger UI](#accessing-through-cyrests-swagger-ui).
 
 Experiment: See simple CyREST-based Cytoscape access via a browser:
 1. Start Cytoscape and a web browser. 
@@ -54,4 +56,4 @@ Dedicated applications such as [Insomnia](https://insomnia.rest/) are also avail
 
 <img src="./resources/insomnia_screenshot.png">
 
-Each tool has unique advantages and use cases to offer to the Cytoscape App developer when dealing with App automation.
+Each tool has unique advantages and use cases to offer to the Cytoscape scripter or developer when dealing with App automation.
