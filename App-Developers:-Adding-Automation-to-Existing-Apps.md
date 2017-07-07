@@ -274,7 +274,7 @@ In the Swagger UI, this will be presented in the following section:
 
 <img src="./resources/diffusion_swagger_output.png">
 
-Had the Function call returned an error, no data value would have been returned, but the cause of the error would have been:
+Had the Function call encountered an error, such as a Cytoscape session with no current view, no data value would have been returned, but the cause of the error would have been included in the errors list similarly to the response below:
 
 ```json
 {
@@ -290,7 +290,7 @@ Had the Function call returned an error, no data value would have been returned,
 }
 ```
 
-Note that the error message for is human readable, and that the error type urn is clearly bound to the particular app, app version, and operation. This follows best practices for using errors in the CIResponse structure, which are defined in the [Error Details section of the JAX-RS Best Practices page](./App-Developers:-JAX-RS-Best-Practices#error-details).
+Note that the error message for is human readable, and that the error type URN is clearly bound to the particular app, app version, and operation. This follows best practices for using errors in the CIResponse structure, which are defined in the [Error Details section of the JAX-RS Best Practices page](./App-Developers:-JAX-RS-Best-Practices#error-details).
 
 There are other supporting classes methods in the ```org.cytoscape.diffusion.internal.rest``` package, but examining these are left as an optional exercise for interested developers. 
 
