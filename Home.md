@@ -2,9 +2,16 @@
 # Cytoscape Automation Wiki
 
 This wiki contains supporting documentation for Cytoscape Automation scripters and developers.
-## Scripter Writers
+
+### [FAQ](https://docs.google.com/document/d/1QTrT-9ylhI4OX5DkauMo2ujLIqeg3WDUDwl77KLtfVY/edit#)
+Frequently Asked Questions about Cytoscape Automation
+### [Accessing Automation](./Accessing-Automation)
+How to automate Cytoscape via other programs, such as web browsers and HTTP clients.
+## Scripters
 ### [Workflow Index](./Workflow-Index)
 An index of links to useful Workflows in scripting languages such as R and Python
+### [Sample Scripts](./../tree/master/for-scripters)
+A collection of sample scripts that use Cytoscape Automation.
 ## App Developers
 ### [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps)
 How to add Automaton to an App you are developing.
@@ -18,3 +25,5 @@ Best practices for App Developers to follow when implementing Cytoscape Function
 Best practices for App Developers to follow when documenting their App's automation functions.
 ### [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
 Best practices for App Developers to follow when Implementing Cytoscape Commands.
+### [Sample Apps](./../tree/master/for-app-developers)
+A collection of sample Apps that implement Cytoscape Automation
