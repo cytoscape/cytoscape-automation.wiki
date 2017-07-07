@@ -12,17 +12,11 @@ For more information, see the [Cytoscape Automation FAQ](https://docs.google.com
 
 ## Implementation and Functionality Decisions
 
-With the wide variety of approaches available for adding functionality to Cytoscape through apps, the process of enabling automation can involve many decisions, yielding different results. We have organized some of the major ones into the chart below. 
+Adding automation via Commands or Functions can involve different trade-offs and considerations. The cost of implementing either method is subjective to the nature of the App and its code, as well as the individual developers competencies, preferences, and skills. We've outlined some key benefits and drawbacks that might influence automation implementation in the chart below:
 
 <img src="./resources/add_automation_chart.png">
 
-The end result is automation that falls into three categories (best to worst):
-1. Automated App
-   * You can update your app's code to contain JAX-RS and Swagger Annotations (to implement Functions) and registered TaskFactory instances (to implement Commands).  
-2. Shimmed CyREST App
-   * Your app's code cannot be updated, possibly because you don't have the source or it cannot be rebuilt. However, it exposes some services to the OSGi context, such as TaskFactories. Cytoscape core developers can create JAX-RS and Swagger annotations as part of CyREST itself.
-3. App is GUI Only
-   * Your app is reliant on real-time GUI interaction, or it exposes no code or services that would enable automation.
+Regardless of which method or combination of methods is used, the end result should always be an App with clearly documented automation that provides benefit to scripters and coders.
 
 As we previously mentioned, there are many decisions to be made when considering the route to take in adding automation to an app, and these all depend on the unique situation that each app presents. To illustrate some of this process, we offer a case study of how automation was added to the Diffusion App. 
 
