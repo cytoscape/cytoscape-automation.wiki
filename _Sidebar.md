@@ -2,7 +2,7 @@
 ### Scripters
 * #### [Workflow Index](./Workflow-Index)
 
-* #### [Sample Scripts](./../for-scripters)
+* #### [Sample Scripts](./../tree/master/for-scripters)
 ### App Developers
 * #### [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps)
 * #### [Accessing Automation](./App-Developers:-Accessing-Automation)
@@ -11,4 +11,4 @@
 * #### [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
 * #### [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
 
-* #### [Sample Apps](./../for-app-developers)
+* #### [Sample Apps](./../tree/master/for-app-developers)
