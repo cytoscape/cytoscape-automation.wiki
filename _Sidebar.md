@@ -1,7 +1,7 @@
 [//]: # (If you are editing this page, ensure that the home page, _Home.md, also gets the same links)
-#### [Accessing Automation](./Accessing-Automation)
-
 #### [FAQ](https://docs.google.com/document/d/1QTrT-9ylhI4OX5DkauMo2ujLIqeg3WDUDwl77KLtfVY/edit#)
+
+#### [Accessing Automation](./Accessing-Automation)
 
 ### Scripters
 * #### [Workflow Index](./Workflow-Index)
