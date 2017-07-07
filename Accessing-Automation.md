@@ -20,6 +20,15 @@ If you are accessing a Function with Swagger documentation, or a well documented
 
 Swagger gives readers access to documentation on path parameters, query parameters, results and contextual information. It also allows a reader to frame and execute calls to Functions and Commands instead of requiring the reader to write and execute separate programs or command scripts.
 
+1. On Cytoscape, use the _Help --> Automation --> CyREST API_ menu to show the CyREST Swagger page in the browser.
+2. Choose _REST Service_ and then _GET /v1_. 
+3. The browser should display the documentation page for the server status API. 
+4. Click the _Try it out!_ button to execute the _GET /v1_ function and see its response.
+
+<img src="./resources/v1_swagger_screenshot.png">
+
+Though this method of testing can be convenient for quick tests, it has many limitations. HTTP operations outside of GET (e.g., POST, PUT, DELETE, PATCH) can require message bodies and might not be possible to access as intended through a browser. In addition, browsers normally request HTML data by default, and in some cases may not return other types, such as the plaintext or JSON results returned by Commands and Functions.
+
 ## Accessing through a Web Browser
 
 HTTP GET operations (i.e., Commands and some Functions) are very easy to execute through a web browser, such as Google Chrome, as they require no message body to be included. Any operation can be requested by entering its path in the browser's URL area (e.g., ```http://localhost:1234/v1/```). If you are an App developer, you will have set the path for your function or command yourself. To find a list of existing operations and paths, you can [explore the Swagger UI](#accessing-through-cyrests-swagger-ui).
@@ -30,15 +39,6 @@ Experiment: See simple CyREST-based Cytoscape access via a browser:
 3. The browser should display Cytoscape information similar to: 
 
 <img src="./resources/browser_get.png">
-
-4. On Cytoscape, use the _Help --> Automation --> CyREST API_ menu to show the CyREST Swagger page in the browser.
-5. Choose _REST Service_ and then _GET /v1_. 
-6. The browser should display the documentation page for the server status API. 
-7. Click the _Try it out!_ button to execute the _GET /v1_ function and see its response.
-
-<img src="./resources/v1_swagger_screenshot.png">
-
-Though this method of testing can be convenient for quick tests, it has many limitations. HTTP operations outside of GET (e.g., POST, PUT, DELETE, PATCH) can require message bodies and might not be possible to access as intended through a browser. In addition, browsers normally request HTML data by default, and in some cases may not return other types, such as the plaintext or JSON results returned by Commands and Functions.
 
 ## Accessing through a REST Client
 
