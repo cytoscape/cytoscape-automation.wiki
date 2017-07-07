@@ -7,7 +7,7 @@ This wiki contains supporting documentation for Cytoscape Automation scripters a
 Frequently Asked Questions about Cytoscape Automation
 ### [Accessing Automation](./Accessing-Automation)
 How to automate Cytoscape via other programs, such as web browsers and HTTP clients.
-## Scripters
+## Scripter Writers
 ### [Workflow Index](./Workflow-Index)
 An index of links to useful Workflows in scripting languages such as R and Python
 ### [Sample Scripts](./../tree/master/for-scripters)
