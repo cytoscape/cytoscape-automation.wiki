@@ -9,9 +9,11 @@
 * #### [Sample Scripts](./../tree/master/for-scripters)
 ### App Developers
 * #### [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps)
-* #### [Integration Testing](./App-Developers:-Integration-Testing)
-* #### [JAX-RS Best Practices](./App-Developers:-JAX-RS-Best-Practices)
-* #### [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
-* #### [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
+* #### [How to Exercise Your App](./App-Developers:-Accessing-Automation)
+* #### [Using Scripting to Test Your App](./App-Developers:-Integration-Testing)
 
 * #### [Sample Apps](./../tree/master/for-app-developers)
+
+* #### [Cytoscape Function Best Practices](./App-Developers:-JAX-RS-Best-Practices)
+* #### [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
+* #### [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
