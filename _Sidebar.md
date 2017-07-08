@@ -9,7 +9,7 @@
 * #### [Sample Scripts](./../tree/master/for-scripters)
 ### App Developers
 * #### [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps)
-* #### [How to Exercise Your App](./App-Developers:-Accessing-Automation)
+* #### [Exercising Your App](./App-Developers:-Accessing-Automation)
 * #### [Using Scripting to Test Your App](./App-Developers:-Integration-Testing)
 
 * #### [Sample Apps](./../tree/master/for-app-developers)
