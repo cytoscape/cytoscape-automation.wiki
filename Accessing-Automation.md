@@ -16,40 +16,47 @@ To access Commands and Functions, you must first do the following:
 2. Using the Cytoscape App Manager, ensure that the CyREST app is up to date -- new releases frequently appear in the app store.
 3. Use the App Manager to install any apps implementing Functions or Commands you may want to call.
 
-## Accessing through CyREST's Swagger UI
+## Accessing through Cytoscape's Swagger UI
 
-If you are accessing a Function with Swagger documentation, or a well documented Command, automation features will be exposed in CyREST's in-application Swagger UI. The CyREST App provides a Help sub-menu called Automation, accessible through via _Help --> Automation_ in the Cytoscape menu bar, which allows access to two API's that cab be displayed as Swagger pages in your web browser.
+Cytoscape's Swagger UI provides an excellent environment for discovering Function and Command documentation and trying a Function or Command directly.
 
-* Functions (as JAX-RS annotated operations) are available through the _CyREST API_ menu item.
-* Commands (as TaskFactories implementing the commands API) are available through the _CyREST Command API_ menu item.
+Use the _Help --> Automation_ menu to choose between two different APIs:
 
-Swagger gives readers access to documentation on path parameters, query parameters, results and contextual information. It also allows a reader to frame and execute calls to Functions and Commands instead of requiring the reader to write and execute separate programs or command scripts.
+* Functions are available through the _CyREST API_ menu item.
+* Commands are available through the _CyREST Command API_ menu item.
 
-1. On Cytoscape, use the _Help --> Automation --> CyREST API_ menu to show the CyREST Swagger page in the browser.
+(Commands are also available through Cytoscape's [Command Tool](http://manual.cytoscape.org/en/stable/Command_Tool.html), though with a different user interface.)
+
+Swagger gives you access to documentation on path parameters, query parameters, results and contextual information. It also allows you to frame and execute Function and Command calls directly from the Swagger page. For example:
+
+Experiment: See simple CyREST-based Cytoscape access via Swagger:
+
+1. Use Cytoscape's _Help --> Automation --> CyREST API_ menu to show the CyREST Swagger page in a browser.
 2. Choose _REST Service_ and then _GET /v1_. 
 3. The browser should display the documentation page for the server status API. 
 4. Click the _Try it out!_ button to execute the _GET /v1_ function and see its response.
 
 <img src="./resources/v1_swagger_screenshot.png">
 
-Though this method of testing can be convenient for quick tests, it has many limitations. HTTP operations outside of GET (e.g., POST, PUT, DELETE, PATCH) can require message bodies and might not be possible to access as intended through a browser. In addition, browsers normally request HTML data by default, and in some cases may not return other types, such as the plaintext or JSON results returned by Commands and Functions.
-
 ## Accessing through a Web Browser
 
-HTTP GET operations (i.e., Commands and some Functions) are very easy to execute through a web browser, such as Google Chrome, as they require no message body to be included. Any operation can be requested by entering its path in the browser's URL area (e.g., ```http://localhost:1234/v1/```). If you are an App developer, you will have set the path for your function or command yourself. To find a list of existing operations and paths, you can [explore the Swagger UI](#accessing-through-cyrests-swagger-ui).
+HTTP GET operations (i.e., Commands and some Functions) are very easy to execute through a web browser (e.g., Google Chrome) as they require no message body to be included. Any GET-based operation can be requested by entering its path in the browser's URL area (e.g., ```http://localhost:1234/v1/```). To find a list of existing operations and paths, you can [explore the Swagger UI](#accessing-through-cyrests-swagger-ui).
 
 Experiment: See simple CyREST-based Cytoscape access via a browser:
+
 1. Start Cytoscape and a web browser. 
-2. On the address bar, enter ```http://localhost:1234/v1/``` CyREST operation. 
+2. On the browser address bar, enter ```http://localhost:1234/v1/``` CyREST operation. 
 3. The browser should display Cytoscape information similar to: 
 
 <img src="./resources/browser_get.png">
 
+Though this method of testing can be convenient for quick tests, it has important limitations. HTTP operations outside of GET (e.g., POST, PUT, DELETE, PATCH) can require message bodies and might not be possible to access as intended through a browser. In addition, browsers normally display HTML data by default, and in some cases may not show Function or Command results of other types (e.g., plaintext or JSON).
+
 ## Accessing through a REST Client
 
-REST clients allow more control over operation access, allowing users to set message bodies, path parameters, query parameters, HTTP headers, etc.
+REST clients allow fine control over operation access, allowing users to set HTTP command (e.g., GET, PUT), message bodies, path parameters, query parameters, HTTP headers, etc.
 
-Simple command-line clients, such as [curl](https://curl.haxx.se/) allow simple, shell access to REST, and may already be included in your operating system.
+Simple command-line clients, such as [curl](https://curl.haxx.se/) allow simple, command line access to REST, and may already be included in your operating system.
 
 <img src="./resources/curl_screenshot.png">
 
@@ -61,4 +68,4 @@ Dedicated applications such as [Insomnia](https://insomnia.rest/) are also avail
 
 <img src="./resources/insomnia_screenshot.png">
 
-Each tool has unique advantages and use cases to offer to the Cytoscape scripter or developer when dealing with App automation.
+Each tool has unique features and usage and provide valuable alternatives when experimenting with Cytoscape Automation.
