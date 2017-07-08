@@ -1,4 +1,10 @@
-Sometimes it is necessary to use Commands and Functions outside of a scripting environment, to explore the features of existing automation or test automation that you have developed in your App. This section explains how to access the automation features in an app by various methods.
+There are a number of ways for you to try out Cytoscape Commands and Functions without actually having to write a script or program. 
+
+This section explains how to access apps' automation features in using various methods:
+
+* [Cytoscape's Swagger documentation](./_edit#accessing-through-cyrests-swagger-ui)
+* [A web browser](./_edit#accessing-through-a-web-browser)
+* [A REST client](./_edit#accessing-through-a-rest-client)
 
 For accessing Commands and Functions through scripts, see [Cytoscape Automation for Script Writers](https://github.com/cytoscape/cytoscape-automation/tree/master/for-scripters).
 
