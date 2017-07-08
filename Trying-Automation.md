@@ -2,9 +2,9 @@ There are a number of ways for you to try out Cytoscape Commands and Functions w
 
 This section explains how to access apps' automation features in using various methods:
 
-* [Cytoscape's Swagger documentation](./Accessing-Automation#accessing-through-cytoscapes-swagger-ui)
-* [A web browser](./Accessing-Automation#accessing-through-a-web-browser)
-* [A REST client](./Accessing-Automation#accessing-through-a-rest-client)
+* [Cytoscape's Swagger documentation](./Trying-Automation#accessing-through-cytoscapes-swagger-ui)
+* [A web browser](./Trying-Automation#accessing-through-a-web-browser)
+* [A REST client](./Trying-Automation#accessing-through-a-rest-client)
 
 For accessing Commands and Functions through scripts, see [Cytoscape Automation for Script Writers](https://github.com/cytoscape/cytoscape-automation/tree/master/for-scripters).
 
