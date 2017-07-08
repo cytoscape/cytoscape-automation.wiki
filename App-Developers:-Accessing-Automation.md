@@ -1,4 +1,4 @@
-As you add Cytoscape Automation to your app, you will likely want to exercise your new Commands and Functions casually, without having to write a script or program.
+As you add Cytoscape Automation features to your app, you will likely want to exercise your new Commands and Functions casually, without having to write a script or program.
 
 There are several ways to this, as described in [Trying Automation](./Trying-Automation). 
 
