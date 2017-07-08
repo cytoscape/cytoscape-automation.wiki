@@ -10,12 +10,11 @@ For accessing Commands and Functions through scripts, see [Cytoscape Automation 
 
 ## Execution requirements
 
-The following requirements are necessary for any of these methods:
+To access Commands and Functions, you must first do the following:
 
-1. Start Cytoscape from the command line. Be mindful that -R option (normally './cytoscape.sh -R 1234' or 
-     './cytoscape.exe -R 1234') sets the REST port that you will use to access the CyREST server.
-2. Using the Cytoscape App Manager, ensure that CyREST is installed, and is up to date -- it is installed by default, but new releases frequently appear in the app store.
-3. Install your sample app jar through the Cytoscape App Manager by using the 'Install from file...' button.
+1. Start Cytoscape. The default REST port is 1234. If you prefer a different port, start Cytoscape with the -R command line parameter followed by the port you prefer (normally './cytoscape.sh -R 1234' or './cytoscape.exe -R 1234').
+2. Using the Cytoscape App Manager, ensure that the CyREST app is up to date -- new releases frequently appear in the app store.
+3. Use the App Manager to install any apps implementing Functions or Commands you may want to call.
 
 ## Accessing through CyREST's Swagger UI
 
