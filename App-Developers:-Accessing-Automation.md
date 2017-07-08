@@ -2,7 +2,7 @@ As you add Cytoscape Automation features to your app, you will likely want to ex
 
 There are several ways to do this, as described in [Trying Automation](./Trying-Automation). 
 
-This page uses [Trying Automation](./Trying-Automation) as a starting point, and gives additional advice pertinent to app developers hoping to exercise new Commands and Functions. For a discussion on using Cytoscape Automation to create app test suites, see [Using Scripting to Test Your App](./App-Developers:-Integration-Testing).
+This page uses [Trying Automation](./Trying-Automation) as a starting point, and gives additional advice pertinent to app developers hoping to exercise new Commands and Functions. For a discussion on using Cytoscape Automation to create app test suites, see [Using Scripting to Test Your App](./App-Developers:-Using-Scripting-to-Test-Your-App).
 
 For accessing Commands and Functions through scripts, see [the FAQ](https://docs.google.com/document/d/1QTrT-9ylhI4OX5DkauMo2ujLIqeg3WDUDwl77KLtfVY/edit#heading=h.1w9m0wxm46lg).
 
