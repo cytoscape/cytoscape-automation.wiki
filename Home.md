@@ -17,7 +17,7 @@ A collection of sample scripts that use Cytoscape Automation
 How to add Automaton to an App you already maintain
 ### [Exercising Your App](./App-Developers:-Accessing-Automation)
 How to access an app's automation features from clients, web browsers, and the Swagger UI
-### [Using Scripting to Test Your App](./App-Developers:-Integration-Testing)
+### [Using Scripting to Test Your App](./App-Developers:-Using-Scripting-to-Test-Your-App)
 How to write integration tests in a scripting language to test your App
 ### [Sample Apps](./../tree/master/for-app-developers)
 A collection of sample Apps that implement Cytoscape Automation
