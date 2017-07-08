@@ -4,7 +4,7 @@
 This wiki contains supporting documentation for Cytoscape Automation scripters and developers.
 
 ### [FAQ](https://docs.google.com/document/d/1QTrT-9ylhI4OX5DkauMo2ujLIqeg3WDUDwl77KLtfVY/edit#)
-Frequently Asked Questions about Cytoscape Automation
+Frequently Asked Questions about Cytoscape Automation -- a _good_ place to start
 ### [Trying Automation](./Accessing-Automation)
 How to easily experiment with Cytoscape Automation
 ## Scripter Writers
