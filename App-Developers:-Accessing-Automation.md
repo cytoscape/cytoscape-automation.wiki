@@ -2,7 +2,7 @@ As you add Cytoscape Automation to your app, you will likely want to exercise yo
 
 There are several ways to this, as described in [Trying Automation](./Trying-Automation).
 
-This page give advice specific app developers hoping to exercise new Commands and Functions. For a discussion on using Cytoscape Automation to create app test suites, see [xxx](xxx.)
+This page gives advice pertinent to app developers hoping to exercise new Commands and Functions. For a discussion on using Cytoscape Automation to create app test suites, see [xxx](xxx.)
 
 There are a number of ways for you to try out Cytoscape Commands and Functions without actually having to write a script or program. 
 
