@@ -8,7 +8,7 @@ This section explains how to access apps' automation features in using various m
 
 For accessing Commands and Functions through scripts, see [Cytoscape Automation for Script Writers](https://github.com/cytoscape/cytoscape-automation/tree/master/for-scripters).
 
-## Execution requirements
+## Execution Requirements
 
 To access Commands and Functions, you must first do the following:
 
