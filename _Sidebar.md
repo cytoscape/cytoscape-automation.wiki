@@ -14,6 +14,6 @@
 
 * #### [Sample Apps](./../tree/master/for-app-developers)
 
-* #### [Cytoscape Function Best Practices](./App-Developers:-JAX-RS-Best-Practices)
+* #### [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices)
 * #### [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
 * #### [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
