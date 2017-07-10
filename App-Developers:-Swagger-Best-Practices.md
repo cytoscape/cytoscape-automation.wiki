@@ -20,7 +20,7 @@ Swagger allows pages to have a wide range of content, including virtually no con
 
 To position your apps (and Cytoscape Automation in general) to best serve users, we strongly recommend that app writers spend time developing meaningful and unambiguous content for each of these five categories, then packaging it using Swagger facilities as described below.
 
-Combining this content with Swagger's availability, layout and "Try it now" button will enable users to spend time developing their workflows instead of trying to understand app Commands and Functions.
+Combining this content with Swagger's availability, layout and _Try it now_ button will enable users to spend time developing their workflows instead of trying to understand app Commands and Functions.
 
 ## Swagger Tags
 
@@ -52,6 +52,7 @@ public interface ClassroomResource {
    ...
 }
 ```
+
 This Swagger tag produces the 'Apps: Best Practices' heading, as shown in the Swagger UI below:
 
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/swagger_tag_conventions.png" width="600">
@@ -119,13 +120,17 @@ Swagger allows you to provide examples for fields inside your models using the `
 
 You can also limit the expected values to an explicit set by using the ```allowableValues``` field of the ```@ApiModelProperty``` tag. Note that this will only be enforced by the Swagger UI, and your code must still account for all possible values.
 
-Note that endpoint paths may contain fillin fields (e.g., ```{networkSUID}/views/{networkViewSUID}/diffuse_with_options```). It isn't possible to document exact fillin values, as they depend on an execution environment that may be dynamic.
+Note that endpoint paths may contain fields to be filled in. For example:
+
+```{networkSUID}/views/{networkViewSUID}/diffuse_with_options
+```
+specifies that networkSUID and networkViewSUID will be replaced by values that will be recognized only in a running instance of Cytoscape. In such cases, it is not possible to put example values in your documentation, as they depend on an execution environment that may be dynamic.
 
 ## Use ```@ApiImplicitParams``` when Parameters Cannot be Models 
 
 For a parameter having a simple or Modeled type, the ```@ApiParam``` tag combines with JAX-RS tags to enable Swagger to include proper type information on an operation's Swagger page. However, some types cannot be specified as simple or Modeled types, and map to a known type only at runtime. An example of this is an ```InputStream``` parameter that reads a JSON-encoded Cytoscape type such as ```org.cytoscape.rest.internal.model.NewColumn```. Regardless, it is possible to include the type on the Swagger page as if it was defined as a Model. 
 
-You should do this by using the ```ApiImplicitParams``` tag -- the type's Model will be inferred by JAX-RS introspection of the type.
+You should do this by using the ```ApiImplicitParams``` tag -- the type's Model will be inferred by Swagger introspection of the type.
 
 A Java snippet from CyREST demonstrates this:
 
@@ -168,6 +173,10 @@ According to the JAX-RS rules, the _is_ parameter is bound to the HTTP payload. 
 
 ## Use ```@ApiOperation(response)``` when a Response can't be a Model
 
+When you can't identify a Modeled return type for an operation, you should return the generic Response type. This may occur when the return type is defined in Cytoscape core or another app. 
+
+
+ 
 It is possible to manually construct Response objects in JAX-RS instead of relying on Models. This can provide more advanced logic to your responses, but also makes it impossible for Swagger to introspect models for your output.
 
 A Java snippet from Diffusion illustrates this:
