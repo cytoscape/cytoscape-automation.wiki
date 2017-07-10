@@ -44,7 +44,7 @@ Individual app operations can be found by expanding the 'Apps: Best Practices' h
 
 ## Use Descriptive Fields in your Swagger Annotations
 
-Being able to read a concise sentence on what an endpoint does is clearer than having to guess from its name or title. Swagger includes the option of using Markdown syntax enhance the appearance of your documentation, which lets you use code snippets, text formatting, and HTTP links. There are several fields in Swagger's annotations that will appear prominently in the Swagger UI:
+Being able to read a concise sentence or paragraph describing what an endpoint does is clearer than having to guess from its name or title. Swagger includes the option of using Markdown syntax to enhance the appearance of your documentation, which lets you use code snippets, text formatting, and HTTP links. There are several fields in Swagger's annotations that will appear prominently in the Swagger UI:
 
 |Tag|Descriptive Fields|
 |---|---|
