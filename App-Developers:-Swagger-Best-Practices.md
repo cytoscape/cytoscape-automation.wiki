@@ -8,7 +8,7 @@ The audience for this documentation is both the new and expert user, with the ne
 
 ## Philosophy
 
-In spirit, we model our documentation after the highly successful *NIX man pages, where every page has standard layout and content:
+In spirit, we model our documentation after the highly successful *NIX man pages, where every page has [standard layout and content](https://ss64.com/bash/dd.html):
 
 * Command/Function name
 * Narrative describing intended use and context
