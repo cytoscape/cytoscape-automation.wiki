@@ -123,7 +123,7 @@ Note that endpoint paths may contain fillin fields (e.g., ```{networkSUID}/views
 
 ## Use ```@ApiImplicitParams``` when Parameters Cannot be Models 
 
-For a parameter having a simple or Modeled type, the @ApiParam tag combines with JAX-RS tags to enable Swagger to include proper type information on an operation's Swagger page. However, some types cannot be specified as simple or Modeled types, and map to a known type only at runtime. An example of this is an InputStream parameter that reads a JSON-encoded Cytoscape type such as ```org.cytoscape.rest.internal.model.NewColumn```. Regardless, it is possible to include the type on the Swagger page as if it was defined as a Model. 
+For a parameter having a simple or Modeled type, the ```@ApiParam``` tag combines with JAX-RS tags to enable Swagger to include proper type information on an operation's Swagger page. However, some types cannot be specified as simple or Modeled types, and map to a known type only at runtime. An example of this is an InputStream parameter that reads a JSON-encoded Cytoscape type such as ```org.cytoscape.rest.internal.model.NewColumn```. Regardless, it is possible to include the type on the Swagger page as if it was defined as a Model. 
 
 You should do this by using the ```ApiImplicitParams``` tag -- the type's Model will be inferred by JAX-RS introspection of the type.
 
