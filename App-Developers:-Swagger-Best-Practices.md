@@ -36,9 +36,11 @@ public interface ClassroomResource {
 }
 ```
 
-The operations for the App can then be found under the 'Apps: Best Practices' heading, as shown in the Swagger UI below:
+These Swagger annotations produce the 'Apps: Best Practices' heading, as shown in the Swagger UI below:
 
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/swagger_tag_conventions.png" width="600">
+
+Individual app operations can be found by expanding the 'Apps: Best Practices' heading.
 
 ## Use Descriptive Fields in your Swagger Annotations
 
