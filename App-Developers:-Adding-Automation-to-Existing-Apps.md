@@ -290,11 +290,11 @@ Had the Function call encountered an error, such as a Cytoscape session with no 
 }
 ```
 
-Note that the error message for is human readable, and that the error type URN is clearly bound to the particular app, app version, and operation. This follows best practices for using errors in the CIResponse structure, which are defined in the [Error Details section of the JAX-RS Best Practices page](./App-Developers:-JAX-RS-Best-Practices#error-details).
+Note that the error message for is human readable, and that the error type URN is clearly bound to the particular app, app version, and operation. This follows best practices for using errors in the CIResponse structure, which are defined in the [Error Details section of the JAX-RS Best Practices page](./App-Developers:-Cytoscape-Function-Best-Practices#error-details).
 
 There are other supporting classes methods in the ```org.cytoscape.diffusion.internal.rest``` package, but examining these are left as an optional exercise for interested developers. 
 
-The results of these changes were a set of REST operations that benefitted scripters and coders, and had well defined and documented functionality, parameters, and output.
+The results of these changes were a set of REST operations that benefited scripters and coders, and had well defined and documented functionality, parameters, and output.
 
 
 
