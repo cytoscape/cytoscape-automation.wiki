@@ -18,13 +18,13 @@ In spirit, we model our documentation after the highly successful *NIX man pages
 
 Swagger allows pages to have a wide range of content, including virtually no content at all.
 
-To position your apps (and Cytoscape Automation in general) to best serve users, we strongly recommend that app writers spend time developing meaningful and unambiguous content for each of these five categories, then packaging it as described below.
+To position your apps (and Cytoscape Automation in general) to best serve users, we strongly recommend that app writers spend time developing meaningful and unambiguous content for each of these five categories, then packaging it using Swagger facilities as described below.
 
 Combining this content with Swagger's availability, layout and "Try it now" button will enable users to spend time developing their workflows instead of trying to understand app Commands and Functions.
 
 ## App Tag Conventions
 
-Apps should be given a single, correctly formatted Swagger tag, starting with the ```App: ``` prefix, and containing the App's unique name. This helps keep Apps grouped together in the Swagger UI and makes specific App operations easier to find.
+For the sake of organization in the Swagger UI, your app should be assigned a tag consisting of ```App: ``` followed by the actual name of the app. This Swagger tag enables Swagger to group pages for app operations under a single heading, thus making them easier to find.
 
 A Java snippet from the Best Practices Sample App illustrates:
 
