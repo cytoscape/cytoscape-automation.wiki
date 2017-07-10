@@ -39,7 +39,7 @@ Swagger tags allow the option of using Markdown syntax to enhance the appearance
 
 Note that while Swagger uses tags beginning with ```@Api``` to construct page content, it also leverages JAX-RS tags (e.g., ```@Path```, ```@Produces```, ```@Consumes```) to supplement the page with add HTTP-oriented content. JAX-RS tags use and function are described in [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps).
 
-## App Name Tag
+### App Name Tag
 
 For the sake of organization in the Swagger UI, your app should be assigned a tag consisting of ```App: ``` followed by the actual name of the app. This Swagger tag enables Swagger to group pages for app operations under a single heading, thus making them easier to find.
 
