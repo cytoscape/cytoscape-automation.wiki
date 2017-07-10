@@ -54,7 +54,7 @@ Being able to read a concise sentence or paragraph describing what an endpoint d
 |@ApiModel|value,description|
 |@ApiModelProperty|value|
 
-The following code two code snippets from the Best Practices Sample App demonstrate a few of these
+The following code two code snippets from the Best Practices Sample App demonstrate a few of these.
 
 ### Operation Annotations
 
