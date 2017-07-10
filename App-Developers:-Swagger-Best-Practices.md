@@ -123,7 +123,7 @@ Note that endpoint paths may contain fillin fields (e.g., ```{networkSUID}/views
 
 ## Use ```@ApiImplicitParams``` when Parameters Cannot be Models 
 
-For a parameter having a simple or Modeled type, the ```@ApiParam``` tag combines with JAX-RS tags to enable Swagger to include proper type information on an operation's Swagger page. However, some types cannot be specified as simple or Modeled types, and map to a known type only at runtime. An example of this is an InputStream parameter that reads a JSON-encoded Cytoscape type such as ```org.cytoscape.rest.internal.model.NewColumn```. Regardless, it is possible to include the type on the Swagger page as if it was defined as a Model. 
+For a parameter having a simple or Modeled type, the ```@ApiParam``` tag combines with JAX-RS tags to enable Swagger to include proper type information on an operation's Swagger page. However, some types cannot be specified as simple or Modeled types, and map to a known type only at runtime. An example of this is an ```InputStream``` parameter that reads a JSON-encoded Cytoscape type such as ```org.cytoscape.rest.internal.model.NewColumn```. Regardless, it is possible to include the type on the Swagger page as if it was defined as a Model. 
 
 You should do this by using the ```ApiImplicitParams``` tag -- the type's Model will be inferred by JAX-RS introspection of the type.
 
@@ -160,7 +160,7 @@ public Response createColumn(
 }
 ```
 
-In the snippet above, the caller uses the ```/v1/networks/{networkId}/tables/{tableType}/columns``` to call the createColumn function. The ```{networkId}``` component maps to the _networkID_ parameter, and the ```{tableType}``` component maps to the _tableType_ parameter. In both cases, the ```@ApiParam``` provides the Swagger documentation information. 
+In the snippet above, the caller uses the ```/v1/networks/{networkId}/tables/{tableType}/columns``` to call the ```createColumn``` function. The ```{networkId}``` component maps to the _networkID_ parameter, and the ```{tableType}``` component maps to the _tableType_ parameter. In both cases, the ```@ApiParam``` provides the Swagger documentation information. 
 
 According to the JAX-RS rules, the _is_ parameter is bound to the HTTP payload. The app author intends that the payload contain JSON encoding an ```org.cytoscape.rest.internal.model.NewColumn``` instance, and will enforce this at runtime. The app author documents this in the ```@ApiOperation``` tag and uses the ```@ApiImplicitParams``` tag to notify Swagger to assist the user by including the ```org.cytoscape.rest.internal.model.NewColumn``` definition on the Swagger page. 
 
