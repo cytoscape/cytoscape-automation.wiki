@@ -1,11 +1,26 @@
 Excellent API documentation is crucial to a user's ability to easily and successfully use Cytoscape Commands and Functions. Cytoscape enables users to discover and understand APIs (including your app's API) via the _Help --> Automation --> CyREST API_ and _Help --> Automation --> CyREST Command API_ menu items, both of which display Swagger documents in a browser. 
 
-This page explains Cytoscape API conventions that app developers can use to produce Swagger document pages enabling users to quickly understand and apply Cytoscape APIs, focusing on Swagger features that enable users to quickly understand and apply Cytoscape APIs. 
+This page explains Cytoscape API conventions that app developers can use to produce Swagger document pages that in turn enable users to quickly understand and apply Cytoscape APIs. 
 
 For each API, users benefit most if the documentation explains the purpose and context of the API, parameters that can be used, and results that can be returned. Swagger itself takes care of implementing the _Try it out!_ button that allows users to experiment with an API directly.
 
 The audience for this documentation is both the new and expert user, with the new user trying to understand if and how the API can be used as a component of a specific workflow. The expert user will likely focus on the presence and form of specific parameters and return results. 
 
+## Philosophy
+
+In spirit, we model our documentation after the highly successful *NIX man pages, where every page has standard layout and content:
+
+* Command/Function name
+* Narrative describing intended use and context
+* List of parameters and meanings
+* Return results
+* Discussion of actual usage
+
+Swagger allows pages to have a wide range of content, including virtually no content at all.
+
+To position your apps (and Cytoscape Automation in general) to best serve users, we strongly recommend that app writers spend time developing meaningful and unambiguous content for each of these five categories, then packaging it as described below.
+
+Combining this content with Swagger's availability, layout and "Try it now" button will enable users to spend time developing their workflows instead of trying to understand app Commands and Functions.
 
 ## App Tag Conventions
 
