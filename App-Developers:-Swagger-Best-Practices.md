@@ -22,7 +22,24 @@ To position your apps (and Cytoscape Automation in general) to best serve users,
 
 Combining this content with Swagger's availability, layout and "Try it now" button will enable users to spend time developing their workflows instead of trying to understand app Commands and Functions.
 
-## App Tag Conventions
+## Swagger Tags
+
+An app should include documentation for each endpoint it exposes, where the documentation explains the intended use, context, and details of actual usage. In addition, it should describe the result and each parameter concisely. This saves the reader from having to guess purpose and usage from names and titles. Swagger allows the following tags for these purposes:
+
+|Tag|Descriptive Fields|
+|---|---|
+|@Api|name|
+|@ApiOperation|value,notes|
+|@ApiParam|value|
+|@ApiResponse|message|
+|@ApiModel|value,description|
+|@ApiModelProperty|value|
+
+Swagger tags allow the option of using Markdown syntax to enhance the appearance of your documentation, and allows you to include code snippets, text formatting, and HTTP links. 
+
+Note that while Swagger uses tags beginning with ````@Api```` to construct page content, it also leverages JAX-RS tags (e.g., @Path, @Produces, @Consumes) to supplement the page with add HTTP-oriented content. JAX-RS tags use and function are described in [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps).
+
+## App Name Tag
 
 For the sake of organization in the Swagger UI, your app should be assigned a tag consisting of ```App: ``` followed by the actual name of the app. This Swagger tag enables Swagger to group pages for app operations under a single heading, thus making them easier to find.
 
@@ -35,32 +52,15 @@ public interface ClassroomResource {
    ...
 }
 ```
-
-These Swagger annotations produce the 'Apps: Best Practices' heading, as shown in the Swagger UI below:
+This Swagger tag produces the 'Apps: Best Practices' heading, as shown in the Swagger UI below:
 
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/swagger_tag_conventions.png" width="600">
 
 Individual app operations can be found by expanding the 'Apps: Best Practices' heading.
 
-## Use Descriptive Fields in your Swagger Annotations
+### Operation Tags
 
-Being able to read a concise sentence or paragraph describing what an endpoint does is clearer than having to guess from its name or title. Swagger includes the option of using Markdown syntax to enhance the appearance of your documentation, which lets you use code snippets, text formatting, and HTTP links. There are several fields in Swagger's annotations that will appear prominently in the Swagger UI:
-
-|Tag|Descriptive Fields|
-|---|---|
-|@ApiOperation|value,notes|
-|@ApiParam|value|
-|@ApiResponse|message|
-|@ApiModel|value,description|
-|@ApiModelProperty|value|
-
-Note that Swagger tags all begin with ````@Api````, and Swagger uses them to construct page content. In addition, Swagger leverages JAX-RS tags (e.g., @Path, @Produces, @Consumes) to add HTTP-oriented content. This page describes the contribution of Swagger tags in page construction. JAX-RS tags' use and function are described in [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps).
-
-The following code two code snippets from the Best Practices Sample App demonstrate a few of these.
-
-### Operation Annotations
-
-App authors should us operation annotations to provide a narrative describing intended use and context of an endpoint, and the specifics of its use in practice. They apply to the endpoint in general, and not to specific parameters and results (called _models_, and described further below). For example: 
+App authors should use operation tags to provide a narrative describing intended use and context of an endpoint, and the specifics of its use in practice, and a description of parameters and return results. For example: 
 
 ```java
 @ApiOperation(
@@ -76,7 +76,12 @@ public Person putTeacher(
     Person teacher 
 );
 ```
+
+The @ApiOperation tag identifies the endpoint name and response type, and the @ApiParam describes the teacher parameter. 
+
 ### Model Annotations
+
+An app author should use Swagger model tags to describe the structure and contents of any classes involved in parameter values and return results. Such classes are assumed to be POJOs. For example:
 
 ```java
 @ApiModel(value="Person", description="Defines a person by name and age")
@@ -90,7 +95,7 @@ public class Person {
 }
 ```
 
-The annotation above result in the Swagger UI operation shown below:
+The @ApiModel tag describes the class, and the @ApiModelProperty describes class members.
 
 ### Documented Swagger UI Operation
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/swagger_notes.png" width="600">
