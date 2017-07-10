@@ -162,9 +162,9 @@ public Response createColumn(
 
 In the snippet above, the caller uses the /v1/networks/{networkId}/tables/{tableType}/columns to call the createColumn function. The ```{networkId}``` component maps to the _networkID_ parameter, and the ```{tableType}``` component maps to the _tableType_ parameter. In both cases, the @ApiParam provides the Swagger documentation information. 
 
-According to the JAX-RS rules, the _is_ parameter is bound to the HTTP payload. The app author intends that the payload contain JSON encoding an ```org.cytoscape.rest.internal.model.NewColumn``` instance, and will enforce this at runtime. The app author documents this in the @ApiOperation tag and uses the @ApiImplicitParams tag to notify Swagger to assist the user by including the ```org.cytoscape.rest.internal.model.NewColumn``` definition on the Swagger page. 
+According to the JAX-RS rules, the _is_ parameter is bound to the HTTP payload. The app author intends that the payload contain JSON encoding an ```org.cytoscape.rest.internal.model.NewColumn``` instance, and will enforce this at runtime. The app author documents this in the ```@ApiOperation``` tag and uses the ```@ApiImplicitParams``` tag to notify Swagger to assist the user by including the ```org.cytoscape.rest.internal.model.NewColumn``` definition on the Swagger page. 
 
-@ApiImplicitParams should be used to include documentation for any non-modeled type used by any parameter. 
+```@ApiImplicitParams``` should be used to include documentation for any non-modeled type used by any parameter. 
 
 ## Use ```@ApiOperation(response)``` when a Response can't be a Model
 
