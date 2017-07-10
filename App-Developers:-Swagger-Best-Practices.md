@@ -4,7 +4,7 @@ This page explains Cytoscape API conventions that app developers can use to prod
 
 For each API, users benefit most if the documentation explains the purpose and context of the API, parameters that can be used, and results that can be returned. Swagger itself takes care of implementing the _Try it out!_ button that allows users to experiment with an API directly.
 
-The audience for this documentation is both the new and expert user, with the new user trying to understand if and how the API can be used as a component of a specific workflow. The expert user will likely focus on the presence and form of specific parameters and return results. 
+The audience for Swagger documents is both the new and expert user, with the new user trying to understand if and how the API can be used as a component of a specific workflow. The expert user will likely focus on the presence and form of specific parameters and return results. 
 
 ## Philosophy
 
@@ -54,9 +54,13 @@ Being able to read a concise sentence or paragraph describing what an endpoint d
 |@ApiModel|value,description|
 |@ApiModelProperty|value|
 
+Note that Swagger tags all begin with ````@Api````, and Swagger uses them to construct page content. In addition, Swagger leverages JAX-RS tags (e.g., @Path, @Produces, @Consumes) to add HTTP-oriented content. This page describes the contribution of Swagger tags in page construction. JAX-RS tags' use and function are described in [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps).
+
 The following code two code snippets from the Best Practices Sample App demonstrate a few of these.
 
 ### Operation Annotations
+
+App authors should us operation annotations to provide a narrative describing intended use and context of an endpoint, and the specifics of its use in practice. They apply to the endpoint in general, and not to specific parameters and results (called _models_, and described further below). For example: 
 
 ```java
 @ApiOperation(
@@ -72,7 +76,6 @@ public Person putTeacher(
     Person teacher 
 );
 ```
-
 ### Model Annotations
 
 ```java
