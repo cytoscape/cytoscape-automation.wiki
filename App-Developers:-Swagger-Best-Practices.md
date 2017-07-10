@@ -37,7 +37,7 @@ An app should include documentation for each endpoint it exposes, where the docu
 
 Swagger tags allow the option of using Markdown syntax to enhance the appearance of your documentation, and allows you to include code snippets, text formatting, and HTTP links. 
 
-Note that while Swagger uses tags beginning with ````@Api```` to construct page content, it also leverages JAX-RS tags (e.g., @Path, @Produces, @Consumes) to supplement the page with add HTTP-oriented content. JAX-RS tags use and function are described in [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps).
+Note that while Swagger uses tags beginning with ```@Api``` to construct page content, it also leverages JAX-RS tags (e.g., ```@Path```, ```@Produces```, ```@Consumes```) to supplement the page with add HTTP-oriented content. JAX-RS tags use and function are described in [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps).
 
 ## App Name Tag
 
@@ -77,11 +77,11 @@ public Person putTeacher(
 );
 ```
 
-The @ApiOperation tag identifies the endpoint name and response type, and the @ApiParam describes the teacher parameter. 
+The ```@ApiOperation``` tag identifies the endpoint name and response type, and the ```@ApiParam``` describes the teacher parameter. 
 
-### Model Annotations
+### Model Tags
 
-An app author should use Swagger model tags to describe the structure and contents of any classes involved in parameter values and return results. Such classes are assumed to be POJOs. For example:
+An app author should use Swagger model tags to describe the structure and contents of any classes involved in parameter values and return results. Such classes are assumed to be POJOs (Plain Old Java Objects). For example:
 
 ```java
 @ApiModel(value="Person", description="Defines a person by name and age")
@@ -95,24 +95,31 @@ public class Person {
 }
 ```
 
-The @ApiModel tag describes the class, and the @ApiModelProperty describes class members.
+The ```@ApiModel``` tag describes the class, and the ```@ApiModelProperty``` describes class members.
 
 ### Documented Swagger UI Operation
+
+This is the Swagger page produced for the _Replace the teacher_ operation described above. Note that it includes a description of the Person model as the function result.
+
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/swagger_notes.png" width="600">
 
 ## Use Models
 
-Swagger can use POJOs to provide example JSON for input and output parameters. If your method returns a POJO (Plain Old Java Object), Swagger will use that POJO's class to generate a model for it, and that Model will appear in the Swagger UI. End users of your App's REST API will benefit from being able to see these models.
+Swagger can use POJOs to provide example JSON for input and output parameters. If your method returns a POJO, Swagger will use that POJO's class to generate a model for it, and it will appear on the Swagger page. 
 
-The two code snippets above, [Operation Annotations](#operation-annotations) and [Model Annotations](#model-annotations), indicate that the ```putTeacher``` operation uses the Person model, and then adds documentation and examples to that model.
+Apps that consume or produce POJOs should use Swagger tags to document those models so users can see them embedded in Swagger pages.
+
+The two code snippets above, [Operation Tags](#operation-tags) and [Model Tags](#model-tags), indicate that the ```putTeacher``` operation uses the Person model, and then adds documentation and examples to that model.
 
 As a result, the [Documented Swagger UI Operation](#documented-swagger-ui-operation) includes descriptions of the input and output, as well as common example values.
 
-## Include sensible default Parameter example values
+## Include Sensible Default Parameter Example Values
 
-Swagger allows you to provide examples for fields inside your models using the ```example``` field in the ```@ApiModelProperty``` annotation. If possible, make these examples such that they will always be valid (the operation will always execute with them, regardless of the conditions). If you cannot ensure the validity of an example value, use one that a user can reasonably expect to see, and note the requirements in the ```value``` field of the ```ApiModelProperty``` annotation.
+Swagger allows you to provide examples for fields inside your models using the ```example``` field in the ```@ApiModelProperty``` tag. If possible, make these examples such that they will always be valid (the operation will always execute with them, regardless of the conditions). If you cannot ensure the validity of an example value, use one that a user can reasonably expect to see, and note the requirements in the ```value``` field of the ```ApiModelProperty``` tag.
 
-You can also limit the expected values to an explicit set by using the ```allowableValues``` field of the ```@ApiModelProperty``` annotation. Note that this will only be enforced by the Swagger UI, and your code must still account for all possible values.
+You can also limit the expected values to an explicit set by using the ```allowableValues``` field of the ```@ApiModelProperty``` tag. Note that this will only be enforced by the Swagger UI, and your code must still account for all possible values.
+
+Note that endpoint paths may contain fillin fields (e.g., ```{networkSUID}/views/{networkViewSUID}/diffuse_with_options```). It isn't possible to document exact fillin values, as they depend on an execution environment that may be dynamic.
 
 ## Use ```@ApiImplicitParams``` when Parameters cannot be Models 
 
