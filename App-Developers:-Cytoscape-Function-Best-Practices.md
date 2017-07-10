@@ -1,10 +1,14 @@
-When developing Apps that enable automation, observing best practices in coding and design can greatly improve the accessibility of that automation, its interaction with other Apps and services, and aid in tracing any errors during testing and in runtime.
+When developing Apps that enable automation, observing best practices in coding and design can greatly improve the accessibility of that automation, its interaction with other Apps and services, and aid in tracing any errors during testing and at runtime.
 
 This page documents best practices for App developers who are enabling automation features as Cytoscape Functions. For Cytoscape Commands, see [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices).
 
 ## App Resource Paths
 
-A resource path identifies the REST endpoint associated with an API. To call your endpoint, the caller appends it to the CyREST base URL and uses the result in an actual REST call as shown below: 
+A resource path identifies the REST endpoint associated with an API. 
+
+>In REST terminology, a _resource_ corresponds roughly to a Java function, and a REST path is added to a base URL to create a full URL for the resource. You can understand more about resources via a [REST resource book](https://www.safaribooksonline.com/library/view/rest-api-design/9781449317904/) or by inspecting the existing Cytoscape Swagger document accessible via Cytoscape's _Help --> Automation --> CyREST API_ menu item.
+
+To call your endpoint, the caller appends it to the CyREST base URL and uses the result in an actual REST call as shown below: 
 
 **Resource path**: /cyndex2/v1/networks/{suid}  
 **CyREST base URL:** http://localhost:1234  
