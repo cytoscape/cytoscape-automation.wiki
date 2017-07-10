@@ -121,35 +121,50 @@ You can also limit the expected values to an explicit set by using the ```allowa
 
 Note that endpoint paths may contain fillin fields (e.g., ```{networkSUID}/views/{networkViewSUID}/diffuse_with_options```). It isn't possible to document exact fillin values, as they depend on an execution environment that may be dynamic.
 
-## Use ```@ApiImplicitParams``` when Parameters cannot be Models 
+## Use ```@ApiImplicitParams``` when Parameters Cannot be Models 
 
-It is possible to manually query the InputStream of the message body in JAX-RS instead of relying on Models. This can provide more advanced logic and efficient execution, but also makes it impossible for Swagger to introspect models for your input.
+For a parameter having a simple or Modeled type, the @ApiParam tag combines with JAX-RS tags to enable Swagger to include proper type information on an operation's Swagger page. However, some types cannot be specified as simple or Modeled types, and map to a known type only at runtime. An example of this is an InputStream parameter that reads a JSON-encoded Cytoscape type such as ```org.cytoscape.rest.internal.model.NewColumn```. Regardless, it is possible to include the type on the Swagger page as if it was defined as a Model. 
+
+You should do this by using the ```ApiImplicitParams``` tag -- the type's Model will be inferred by JAX-RS introspection of the type.
 
 A Java snippet from CyREST demonstrates this:
 
 ```java
+@Path("/v1/networks/{networkId}/tables")
+public class TableResource extends AbstractResource {
+...
 @POST
 @Path("/{tableType}/columns")
 @Consumes(MediaType.APPLICATION_JSON)
-@ApiOperation(value="Create new column(s) in the table", notes="Creates a new, empty column in an assigned table.\n\n"
-	 + "This resource can also accept an array of NewColumn objects to create multiple columns.")
-	@ApiImplicitParams( value= {
-			@ApiImplicitParam(value="New Column Info", dataType="org.cytoscape.rest.internal.model.NewColumn", paramType="body", required=true),
+@ApiOperation(value="Create new column(s) in the table", 
+         notes="Creates a new, empty column in an assigned table.\n\n"
+	 + "This resource can also accepts an array of NewColumn objects to "
+         + "create multiple columns via the 'is' parameter.")
+	@ApiImplicitParams(value= {
+			@ApiImplicitParam(value="New Column Info", 
+                                          dataType="org.cytoscape.rest.internal.model.NewColumn", 
+                                          paramType="body", 
+                                          required=true),
 	})
-	@ApiResponses ( value = {
-			@ApiResponse(code=201, message="Column(s) createed"),
+	@ApiResponses (value = {
+			@ApiResponse(code=201, message="Column(s) created"),
 			@ApiResponse(code=412, message="Could not process column JSON")
 	})
+
 public Response createColumn(
-	@PathParam("networkId") Long networkId, 
-			@ApiParam(value="Table Type", allowableValues="defaultnode,defaultedge,defaultnetwork") 		
-	@PathParam("tableType") String tableType,
-			@ApiParam(hidden=true) final InputStream is) {
+	@ApiParam(value="Network ID") @PathParam("networkId") Long networkId, 
+	@ApiParam(value="Table Type", allowableValues="defaultnode,defaultedge,defaultnetwork") 		
+	     @PathParam("tableType") String tableType,
+	@ApiParam(hidden=true) final InputStream is) {
    ...
 }
 ```
 
-In cases such as these, it is advised to use the ```@ApiImplicitParam``` field of the ```@ApiOperation``` annotation to explicitly provide a model, as the above snippet demonstrates.
+In the snippet above, the caller uses the /v1/networks/{networkId}/tables/{tableType}/columns to call the createColumn function. The ```{networkId}``` component maps to the _networkID_ parameter, and the ```{tableType}``` component maps to the _tableType_ parameter. In both cases, the @ApiParam provides the Swagger documentation information. 
+
+According to the JAX-RS rules, the _is_ parameter is bound to the HTTP payload. The app author intends that the payload contain JSON encoding an ```org.cytoscape.rest.internal.model.NewColumn``` instance, and will enforce this at runtime. The app author documents this in the @ApiOperation tag and uses the @ApiImplicitParams tag to notify Swagger to assist the user by including the ```org.cytoscape.rest.internal.model.NewColumn``` definition on the Swagger page. 
+
+@ApiImplicitParams should be used to include documentation for any non-modeled type used by any parameter. 
 
 ## Use ```@ApiOperation(response)``` when a Response can't be a Model
 
