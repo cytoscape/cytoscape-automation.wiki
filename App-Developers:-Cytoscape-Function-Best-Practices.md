@@ -85,6 +85,8 @@ If the function produces ```errors``` entries, each entry must satisfy the follo
 
 Callers that interpret an ```errors``` entry should focus on the ```type``` field instead of the ```message``` field -- wording of the ```message``` field may vary, while the content of the ```type``` field is intended for comparison leading to branching. 
 
+#### Error Chaining
+
 Apps that themselves access services or libraries (e.g., Diffusion) may fail because of failures in those services. The service should report the called service's ```error``` list appended to an ```error``` entry of its own. When this is implemented it is easier to trace errors that involve multiple services or apps.
 
 For example, an app, while processing a request may access a service and receive a response that looks like the following:
