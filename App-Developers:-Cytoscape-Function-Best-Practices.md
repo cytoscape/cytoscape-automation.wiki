@@ -65,6 +65,17 @@ public class CIResponse<T> {
 }
 ```
 
+#### Data Details
+
+To create a ```CIResponse``` instance containing an operation result, the class containing the operation result should be the generic type on which the ```CIResponse``` class is defined. For example, to return a class called ```DiffusionResultColumns``` containing the operation result, you should define a new class and return that:
+
+```java
+public static class DiffusionAppResponse extends CIResponse<DiffusionResultColumns>{
+}
+```
+
+You can then set the ```data``` field directly before returning the DiffusionAppResponse instance as a result.
+
 #### Error Details
 
 If the function produces ```errors``` entries, each entry must satisfy the following structure and requirements:
