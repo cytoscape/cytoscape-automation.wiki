@@ -74,7 +74,7 @@ public static class DiffusionAppResponse extends CIResponse<DiffusionResultColum
 }
 ```
 
-You can then set the ```data``` field directly before returning the DiffusionAppResponse instance as a result.
+You should then set the ```data``` field directly before returning the DiffusionAppResponse instance as a result. The ```errors``` field should remain unset.
 
 #### Error Details
 
