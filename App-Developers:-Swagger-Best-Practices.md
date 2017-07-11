@@ -122,15 +122,15 @@ You can also limit the expected values to an explicit set by using the ```allowa
 
 Note that endpoint paths may contain fields to be filled in. For example:
 
-```{networkSUID}/views/{networkViewSUID}/diffuse_with_options
-```
+```{networkSUID}/views/{networkViewSUID}/diffuse_with_options```
+
 specifies that networkSUID and networkViewSUID will be replaced by values that will be recognized only in a running instance of Cytoscape. In such cases, it is not possible to put example values in your documentation, as they depend on an execution environment that may be dynamic.
 
 ## Use ```@ApiImplicitParams``` when Parameters Cannot be Models 
 
 For a parameter having a simple or Modeled type, the ```@ApiParam``` tag combines with JAX-RS tags to enable Swagger to include proper type information on an operation's Swagger page. However, some types cannot be specified as simple or Modeled types, and map to a known type only at runtime. An example of this is an ```InputStream``` parameter that reads a JSON-encoded Cytoscape type such as ```org.cytoscape.rest.internal.model.NewColumn```. Regardless, it is possible to include the type on the Swagger page as if it was defined as a Model. 
 
-You should do this by using the ```ApiImplicitParams``` tag -- the type's Model will be inferred by Swagger introspection of the type.
+You should do this by using the ```@ApiImplicitParams``` tag -- the type's Model will be inferred by Swagger introspection of the type.
 
 A Java snippet from CyREST demonstrates this:
 
@@ -173,11 +173,9 @@ According to the JAX-RS rules, the _is_ parameter is bound to the HTTP payload. 
 
 ## Use ```@ApiOperation(response)``` when a Response can't be a Model
 
-When you can't identify a Modeled return type for an operation, you should return the generic Response type. This may occur when the return type is defined in Cytoscape core or another app. 
+When you can't identify a Modeled return type for an operation, you should return the generic Response type. This may occur when the return type is defined in Cytoscape core or another app. Regardless, it is possible to include the return type on the Swagger page as if it was defined as a Model. 
 
-
- 
-It is possible to manually construct Response objects in JAX-RS instead of relying on Models. This can provide more advanced logic to your responses, but also makes it impossible for Swagger to introspect models for your output.
+You should do this by using the ```response``` property of the ```@ApiOperations``` tag -- the type's Model will be inferred by Swagger introspection of the type and will be included on the Swagger page.
 
 A Java snippet from Diffusion illustrates this:
 
@@ -196,6 +194,13 @@ public Response diffuseWithOptions(@ApiParam(value = "Diffusion Parameters", req
 }
 ```
 
-In cases such as these, it is advised to use the ```response``` field of the ```@ApiOperation``` annotation to explicitly provide a model, as the above snippet demonstrates.
+In this example, the ```DiffusionAppResponse``` class will be returned by the ```diffuseWithOptions``` operation, as indicated by the ```response``` property for the ```@ApiOperation```. (While ```diffuseWithOptions``` could technically directly return the ```DiffusionAppResponse``` class, Swagger would not have been able to include ```DiffusionAppResponse``` on the Swagger page because the class is defined in another module.)  
 
+>Note that ```DiffusionAppResponse``` must be derived from the ```CIResponse``` in order to comply with [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices). It is defined as follows:
 
+```java
+@ApiModel(value="Diffusion App Response", description="Diffusion Analysis Results in CI Format", parent=CIResponse.class)
+
+    public static class DiffusionAppResponse extends CIResponse<DiffusionResultColumns>{
+    }
+```
