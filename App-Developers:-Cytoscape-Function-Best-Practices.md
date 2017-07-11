@@ -34,7 +34,7 @@ Since you may decide to evolve your app's REST APIs in future implementations, i
 
 ### CIResponse
 
-The CIResponse is a standardized data model that is used in multiple Cytoscape Cyberinfrastructure services (e.g., [Diffusion](https://github.com/idekerlab/diffusion)) to return the results of a function execution. We strongly advise that Cytoscape App functions return this structure in order to make communications between services and apps simple and efficient.
+The CIResponse is a standardized data model that is used in multiple Cytoscape Cyberinfrastructure services (e.g., [Diffusion](https://github.com/idekerlab/diffusion)) to return the results of an operation execution. We strongly advise that Cytoscape app operations return this structure in order to make communications between services and apps simple and efficient.
 
 The model follows the format below:
 
@@ -52,11 +52,7 @@ The model follows the format below:
 }
 ```
 
-If the function succeeds, it should return a value as valid JSON in the ```data``` field. If it returns no value, the ```data``` field should be empty. Either way, the ```errors``` array should be empty.
-
-If the function fails, it should return one or more entry in the ```errors``` array, and the ```data``` field is meaningless (and hopefully empty).
-
-For reference, the relevant code from a Java class that defining CIResponse is shown in the snippet below:
+For reference, the relevant code from a Java class that defines CIResponse is shown in the snippet below:
 
 ```java
 public class CIResponse<T> {
@@ -65,7 +61,11 @@ public class CIResponse<T> {
 }
 ```
 
+[BD] Still working on this ...
+
 #### Data Details
+
+If an app operation succeeds, it should return a value as valid JSON in the ```data``` field. If it returns no value, the ```data``` field should be empty. Either way, the ```errors``` array should be empty.
 
 To create a ```CIResponse``` instance containing an operation result, the class containing the operation result should be the generic type on which the ```CIResponse``` class is defined. For example, to return a class called ```DiffusionResultColumns``` containing the operation result, you should define a new class and return that:
 
@@ -77,6 +77,8 @@ public static class DiffusionAppResponse extends CIResponse<DiffusionResultColum
 You should then set the ```data``` field directly before returning the DiffusionAppResponse instance as a result. The ```errors``` field should remain unset.
 
 #### Error Details
+
+If an app operation fails, it should return one or more entry in the ```errors``` array, and the ```data``` field is meaningless (and hopefully empty).
 
 If the function produces ```errors``` entries, each entry must satisfy the following structure and requirements:
 
