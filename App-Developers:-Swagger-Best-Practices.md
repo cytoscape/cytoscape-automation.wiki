@@ -173,9 +173,10 @@ According to the JAX-RS rules, the _is_ parameter is bound to the HTTP payload. 
 
 ## Use ```@ApiOperation(response)``` when a Response can't be a Model
 
-When you can't identify a Modeled return type for an operation, you should return the generic Response type. This may occur when the return type is defined in Cytoscape core or another app. Regardless, it is possible to include the return type on the Swagger page as if it was defined as a Model. 
+When you cannot directly use a Model as your method’s return type, JAX-RS allows you to return a Response. A Response allows you to manually set response HTTP codes, utilize streaming output, and many other customizations, but cannot be introspected by Swagger to produce documentation. 
 
-You should do this by using the ```response``` property of the ```@ApiOperations``` tag -- the type's Model will be inferred by Swagger introspection of the type and will be included on the Swagger page.
+However, it is possible to include defined Models in Swagger directly --
+you should do this by using the ```response``` property of the ```@ApiOperations``` tag. The type's Model will be inferred by Swagger introspection of the type and will be included on the Swagger page.
 
 A Java snippet from Diffusion illustrates this:
 
