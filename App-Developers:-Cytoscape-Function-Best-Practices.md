@@ -1,4 +1,4 @@
-When developing Apps that enable automation, observing best practices in coding and design can greatly improve the accessibility of that automation and its interaction with other apps and services, and aid in tracing any errors during testing and at runtime.
+When developing apps that enable automation, observing best practices in coding and design can greatly improve the accessibility of that automation and its interaction with other apps and services, and aid in tracing any errors during testing and at runtime.
 
 This page documents best practices for app developers who are enabling automation features as Cytoscape Functions. For Cytoscape Commands, see [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices).
 
@@ -14,29 +14,39 @@ To call your endpoint, the caller appends it to the CyREST base URL and uses the
 
 Additionally, if the resource path conforms to the standard REST document model, it can contain object references (e.g., {suid}) that resolve to actual Cytoscape objects.
 
-You can use the JAX-RS ```@Path``` annotation to specify the resource path(s) served by your App. 
+You should use the JAX-RS ```@Path``` annotation to specify the resource path(s) served by your App. 
 
 In the simplest case, a resource path identifies a single function in your app, and the resource path becomes synonymous with a single operation. However, you can arrange for your app to provide different functions for the same resource path, corresponding to different REST commands (e.g., GET, PUT, DELETE). For example, GET could return the resource, PUT could update the resource, and DELETE could remove the resource.
 
-You can use the JAX-RS ```@GET```, ```@PUT```, and similar annotations to establish the function that responds for each HTTP command.
+You should use the JAX-RS ```@GET```, ```@PUT```, and similar annotations to establish the app's Java function that responds for each HTTP command.
 
 >You can understand more about resources via a [REST resource book](https://www.safaribooksonline.com/library/view/rest-api-design/9781449317904/) or by inspecting the existing Cytoscape Swagger document accessible via Cytoscape's _Help --> Automation --> CyREST API_ menu item.
 
 ### Uniqueness
 
-The paths you choose for your resources should be unique in the CyREST API; a path to any of your resources should not map to any existing path in CyREST, including the paths of other apps. Violating this requirement could result in resources not being registered, or throwing runtime errors. We recommend making your app's namespace unique by using the app name as the root of all paths served by the app. For example, the [CyREST Best Practices Sample App](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-best-practices-sample) uses the namespace cyrestbestpractices as the root of all its paths).
+The paths you choose for your resources should be unique in the CyREST API; a path to any of your resources should not map to any existing path in CyREST, including the paths of other apps. 
+
+Violating this requirement could result in resources not being registered, or throwing runtime errors. 
+
+You should make your app's namespace unique by using the app name as the root of all paths served by the app. For example, the [CyREST Best Practices Sample App](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-best-practices-sample) uses the namespace cyrestbestpractices as the root of all its paths).
 
 ### Versioning
 
-Since you may decide to evolve your app's REST APIs in future implementations, it is good practice to ensure that future versions of your REST resources can co-exist with the resources you've implemented in the present day. A best practice for ensuring this is to include a version number in your resource (e.g., v1). This way, you can add new resources under a new version (e.g., v2) and still use the same path elements without breaking existing API contracts -- a resource _v2/classroom/teacher_ can change its functionality without impacting _v1/classroom/teacher_ clients.
+Since you may decide to evolve your app's REST APIs in future implementations, it is good practice to ensure that future versions of your REST resources can co-exist with the resources you've implemented in the present day. 
+
+To ensure this, you should include a version number in your resource (e.g., v1). This way, you can add new resources under a new version (e.g., v2) and still use the same path elements without breaking existing API contracts -- a resource _v2/classroom/teacher_ can change its functionality without impacting _v1/classroom/teacher_ clients.
 
 ## Data Models
 
+Your function should return results or errors in the CIResponse standardized data model described below. There are a number of ways to achieve this, including manually building and returning the CIResponse model. 
+
+In this section, we describe the model and describe an easier and more maintainable way to build and return it -- it works well for the common case of the function's return data being completely formed ahead of building the CIResponse model. We describe a more complex (streaming) method at the end of this section.
+
 ### CIResponse
 
-The CIResponse is a standardized data model that is used in multiple Cytoscape Cyberinfrastructure services (e.g., [Diffusion](https://github.com/idekerlab/diffusion)) to return the results of an operation execution. We strongly advise that Cytoscape app operations return this structure in order to make communications between services and apps simple and efficient.
+CIResponse is a standardized data model that is used in multiple Cytoscape Cyberinfrastructure services (e.g., [Diffusion](https://github.com/idekerlab/diffusion)) to return the results of an operation execution. 
 
-The model follows the format below:
+The model follows the JSON format below:
 
 ```
 {
@@ -52,35 +62,31 @@ The model follows the format below:
 }
 ```
 
-For reference, the relevant code from a Java class that defines CIResponse is shown in the snippet below:
+For reference, the equivalent code for a Java class that defines CIResponse is shown in the snippet below:
 
 ```java
 public class CIResponse<T> {
     public T data;
     public List<CIError> errors;
 }
-```
 
-[BD] Still working on this ...
-
-#### Data Details
-
-If an app operation succeeds, it should return a value as valid JSON in the ```data``` field. If it returns no value, the ```data``` field should be empty. Either way, the ```errors``` array should be empty.
-
-To create a ```CIResponse``` instance containing an operation result, the class containing the operation result should be the generic type on which the ```CIResponse``` class is defined. For example, to return a class called ```DiffusionResultColumns``` containing the operation result, you should define a new class and return that:
-
-```java
-public static class DiffusionAppResponse extends CIResponse<DiffusionResultColumns>{
+public class CIError {
+   public Integer status;
+   public String type;
+   public String message;
+   public URI link;
 }
 ```
 
-You should then set the ```data``` field directly before returning the DiffusionAppResponse instance as a result. The ```errors``` field should remain unset.
+### CIResponse Data
 
-#### Error Details
+If an app operation succeeds, it should return a value as valid JSON in the ```data``` field. If it returns no value, the ```data``` field should be empty. Either way, the ```errors``` array should be empty.
 
-If an app operation fails, it should return one or more entry in the ```errors``` array, and the ```data``` field is meaningless (and hopefully empty).
+### CIResponse Errors
 
-If the function produces ```errors``` entries, each entry must satisfy the following structure and requirements:
+If an app operation fails, it should return one or more entry in the ```errors``` array, and the ```data``` field should be empty.
+
+If the function produces ```errors``` entries, each entry must satisfy the following JSON structure and requirements:
 
 ```
 {
@@ -100,9 +106,11 @@ Callers that interpret an ```errors``` entry should focus on the ```type``` fiel
 
 #### Error Chaining
 
-Apps that themselves access services or libraries (e.g., Diffusion) may fail because of failures in those services. The service should report the called service's ```error``` list appended to an ```error``` entry of its own. When this is implemented it is easier to trace errors that involve multiple services or apps.
+If an error occurs in an operation, it should return the ```CIResponse model``` containing an array of error (e.g., ```CIError```) elements, with the first element of the array describing the error condition.
 
-For example, an app, while processing a request may access a service and receive a response that looks like the following:
+If the operation failed because of an error encountered in called services or libraries (e.g., Diffusion), the array should also contain the error element returned by that service or library. If there is a chain of failures (e.g., the operation called a service, which called another service), the array should contain contain an error element for each failure in the chain, with the original failure being the last in the list. This practice makes error tracing in complex apps easier.
+
+For example, an app processing a request may call a service and receive a response that looks like the following:
 
 ```
 {
@@ -118,7 +126,7 @@ For example, an app, while processing a request may access a service and receive
 }
 ```
 
-At this point, if the request to the app cannot succeed, the app should produce an ```errors``` array containing its own response plus errors from called services. This response would look similar to the following -- with the most proximate cause readable as errors[0]:
+At this point, if the request to the app cannot succeed, the app should produce an ```errors``` array containing its own response plus errors from called services. This response would look similar to the following -- with the app's error readable as ```errors[0]```:
 
 ```
 {
@@ -140,20 +148,56 @@ At this point, if the request to the app cannot succeed, the app should produce 
 }
 ```
 
-For reference, the relevant code from a Java class defining CIError is shown in the snippet below:
+### Returning a CIResponse Class
+
+Create a ```CIResponse``` instance whose type variable T is a class containing the operation's return value. For example, to return a class called ```DiffusionResultColumns``` containing the operation result, you should define the ```DiffusionResultColumns```  class and return it:
 
 ```java
-public class CIError {
-   public Integer status;
-   public String type;
-   public String message;
-   public URI link;
+public static class DiffusionAppResponse extends CIResponse<DiffusionResultColumns>{
+}
+...
+DiffusionAppResponse myAppFunction(...) {
+    ...
+    DiffusionAppResponse ci = new DiffusionAppResponse();
+    ci.data = new DiffusionResultColumns(...);
+    ...
+    return ci;
 }
 ```
 
-#### Example Usage
+The ```errors``` field should remain unset.
 
-The [Diffusion App](https://github.com/idekerlab/diffusion) makes extensive use of the CIResponse and CIError models to deliver data and report errors. Diffusion uses a dependency to import these models, using the following code snippet from the Diffusion pom.xml file:
+If an operation returns a ```CIResponse<T>``` class, CyREST will convert the class to JSON before returning the result to the caller.
+
+### Returning a CIResponse String
+
+While we recommend that an operation return a result as a ```CIResponse``` class, it is equally acceptable to return it as a JSON string. An easy way to do this is to create the ```CIResponse``` class (as above) and call a GSON function to render the JSON form directly. For example:
+
+```java
+public static class DiffusionAppResponse extends CIResponse<DiffusionResultColumns>{
+}
+...
+String myAppFunction(...) {
+    ...
+    DiffusionAppResponse ci = new DiffusionAppResponse();
+    ci.data = new DiffusionResultColumns(...);
+    ...
+    return xxxxxxxxxxxxxxxxxx(ci);
+}
+```
+
+[BD] David: please fill in the GSON function.
+
+### Returning CIResponse in a Stream
+
+When ...
+
+[BD] David: please fill this in.
+
+
+### App Maven Dependencies
+
+The [Diffusion App](https://github.com/idekerlab/diffusion) makes extensive use of the ```CIResponse``` and ```CIError``` models to deliver data and report errors. Diffusion uses a dependency to import these models, using the following code snippet from the Diffusion pom.xml file:
 
 ```xml
 <dependency>
@@ -163,7 +207,7 @@ The [Diffusion App](https://github.com/idekerlab/diffusion) makes extensive use 
 </dependency>
 ```
 
-## Error Handling
+## Meaningful Errors
 
 All app automation operations should return meaningful, human interpretable errors when they fail. Returning a stack trace, or worse, returning a generic 500 error with no information at all, should be avoided at all costs. The [CIResponse](#ciresponse) model was designed to coherently report errors and lead to an understanding of root causes, and the use of that model is strongly encouraged.
 
