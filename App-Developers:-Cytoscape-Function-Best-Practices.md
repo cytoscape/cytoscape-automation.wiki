@@ -44,7 +44,7 @@ In this section, we describe the model and describe an easier and more maintaina
 
 ### CIResponse
 
-CIResponse is a standardized data model that is used in multiple Cytoscape Cyberinfrastructure services (e.g., [Diffusion](https://github.com/idekerlab/diffusion)) to return the results of an operation execution. 
+```CIResponse``` is a standardized data model that is used in multiple Cytoscape Cyberinfrastructure services (e.g., [Diffusion](https://github.com/idekerlab/diffusion)) to return the results of an operation execution. 
 
 The model follows the JSON format below:
 
@@ -62,7 +62,7 @@ The model follows the JSON format below:
 }
 ```
 
-For reference, the equivalent code for a Java class that defines CIResponse is shown in the snippet below:
+For reference, the equivalent code for a Java class that defines ```CIResponse``` is shown in the snippet below:
 
 ```java
 public class CIResponse<T> {
@@ -106,7 +106,7 @@ Callers that interpret an ```errors``` entry should focus on the ```type``` fiel
 
 #### Error Chaining
 
-If an error occurs in an operation, it should return the ```CIResponse model``` containing an array of error (e.g., ```CIError```) elements, with the first element of the array describing the error condition.
+If an error occurs in an operation, it should return the ```CIResponse``` model containing an array of error (e.g., ```CIError```) elements, with the first element of the array describing the error condition.
 
 If the operation failed because of an error encountered in called services or libraries (e.g., Diffusion), the array should also contain the error element returned by that service or library. If there is a chain of failures (e.g., the operation called a service, which called another service), the array should contain contain an error element for each failure in the chain, with the original failure being the last in the list. This practice makes error tracing in complex apps easier.
 
