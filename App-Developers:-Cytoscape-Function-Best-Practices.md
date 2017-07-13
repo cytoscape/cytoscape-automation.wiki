@@ -174,9 +174,11 @@ If an operation returns a ```CIResponse<T>``` class, CyREST will convert the cla
 While we recommend that an operation return a result as a ```CIResponse``` class, it is equally acceptable to return it as a JSON string. This can be used in instances where a the app developer wishes to manually create JSON, through a library such as [GSON](https://github.com/google/gson), or [Jackson](http://wiki.fasterxml.com/JacksonHome), or by other means. An example of this process is shown in the code snippet below:
 
 ```java
+public static class MyAppResponse extends CIResponse<MyResponseModel>{
+}
 @ApiOperation(value = "My custom JSON Operation",
     notes = "A prose description of what my JSON Operation Does",
-    response = MyResponseModel.class)
+    response = MyAppResponse.class)
 @Produces(MediaType.APPLICATION_JSON)
 public String myAppFunction(...) {
     ...
@@ -188,7 +190,7 @@ public String myAppFunction(...) {
 }
 ```
 
-Note that we included an ```@APIOperation``` annotation for ```myAppFunction```. This is done to follow [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices#model-tags) by giving our Swagger documentation  ```MyResponseModel.class```, a class that models the data that ```myJSONData``` contains.
+Note that we included an ```@APIOperation``` annotation for ```myAppFunction```. This follows [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices#model-tags) by providing our Swagger documentation with ```MyAppResponse.class```, a class that provides the data model for ```myJSONData```. Without this annotation, there is no way for Swagger or any other documentation system to convey what ```myJSONData``` could contain.
 
 ### Returning CIResponse in a Stream
 
