@@ -197,10 +197,36 @@ Note that we included an ```@APIOperation``` annotation for ```myAppFunction```.
 
 ### Returning CIResponse in a Stream
 
-When ...
+It is sometimes preferable to return output as a stream rather than a single String object. In such an instance, we can use a combination of JAX-RS's ```StreamingOutput``` and ```Response``` classes to produce a valid ```CIResponse```. An example of this process is shown in the code snippet below:
 
-[BD] David: please fill this in.
+```java
+public static class MyAppResponse extends CIResponse<MyResponseModel>{
+}
 
+...
+
+@ApiOperation(value = "My custom JSON Operation",
+    notes = "A prose description of what my JSON Operation Does",
+    response = MyAppResponse.class)
+public Response myAppFunction() {
+  StreamingOutput stream = new StreamingOutput() {
+    @Override
+    public void write(OutputStream os) throws IOException,
+    WebApplicationException {
+      Writer writer = new BufferedWriter(new OutputStreamWriter(os));
+      writer.write("{ \"data\":{");
+      ...
+      // Add your JSON
+      ...
+      writer.write("}, \"errors\":[]}");
+      writer.flush();  
+    }
+  };
+  return Response.ok(stream).build();
+}
+```
+
+Note that we included an ```@APIOperation``` annotation for ```myAppFunction```. See the previous example, [Returning a CIResponse String](#returning-a-ciresponse-string) for a detailed explanation of why this is done.
 
 ### App Maven Dependencies
 
