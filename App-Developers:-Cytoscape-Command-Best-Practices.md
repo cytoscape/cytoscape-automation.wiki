@@ -1,6 +1,10 @@
 When developing apps that enable automation, observing best practices in coding and design can greatly improve the accessibility of that automation, its interaction with other apps and services, and aid in tracing any errors during testing and in runtime.
 
-This page documents best practices for app developers who are enabling automation features as Cytoscape Commands. For Cytoscape Functions, see [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices) for and [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices).
+This page documents best practices for app developers who are enabling automation features as Cytoscape Commands, and assumes some familiarity with [adding commands](https://github.com/cytoscape/cytoscape-automation/wiki/App-Developers:-Adding-Automation-to-Existing-Apps#adding-commands). 
+
+To determine whether you should expose automation features as Commands, Functions or both, consult the [automation summary page](./App-Developers:-Adding-Automation-to-Existing-Apps).
+
+For best practices relating to Cytoscape Functions, see [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices) for and [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices).
 
 ## Command Namespaces
 
@@ -17,8 +21,9 @@ When creating a task that contains Tunables, it is important to be aware of the 
 The above code snippet specifies that the Tunable field is intended for inclusion in both the Cytoscape GUI and in the Cytoscape Command Line. Options exist for Tunables that are in the GUI only (Tunable.GUI_CONTEXT) and non-GUI (Tunable.NOGUI_CONTEXT). It is important that no Tunables required for the execution of the Task via automation are of the Tunable.GUI_CONTEXT type.
 
 ## Documentation 
+
 [//]: # (DO This section will have to be updated when 3.6 API is released)
-Several fields and parameters exist to provide users with documentation about commands. This documentation becomes available in both the Command Line, accessible through via _Tools --> Command Line Dialog_ in the Cytoscape menu bar, and in the CyREST Command API Swagger, accessible through via _Help --> Automation --> CyREST Command API_ in the Cytoscape menu bar.
+Several fields and parameters exist to provide users with documentation about Commands. This documentation becomes available in both the [Command Line](http://manual.cytoscape.org/en/stable/Command_Tool.html), accessible through via _Tools --> Command Line Dialog_ in the Cytoscape menu bar, and in the CyREST Command API Swagger, accessible through via _Help --> Automation --> CyREST Command API_ in the Cytoscape menu bar.
 
 ### Command Description
 
