@@ -176,6 +176,9 @@ While we recommend that an operation return a result as a ```CIResponse``` class
 ```java
 public static class MyAppResponse extends CIResponse<MyResponseModel>{
 }
+
+...
+
 @ApiOperation(value = "My custom JSON Operation",
     notes = "A prose description of what my JSON Operation Does",
     response = MyAppResponse.class)
