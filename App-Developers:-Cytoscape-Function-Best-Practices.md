@@ -208,6 +208,7 @@ public static class MyAppResponse extends CIResponse<MyResponseModel>{
 @ApiOperation(value = "My custom JSON Operation",
     notes = "A prose description of what my JSON Operation Does",
     response = MyAppResponse.class)
+@Produces(MediaType.APPLICATION_JSON)
 public Response myAppFunction() {
   StreamingOutput stream = new StreamingOutput() {
     @Override
