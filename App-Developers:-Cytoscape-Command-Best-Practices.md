@@ -1,6 +1,6 @@
-When developing Apps that enable automation, observing best practices in coding and design can greatly improve the accessibility of that automation, its interaction with other Apps and services, and aid in tracing any errors during testing and in runtime.
+When developing apps that enable automation, observing best practices in coding and design can greatly improve the accessibility of that automation, its interaction with other apps and services, and aid in tracing any errors during testing and in runtime.
 
-This page documents best practices for App developers who are enabling automation features as Cytoscape Commands. For Cytoscape Functions, see [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices) for and [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices).
+This page documents best practices for app developers who are enabling automation features as Cytoscape Commands. For Cytoscape Functions, see [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices) for and [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices).
 
 ## Command Namespaces
 
