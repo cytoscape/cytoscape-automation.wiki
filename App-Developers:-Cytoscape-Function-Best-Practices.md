@@ -197,7 +197,7 @@ Note that we included an ```@APIOperation``` annotation for ```myAppFunction```.
 
 ### Returning CIResponse in a Stream
 
-It is sometimes preferable to return output as a stream rather than a single String object. In such an instance, we can use a combination of JAX-RS's ```StreamingOutput``` and ```Response``` classes to produce a valid ```CIResponse```. An example of this process is shown in the code snippet below:
+When an operation return result can grow large, we recommend that the operation return a streamed CIResponse instead of a CIResponse class or String. In such an instance, we can use a combination of JAX-RS's ```StreamingOutput``` and ```Response``` classes to produce a valid ```CIResponse```. An example of this process is shown in the code snippet below:
 
 ```java
 public static class MyAppResponse extends CIResponse<MyResponseModel>{
