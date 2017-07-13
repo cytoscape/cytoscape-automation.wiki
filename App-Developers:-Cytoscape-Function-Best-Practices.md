@@ -84,7 +84,7 @@ If an app operation succeeds, it should return a value as valid JSON in the ```d
 
 ### CIResponse Errors
 
-If an app operation fails, it should return one or more entry in the ```errors``` array, and the ```data``` field should be empty.
+If an app operation fails, it should return one or more entry in the ```errors``` array, and the contents of the ```data``` field should be treated as invalid if it is not empty. Even if invalid, non-empty ```data``` should always be parsable JSON.
 
 If the function produces ```errors``` entries, each entry must satisfy the following JSON structure and requirements:
 
