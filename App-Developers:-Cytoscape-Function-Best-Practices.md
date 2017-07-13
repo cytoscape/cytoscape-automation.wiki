@@ -171,22 +171,24 @@ If an operation returns a ```CIResponse<T>``` class, CyREST will convert the cla
 
 ### Returning a CIResponse String
 
-While we recommend that an operation return a result as a ```CIResponse``` class, it is equally acceptable to return it as a JSON string. An easy way to do this is to create the ```CIResponse``` class (as above) and call a GSON function to render the JSON form directly. For example:
+While we recommend that an operation return a result as a ```CIResponse``` class, it is equally acceptable to return it as a JSON string. This can be used in instances where a the app developer wishes to manually create JSON, through a library such as [GSON](https://github.com/google/gson), or [Jackson](http://wiki.fasterxml.com/JacksonHome), or by other means. An example of this process is shown in the code snippet below:
 
 ```java
-public static class DiffusionAppResponse extends CIResponse<DiffusionResultColumns>{
-}
-...
-String myAppFunction(...) {
+@ApiOperation(value = "My custom JSON Operation",
+    notes = "A prose description of what my JSON Operation Does",
+    response = MyResponseModel.class)
+@Produces(MediaType.APPLICATION_JSON)
+public String myAppFunction(...) {
     ...
-    DiffusionAppResponse ci = new DiffusionAppResponse();
-    ci.data = new DiffusionResultColumns(...);
+    String myJSONData;
     ...
-    return xxxxxxxxxxxxxxxxxx(ci);
+    // Build your JSON.
+    ...
+    return "{ \"data\":{" + myJSONData + "}, \"errors\":[]}";
 }
 ```
 
-[BD] David: please fill in the GSON function.
+Note that we included an ```@APIOperation``` annotation for ```myAppFunction```. This is done to follow [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices#model-tags) by giving our Swagger documentation  ```MyResponseModel.class```, a class that models the data that ```myJSONData``` contains.
 
 ### Returning CIResponse in a Stream
 
