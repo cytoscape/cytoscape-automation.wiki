@@ -7,7 +7,7 @@ This wiki contains supporting documentation for Cytoscape Automation scripters a
 Frequently Asked Questions about Cytoscape Automation -- a _good_ place to start
 ### [Trying Automation](./Trying-Automation)
 How to easily experiment with Cytoscape Automation
-## Scripter Writers
+## Script Writers
 ### [Workflow Index](./Workflow-Index)
 An index of links to useful Workflows in scripting languages such as R and Python
 ### [Sample Scripts](./../tree/master/for-scripters)
