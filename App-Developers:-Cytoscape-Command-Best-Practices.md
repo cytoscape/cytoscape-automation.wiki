@@ -89,11 +89,57 @@ The appearance of the description in Cytoscape dialogs, Command Line Help, and S
 
 **_These features are only available in Cytoscape 3.6 and up, and use the CyREST develop branch. See the [TaskFactory JSON Result Sample](./../tree/master/for-app-developers/cy-automation-taskfactory-json-sample) for details on these dependencies_**
 
-As of Cytoscape 3.6, Commands are capable of providing JSON results via CyREST. Using JSON allows complex data to be made available outside of Cytoscape via Commands, and their use enables richer documentation through Swagger. Implementing JSON output is highly recommended for every command. 
+As of Cytoscape 3.6, Commands are capable of providing JSON results via CyREST. Using JSON allows complex data to be made available outside of Cytoscape via Commands, and their use enables richer documentation through Swagger. Implementing JSON output is highly recommended for every command.
 
-### Implementing JSON Output
+The [TaskFactory JSON Result Sample](./../tree/master/for-app-developers/cy-automation-taskfactory-json-sample) provides an example of how to implement JSON Results for a Command.
 
+#### CIResponse
 
+When a JSON Command is executed, the JSON Results for each Task in that Command are included as a list in the ```data``` field of a CIResponse JSON object. The results of a simple query to a JSON Command are shown below:
+
+```json
+{
+  "data": {
+    "results": [
+      {
+        "name": "Hodor",
+        "values": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "errors": []
+}
+```
+
+Details about the CIResponse model can be found in the [CIResponse Section of the Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices#ciresponse) wiki page.
+
+#### Reporting Errors in JSON Command Execution
+
+If a Task throws an Exception, that exception will be translated into a CIError, which will be included in the errors field of a CIResponse. An example of a thrown error within a CIResponse is shown below:
+
+```json
+{
+  "data": {
+    "results": []
+  },
+  "errors": [
+    {
+      "status": 500,
+      "type": "urn:cytoscape:ci:cyrest-core:v1:handle-json-command:errors:2",
+      "message": "Error processing arguments: Couldn't parse value from: string for setting: taxonID",
+      "link": "file:/Users/davidotasek/CytoscapeConfiguration/3/framework-cytoscape.log"
+    }
+  ]
+}
+```
+
+The message field of the CIError is generated from the message field of the Java Exception thrown. To make common errors easier for automation scripters to handle, errors thrown from Tasks should be built using concise and specific messages describing the error.  
+
+Details about the enclosing CIError model can be found in the [CIError Section of the Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices#cierror) wiki page.
 
 ### Command Long Description
 
