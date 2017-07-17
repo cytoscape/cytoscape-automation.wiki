@@ -74,7 +74,7 @@ The command long description can then be seen in the Implementation Notes sectio
 
 <img src="./resources/command_long_description_swagger_ui.png">
 
-The space allotted to a long description is large, and the description text supports the use of Markdown, which can be used to style the text, make links, and provide formatted code examples. Including clear and explicit instructions using the long description is strongly advised.
+The space allotted to a long description is large, and the description text supports the use of Markdown, which can be used for styling, making links, and providing formatted code examples. Including clear and explicit instructions using the long description is strongly advised.
 
 ### Tunable Description
 
@@ -85,7 +85,7 @@ The Tunable description field can be set for any Tunable annotation to provide a
 public Double a = 0.1;
 ```
 
-Tunable descriptions can then be seen in two locations: the Command Line Dialog and the Swagger UI.
+Tunable descriptions can then be seen in two documentation locations: the Command Line Dialog and the Swagger UI.
 
 #### Command Line Dialog Tunable Descriptions
 
@@ -96,3 +96,28 @@ Tunable descriptions can then be seen in two locations: the Command Line Dialog 
 <img src="./resources/tunable_description_swagger_ui.png">
 
 Since the space allotted to this description is limited in both cases, any text in a description should be kept informative, but brief.
+
+Additionally, if the context of the Tunable is ```BOTH```, the description will appear in the dialog for the relevant Command. 
+
+#### Cytoscape Dialog Tunable Descriptions
+
+<img src="./resources/tunable_description_cytoscape_dialog.png"> 
+
+The appearance of the description in Cytoscape dialogs, Command Line Help, and Swagger UI should always be considered when writing descriptions, and should be easily understandable in every context.
+
+### Tunable Long Description
+
+The Tunable long description field can be set for any Tunable annotation to provide a more detailed description. An example implementation can be seen in the code snippet below:
+
+```java
+@Tunable (description="Name", longDescription="The value to return in the result's name field")
+public String name = "";
+```
+
+Tunable descriptions can then be seen in Data Type section in the Swagger UI.
+
+#### Swagger UI Tunable Long Descriptions
+
+<img src="./resources/tunable_long_description_swagger_ui.png">
+
+Long description text supports the use of Markdown, which can be used for styling, making links, and providing formatted code examples. Including clear and explicit instructions using the long description is strongly advised.
