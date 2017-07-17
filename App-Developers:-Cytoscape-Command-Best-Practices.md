@@ -70,7 +70,7 @@ returnAValueTaskFactoryProperties.setProperty(COMMAND_LONG_DESCRIPTION, returnAV
 
 The command long description can then be seen in the Implementation Notes section of the Swagger UI.
 
-#### Swagger UI Command Description
+#### Swagger UI Command Long Description
 
 <img src="./resources/command_long_description_swagger_ui.png">
 
