@@ -56,26 +56,6 @@ The command description can then be seen in two locations: the Command Line Dial
 
 Since the space allotted to this description is limited in both cases, any text in a description should be kept informative, but brief.
 
-### Command Long Description
-
-**_This feature is only available in Cytoscape 3.6 and up_**
-
-The ServiceProperties.COMMAND_LONG_DESCRIPTION property is set when a service is registered, and can be seen in the code snippet below:
-
-```java
-String returnAValueLongDescription = "Returns a JSON Object containing a ```name``` and a ```values``` field. The ```name``` field is set by the request message body. The ```values``` field is preset.";
-...		
-returnAValueTaskFactoryProperties.setProperty(COMMAND_LONG_DESCRIPTION, returnAValueLongDescription);
-```
-
-The command long description can then be seen in the Implementation Notes section of the Swagger UI.
-
-#### Swagger UI Command Long Description
-
-<img src="./resources/command_long_description_swagger_ui.png">
-
-The space allotted to a long description is large, and the description text supports the use of Markdown, which can be used for styling, making links, and providing formatted code examples. Including clear and explicit instructions using the long description is strongly advised.
-
 ### Tunable Description
 
 The Tunable description field can be set for any Tunable annotation to provide a brief description. An example implementation can be seen in the code snippet below:
@@ -104,6 +84,30 @@ Additionally, if the context of the Tunable is ```BOTH```, the description will 
 <img src="./resources/tunable_description_cytoscape_dialog.png"> 
 
 The appearance of the description in Cytoscape dialogs, Command Line Help, and Swagger UI should always be considered when writing descriptions, and should be easily understandable in every context.
+
+## JSON Capable Commands
+
+**_These features are only available in Cytoscape 3.6 and up, and use the CyREST develop branch_**
+
+### Command Long Description
+
+**_This feature is only available in Cytoscape 3.6 and up, and is only applicable to Commands that support JSON output_**
+
+The ServiceProperties.COMMAND_LONG_DESCRIPTION property is set when a service is registered, and can be seen in the code snippet below:
+
+```java
+String returnAValueLongDescription = "Returns a JSON Object containing a ```name``` and a ```values``` field. The ```name``` field is set by the request message body. The ```values``` field is preset.";
+...		
+returnAValueTaskFactoryProperties.setProperty(COMMAND_LONG_DESCRIPTION, returnAValueLongDescription);
+```
+
+The command long description can then be seen in the Implementation Notes section of the Swagger UI.
+
+#### Swagger UI Command Long Description
+
+<img src="./resources/command_long_description_swagger_ui.png">
+
+The space allotted to a long description is large, and the description text supports the use of Markdown, which can be used for styling, making links, and providing formatted code examples. Including clear and explicit instructions using the long description is strongly advised.
 
 ### Tunable Long Description
 
