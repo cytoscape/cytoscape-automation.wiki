@@ -1,6 +1,6 @@
 When developing apps that enable automation, observing best practices in coding and design can greatly improve the accessibility of that automation, its interaction with other apps and services, and aid in tracing any errors during testing and in runtime.
 
-This page documents best practices for app developers who are enabling automation features as Cytoscape Commands, and assumes some familiarity with [adding commands](https://github.com/cytoscape/cytoscape-automation/wiki/App-Developers:-Adding-Automation-to-Existing-Apps#adding-commands). 
+This page documents best practices for app developers who are enabling automation features as Cytoscape Commands, and assumes some familiarity with [adding commands](./App-Developers:-Adding-Automation-to-Existing-Apps#adding-commands). 
 
 To determine whether you should expose automation features as Commands, Functions or both, consult the [automation summary page](./App-Developers:-Adding-Automation-to-Existing-Apps).
 
@@ -87,11 +87,15 @@ The appearance of the description in Cytoscape dialogs, Command Line Help, and S
 
 ## JSON Capable Commands
 
-**_These features are only available in Cytoscape 3.6 and up, and use the CyREST develop branch_**
+**_These features are only available in Cytoscape 3.6 and up, and use the CyREST develop branch. See the [TaskFactory JSON Result Sample](./../tree/master/for-app-developers/cy-automation-taskfactory-json-sample) for details on these dependencies_**
+
+As of Cytoscape 3.6, Commands are capable of providing JSON results via CyREST. Using JSON allows complex data to be made available outside of Cytoscape via Commands, and their use enables richer documentation through Swagger. Implementing JSON output is highly recommended for every command. 
+
+### Implementing JSON Output
+
+
 
 ### Command Long Description
-
-**_This feature is only available in Cytoscape 3.6 and up, and is only applicable to Commands that support JSON output_**
 
 The ServiceProperties.COMMAND_LONG_DESCRIPTION property is set when a service is registered, and can be seen in the code snippet below:
 
