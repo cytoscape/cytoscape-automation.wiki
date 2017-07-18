@@ -131,6 +131,33 @@ See [cytoscape.js](http://cytoscape.github.io/cytoscape.js/)
 ```
 
 ## CyColumn.java
+
+### As a List of CyColumns
+
+```json
+[
+   {
+      "name": "name",
+      "type": "String",
+      "immutable": true,
+      "primaryKey": false
+   },
+   ...
+]
+```
+
+### As a Single Column
+
+```json
+{
+  "name": "name",
+  "values": [
+    "Node 2",
+    "Node 1"
+  ]
+}
+```
+
 ## ~~CyTableFactory.java~~
 ## ~~CyTableManager.java~~
 ## CyTableMetadata.java
