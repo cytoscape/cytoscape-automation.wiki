@@ -1,9 +1,19 @@
 This page lists the accepted JSON representations of the Cytoscape Application Data Model. Using these models when Cytoscape objects are returned from automation functions or commands constitutes a best practice.
 
-## CyColumn.java
+
+## **CyIdentifiable.java**
+## ~~SUIDFactory.java~~
 ## ~~CyDisposable.java~~
 ## CyNode.java
 
+### CyNode as SUID List
+
+[
+   63,
+   ...
+]
+
+### CyNode as Single Object
 ```json
 {
   "data": {
@@ -18,19 +28,62 @@ This page lists the accepted JSON representations of the Cytoscape Application D
 ```
 ## CyEdge.java
 
-## **CyIdentifiable.java**
+### CyEdge as SUID List
+
+[
+   83,
+   ...
+]
+### CyEdge as Single Object
+```json
+{
+  "data": {
+    "source": 62,
+    "target": 63,
+    "SUID": 83,
+    "shared name": "Node 2 (interacts with) Node 1",
+    "shared interaction": "interacts with",
+    "name": "Node 2 (interacts with) Node 1",
+    "selected": false,
+    "interaction": "interacts with"
+  }
+}
+```
+
 ## CyNetwork.java
+
+### CyNetwork as SUID List
+
+[
+   52,
+   ...
+]
+
+### CyNetwork as named SUID List
+
+[
+  {
+    "name": "Network",
+    "SUID": 52
+  },
+  ...
+]
+
+### CyNetwork as cytoscape.js
+
 ## ~~CyNetworkFactory.java~~
 ## ~~CyNetworkManager.java~~
 ## ~~CyNetworkTableManager.java~~
 
 
-## CyRow.java
+
 ## CyTable.java
+## CyRow.java
+## CyColumn.java
 ## ~~CyTableFactory.java~~
 ## ~~CyTableManager.java~~
 ## CyTableMetadata.java
 ## ~~CyTableUtil.java~~
 ## ~~SavePolicy.java~~
-## ~~SUIDFactory.java~~
+
 ## VirtualColumnInfo.java
