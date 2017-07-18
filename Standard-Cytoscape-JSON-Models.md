@@ -115,6 +115,21 @@ See [cytoscape.js](http://cytoscape.github.io/cytoscape.js/)
 ```
 
 ## CyRow.java
+
+```json
+[
+  ...
+  {
+    "SUID": 63,
+    "shared name": "Node 1",
+    "name": "Node 1",
+    "selected": true,
+    "int_column": 1
+  },
+  ...
+]
+```
+
 ## CyColumn.java
 ## ~~CyTableFactory.java~~
 ## ~~CyTableManager.java~~
