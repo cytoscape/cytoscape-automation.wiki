@@ -2,8 +2,17 @@ This page lists the accepted JSON representations of the Cytoscape Application D
 
 
 ## **CyIdentifiable.java**
+
+Implemented in CyNode, CyEdge, CyNetwork, CyTable, and CyRow.
+
 ## ~~SUIDFactory.java~~
+
+Not a Data Model.
+
 ## ~~CyDisposable.java~~
+
+Not useful in automation contexts. Applicable to Cytoscape internal implementations.
+
 ## CyNode.java
 
 ### CyNode as SUID List
@@ -84,8 +93,16 @@ This page lists the accepted JSON representations of the Cytoscape Application D
 See [cytoscape.js](http://cytoscape.github.io/cytoscape.js/)
 
 ## ~~CyNetworkFactory.java~~
+
+Not a Data Model.
+
 ## ~~CyNetworkManager.java~~
+
+Not a Data Model.
+
 ## ~~CyNetworkTableManager.java~~
+
+Not a Data Model.
 
 ## CyTable.java
 
@@ -159,9 +176,23 @@ See [cytoscape.js](http://cytoscape.github.io/cytoscape.js/)
 ```
 
 ## ~~CyTableFactory.java~~
+
+Not a Data Model.
+
 ## ~~CyTableManager.java~~
+
+Not a Data Model.
+
 ## CyTableMetadata.java
+
+Could be useful to identify relationships between tables and networks. Unknown if useful to scripters.
+
 ## ~~CyTableUtil.java~~
-## ~~SavePolicy.java~~
+
+Not a Data Model.
+
+## SavePolicy.java
+
+Applicable to CyNetwork and CyTable. This could be useful to identify tables that won't be saved for automation scripters.
 
 ## VirtualColumnInfo.java
