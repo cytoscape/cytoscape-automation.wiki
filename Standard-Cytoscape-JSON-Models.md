@@ -87,9 +87,33 @@ See [cytoscape.js](http://cytoscape.github.io/cytoscape.js/)
 ## ~~CyNetworkManager.java~~
 ## ~~CyNetworkTableManager.java~~
 
-
-
 ## CyTable.java
+
+```json
+[
+  ...
+  {
+    "SUID": 54,
+    "title": "Network default network",
+    "public": true,
+    "mutable": "PERMANENTLY_IMMUTABLE",
+    "primaryKey": "SUID",
+    "rows": [
+      {
+        "shared name": "Network",
+        "name": "Network",
+        "SUID": 52,
+        "__Annotations": [
+          ""
+        ],
+        "selected": true
+      }
+    ]
+  },
+  ...
+]
+```
+
 ## CyRow.java
 ## CyColumn.java
 ## ~~CyTableFactory.java~~
