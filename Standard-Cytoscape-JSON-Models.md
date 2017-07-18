@@ -8,10 +8,12 @@ This page lists the accepted JSON representations of the Cytoscape Application D
 
 ### CyNode as SUID List
 
+```json
 [
    63,
    ...
 ]
+```
 
 ### CyNode as Single Object
 ```json
@@ -30,11 +32,15 @@ This page lists the accepted JSON representations of the Cytoscape Application D
 
 ### CyEdge as SUID List
 
+```json
 [
    83,
    ...
 ]
+```
+
 ### CyEdge as Single Object
+
 ```json
 {
   "data": {
@@ -54,13 +60,16 @@ This page lists the accepted JSON representations of the Cytoscape Application D
 
 ### CyNetwork as SUID List
 
+```json
 [
    52,
    ...
 ]
+```
 
 ### CyNetwork as named SUID List
 
+```json
 [
   {
     "name": "Network",
@@ -68,8 +77,11 @@ This page lists the accepted JSON representations of the Cytoscape Application D
   },
   ...
 ]
+```
 
 ### CyNetwork as cytoscape.js
+
+See [cytoscape.js](http://cytoscape.github.io/cytoscape.js/)
 
 ## ~~CyNetworkFactory.java~~
 ## ~~CyNetworkManager.java~~
