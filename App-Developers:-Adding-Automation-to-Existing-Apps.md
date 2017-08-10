@@ -66,7 +66,7 @@ wOptsProps.setProperty(COMMAND_DESCRIPTION, "Execute Diffusion with Options");
 
 This made our endpoint available to script writers via the [Cytoscape Command Tool](http://manual.cytoscape.org/en/stable/Command_Tool.html#command-tool), and accessible via REST using the ```GET /v1/commands/diffusion/diffuse``` and ```GET /v1/commands/diffusion/diffuse_advanced``` paths.
 
-For a more detailed explanation of adding automation with TaskFactories see the [TaskFactory Sample App](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-taskfactory-sample).
+For a more detailed explanation of adding automation with TaskFactories see the [TaskFactory Sample App](./../tree/master/for-app-developers/cy-automation-taskfactory-sample).
 
 ### Improving Input and Output
 
@@ -90,7 +90,7 @@ Take note that a POJO class called ```DiffusionResultColumns``` is referenced, b
 
 ### Improving the User Experience via Cytoscape Functions
 
-Exposing our TaskFactories as Commands and offering usable feedback for users was a definite improvement, however, the documentation exposed to users was less informative than we wanted (or called for in the [App Developer Swagger Best Practices](https://github.com/cytoscape/cytoscape-automation/wiki/App-Developers:-Swagger-Best-Practices) Page). The state of the documentation at this point is illustrated in the Swagger UI shown below:
+Exposing our TaskFactories as Commands and offering usable feedback for users was a definite improvement, however, the documentation exposed to users was less informative than we wanted (or called for in the [App Developer Swagger Best Practices](./App-Developers:-Swagger-Best-Practices) Page). The state of the documentation at this point is illustrated in the Swagger UI shown below:
 
 <img src="./resources/diffusion_command_swagger.png">
 
