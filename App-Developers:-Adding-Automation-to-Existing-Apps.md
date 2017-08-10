@@ -41,7 +41,7 @@ We chose to automate the functionality of selecting either the ```Diffuse-->Sele
 
 The original implementation of Diffusion exposed two TaskFactory implementations to perform our two operations: ```DiffuseSelectedTask.java``` and ```DiffuseSelectedWithOptionsTask```. The App author had implemented these with ```Tunable``` annotations, making them relatively simple to add as Cytoscape Commands. 
 
-If your app doesn't implement TaskFactories/Tunables, you may want to consider refactoring your app to use them. You can gauge how expensive or appropriate this approach would be by examining the [TaskFactory Sample App](./../../tree/master/for-app-developers/cy-automation-taskfactory-sample) and comparing it to the process of adding Cytoscape Functions via JAX-RS used in the [CyREST Basic Sample App](./../../tree/master/for-app-developers/cy-automation-cy-rest-basic-sample). 
+If your app doesn't implement TaskFactories/Tunables, you may want to consider refactoring your app to use them. You can gauge how expensive or appropriate this approach would be by examining the [TaskFactory Sample App](./../tree/master/for-app-developers/cy-automation-taskfactory-sample) and comparing it to the process of adding Cytoscape Functions via JAX-RS used in the [CyREST Basic Sample App](./../tree/master/for-app-developers/cy-automation-cy-rest-basic-sample). 
 
 ### Adding Commands
 
