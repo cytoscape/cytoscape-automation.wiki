@@ -90,7 +90,7 @@ Not useful in automation contexts. Applicable to Cytoscape internal implementati
   }
 ```
 
-### _CyNetwork as named SUID List_
+### ~~CyNetwork as named SUID List~~
 
 Though a useful possibility, this is more of a convenience format.
 
@@ -165,7 +165,34 @@ Not a Data Model.
 
 ## CyColumn.java
 
-### _As a List of CyColumns_
+### As a List of Column Names
+
+```json
+[
+  "Column 1",
+  "Column 2"
+  ...
+]
+```
+
+### As a Single Column
+
+```json
+{
+  "name": "int_column",
+  "type": "Integer",
+  "immutable": false,
+  "primaryKey": false,
+  "values": [
+    1,
+    null
+  ]
+}
+```
+
+### ~~As a List of CyColumns~~
+
+This didn't conform to the list of references style used for most CyIdentifiables.
 
 ```json
 [
@@ -177,18 +204,6 @@ Not a Data Model.
    },
    ...
 ]
-```
-
-### As a Single Column
-
-```json
-{
-  "name": "name",
-  "values": [
-    "Node 2",
-    "Node 1"
-  ]
-}
 ```
 
 ## ~~CyTableFactory.java~~
