@@ -39,7 +39,7 @@ Not useful in automation contexts. Applicable to Cytoscape internal implementati
 ```
 ## CyEdge.java
 
-### CyEdge as SUID List
+### CyEdges as an SUID List
 
 ```json
 [
@@ -67,7 +67,7 @@ Not useful in automation contexts. Applicable to Cytoscape internal implementati
 
 ## CyNetwork.java
 
-### CyNetwork as SUID List
+### CyNetworks as an SUID list
 
 ```json
 [
@@ -76,7 +76,22 @@ Not useful in automation contexts. Applicable to Cytoscape internal implementati
 ]
 ```
 
-### CyNetwork as named SUID List
+### CyNetwork as a Single Object
+
+```
+{
+    "shared name": "Network",
+    "name": "Network",
+    "SUID": 52,
+    "__Annotations": [
+      ""
+    ],
+    "selected": true
+  }```
+
+### _CyNetwork as named SUID List_
+
+Though a useful possibility, this is more of a convenience format.
 
 ```json
 [
@@ -149,7 +164,7 @@ Not a Data Model.
 
 ## CyColumn.java
 
-### As a List of CyColumns
+### _As a List of CyColumns_
 
 ```json
 [
