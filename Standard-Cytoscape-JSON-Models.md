@@ -87,7 +87,8 @@ Not useful in automation contexts. Applicable to Cytoscape internal implementati
       ""
     ],
     "selected": true
-  }```
+  }
+```
 
 ### _CyNetwork as named SUID List_
 
