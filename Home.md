@@ -14,7 +14,7 @@ An index of links to useful Workflows in scripting languages such as R and Pytho
 A collection of sample scripts that use Cytoscape Automation
 ## App Developers
 ### [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps)
-How to add Automaton to an App you already maintain
+How to add Automation to an App you already maintain
 ### [Exercising Your App](./App-Developers:-Exercising-Your-App)
 How to access an app's automation features from clients, web browsers, and the Swagger UI
 ### [Using Scripting to Test Your App](./App-Developers:-Using-Scripting-to-Test-Your-App)
@@ -29,3 +29,5 @@ A collection of sample Apps that implement Cytoscape Automation
 * [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
 ... to follow when implementing Cytoscape Commands
 ## Web developers
+### [Adding Automation to Web Pages](./App-Developers:-Adding-Automation-to-Web-Pages)
+How to add Automation to web page
