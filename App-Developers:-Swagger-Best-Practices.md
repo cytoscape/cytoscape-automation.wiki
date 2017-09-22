@@ -1,4 +1,4 @@
-Excellent API documentation is crucial to a user's ability to easily and successfully use Cytoscape Commands and Functions. Cytoscape enables users to discover and understand APIs (including your app's API) via the _Help --> Automation_  menu items, which display Swagger documents in a browser. 
+Excellent API documentation is crucial to a user's ability to easily and successfully use your app's Cytoscape Commands and Functions. Cytoscape enables users to discover and understand APIs (including your app's API) via the _Help --> Automation_  menu items, which display Swagger documents in a browser. 
 
 This page explains Cytoscape API conventions that app developers can use to produce Swagger document pages that in turn enable users to quickly understand and apply Cytoscape APIs. 
 
@@ -11,10 +11,9 @@ The audience for Swagger documents is both the new and expert user, with the new
 In spirit, we model our documentation after the highly successful *NIX man pages, where every page has [standard layout and content](https://ss64.com/bash/dd.html):
 
 * Command/Function name
-* Narrative describing intended use and context
+* Narrative describing intended use and context, and details of actual usage
 * List of parameters and meanings
 * Return results
-* Discussion of actual usage
 
 Swagger allows pages to have a wide range of content, including virtually no content at all.
 
