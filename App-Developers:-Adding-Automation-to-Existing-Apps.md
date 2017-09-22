@@ -8,7 +8,7 @@ The main choices focus on whether the app will expose Cytoscape Commands, Cytosc
 
 **Cytoscape Functions** are best suited for complex parameters and are best accessed from a programming language. 
 
-Regardless of specific trade-offs, it is **_critical_** that apps provide excellent documentation that enables script writers to successfully call apps -- documentation should have very high priority in the development process. It is addressed on this page and in the [Best Practices page](../App-Developers:-Swagger-Best-Practices).
+Regardless of specific trade-offs, it is **_critical_** that apps provide excellent documentation that enables script writers to successfully call apps -- documentation should have very high priority in the development process. It is addressed on this page and in the [Swagger Best Practices page](App-Developers:-Swagger-Best-Practices).
 
 For more information, see the [Cytoscape Automation FAQ](https://docs.google.com/document/d/1QTrT-9ylhI4OX5DkauMo2ujLIqeg3WDUDwl77KLtfVY/edit#).
 
