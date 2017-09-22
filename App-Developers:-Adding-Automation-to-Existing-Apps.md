@@ -136,7 +136,7 @@ public Response diffuseWithOptions(
 }
 ```
 
-The result of this code is the Swagger UI that is rendered below:
+The result of this code is the Swagger UI that is rendered below (with guidance in blue):
 
 <img src="./resources/diffusion_swagger.png">
 
