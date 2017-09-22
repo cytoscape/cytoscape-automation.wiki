@@ -102,7 +102,14 @@ This is a _**critical deficiency**_ and will likely lead the **_failure_** of sc
 
 [//]: # (BD If you would have stopped with Cytoscape Commands, could you have achieved our best practices for the Commands endpoints alone? What annotations would have achieved this? DO We can't achieve best practices until the 3.6 API is released, in which case this section should be updated)
 
-To address these limitations, we created Cytoscape Functions by making JAX-RS- and Swagger-annotated wrappers for both TaskFactories. This would allow us to provide documentation via Swagger, and to better structure the input parameters and output result. This wrapper and its supporting classes were created in the new ```org.cytoscape.diffusion.rest``` package. The ```DiffusionResource``` class provided the JAX-RS resource, ```DiffusionTaskObserver``` helped observe the execution of the existing tasks, and ```DiffusionParameters``` and the previously mentioned ```DiffusionResultColumns``` provided models for input parameters and output data.
+As described [App Developer Swagger Best Practices](./App-Developers:-Swagger-Best-Practices) page, users are best served by the kind of information presented in the highly successful *NIX man pages model, where every page has:
+
+* Command/Function name
+* Narrative describing intended use and context, and details of actual usage
+* List of parameters and meanings
+* Return results
+
+To enable documentation improvements, we created Cytoscape Functions by making JAX-RS- and Swagger-annotated wrappers for both TaskFactories. This would allow us to provide documentation via Swagger, and to better structure the input parameters and output result. This wrapper and its supporting classes were created in the new ```org.cytoscape.diffusion.rest``` package. The ```DiffusionResource``` class provided the JAX-RS resource, ```DiffusionTaskObserver``` helped observe the execution of the existing tasks, and ```DiffusionParameters``` and the previously mentioned ```DiffusionResultColumns``` provided models for input parameters and output data.
 
 The code snippet below shows the method responsible for most of the functionality of ```DiffusionResource```:
 
