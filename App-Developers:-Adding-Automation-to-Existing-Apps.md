@@ -98,7 +98,7 @@ Exposing our TaskFactories as Commands and offering usable feedback for users wa
 
 Note that the parameter descriptions are cryptic and there is no general description of the Command's function and use. Additionally, there is little description of the return result.
 
-This is a _**critical deficiency**_ and will likely lead the **_failure _**of scripters to effectively use this endpoint.
+This is a _**critical deficiency**_ and will likely lead the **_failure_** of script writers to effectively use this endpoint.
 
 [//]: # (BD If you would have stopped with Cytoscape Commands, could you have achieved our best practices for the Commands endpoints alone? What annotations would have achieved this? DO We can't achieve best practices until the 3.6 API is released, in which case this section should be updated)
 
