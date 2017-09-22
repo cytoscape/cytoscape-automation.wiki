@@ -15,9 +15,9 @@ In spirit, we model our documentation after the highly successful *NIX man pages
 * List of parameters and meanings
 * Return results
 
-Swagger allows pages to have a wide range of content, including virtually no content at all.
+Swagger allows pages to have a wide range of content, including virtually no content at all. _Rich documentation enables users to make good use of your APIs; poor documentation likely leads to users passing your APIs over_.
 
-To position your apps (and Cytoscape Automation in general) to best serve both new and experienced users, app writers should spend time developing meaningful and unambiguous content for each of these five categories, then packaging it using Swagger facilities as described below. 
+To position your apps (and Cytoscape Automation in general) to best serve both new and experienced users, app writers should spend time developing meaningful and unambiguous content for each of these four categories, then packaging it using Swagger facilities as described below. 
 
 Combining this content with Swagger's availability, layout and _Try it now_ button will enable users to spend time developing their workflows instead of trying to understand app Commands and Functions.
 
