@@ -21,9 +21,9 @@ To position your apps (and Cytoscape Automation in general) to best serve both n
 
 Combining this content with Swagger's availability, layout and _Try it now_ button will enable users to spend time developing their workflows instead of trying to understand app Commands and Functions.
 
-## Swagger Tags
+## Swagger Tag Primer
 
-An app should include documentation for each endpoint it exposes, where the documentation explains the intended use, context, and details of actual usage. In addition, it should describe the result and each parameter concisely. This saves the reader from having to guess purpose and usage from names and titles. Swagger allows the following tags for these purposes:
+An app should include documentation for each endpoint it exposes, where the documentation explains the intended use, context, and details of actual usage. In addition, it should describe each parameter and the endpoint result concisely. This saves the reader from having to guess purpose and usage from names and titles. Swagger allows the following tags for these purposes:
 
 |Tag|Descriptive Fields|
 |---|---|
@@ -36,7 +36,7 @@ An app should include documentation for each endpoint it exposes, where the docu
 
 Swagger tags allow the option of using Markdown syntax to enhance the appearance of your documentation, and allows you to include code snippets, text formatting, and HTTP links. 
 
-Note that while Swagger uses tags beginning with ```@Api``` to construct page content, it also leverages JAX-RS tags (e.g., ```@Path```, ```@Produces```, ```@Consumes```) to supplement the page with add HTTP-oriented content. JAX-RS tags use and function are described in [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps).
+Note that while Swagger uses tags beginning with ```@Api``` to construct page content, it also leverages JAX-RS tags (which define an actual endpoint, for example: ```@Path```, ```@Produces```, ```@Consumes```) to supplement the page with additional HTTP-oriented content. JAX-RS tags use and function are described in [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps).
 
 ### App Name Tag
 
