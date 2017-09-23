@@ -21,7 +21,7 @@ To position your apps (and Cytoscape Automation in general) to best serve both n
 
 Combining this content with Swagger's availability, layout and _Try it now_ button will enable users to spend time developing their workflows instead of trying to understand app Commands and Functions.
 
-## Use of Swagger Tags
+## Recommendation: Use Swagger Tags
 
 An app should include documentation for each endpoint it exposes, where the documentation explains the intended use, context, and details of actual usage. In addition, it should describe each parameter and the endpoint result concisely. This saves the reader from having to guess purpose and usage from names and titles. Swagger allows the following tags for these purposes:
 
@@ -38,7 +38,7 @@ Swagger tags allow the option of using Markdown syntax to enhance the appearance
 
 Note that while Swagger uses tags beginning with ```@Api``` to construct page content, it also leverages JAX-RS tags (which define an actual endpoint, for example: ```@Path```, ```@Produces```, ```@Consumes```) to supplement the page with additional HTTP-oriented content. JAX-RS tags use and function are described in [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps).
 
-### @Api - App Name Tag
+### ```@Api``` - App Name Tag
 
 For the sake of organization in the Swagger UI, your app should be assigned a tag consisting of ```App: ``` followed by the actual name of the app. This Swagger tag enables Swagger to group pages for app operations under a single heading, thus making them easier to find.
 
@@ -58,7 +58,7 @@ This Swagger tag produces the 'Apps: Best Practices' heading, as shown in the Sw
 
 Individual app operations can be found by expanding the 'Apps: Best Practices' heading.
 
-### @ApiOperation - Operation Tag
+### ```@ApiOperation``` - Operation Tag
 
 App authors should use operation tags to provide a narrative describing intended use and context of an endpoint, and the specifics of its use in practice, and a description of parameters and return results. For example: 
 
@@ -79,7 +79,7 @@ public Person putTeacher(
 
 The ```@ApiOperation``` tag identifies the endpoint name and response type, and the ```@ApiParam``` describes the teacher parameter. 
 
-### Model Tags
+### ```@ApiModel``` & ```@ApiModelProperty``` - Model Tags
 
 An app author should use Swagger model tags to describe the structure and contents of any classes involved in parameter values and return results. Such classes are assumed to be POJOs (Plain Old Java Objects). For example:
 
@@ -97,13 +97,13 @@ public class Person {
 
 The ```@ApiModel``` tag describes the class, and the ```@ApiModelProperty``` describes class members.
 
-### Documented Swagger UI Operation
+### Example: Documented Swagger UI Operation
 
 This is the Swagger page produced for the _Replace the teacher_ operation described above. Note that it includes a description of the Person model as the function result.
 
 <img src="https://raw.githubusercontent.com/wiki/cytoscape/cytoscape-automation/resources/swagger_notes.png" width="600">
 
-## Use Models
+## Recommendation: Use Models
 
 Swagger can use POJOs to provide example JSON for input and output parameters. If your method returns a POJO, Swagger will use that POJO's class to generate a model for it, and it will appear on the Swagger page. 
 
@@ -113,7 +113,7 @@ The two code snippets above, [Operation Tags](#operation-tags) and [Model Tags](
 
 As a result, the [Documented Swagger UI Operation](#documented-swagger-ui-operation) includes descriptions of the input and output, as well as common example values.
 
-## Include Sensible Default Parameter Example Values
+## Recommendation: Include Sensible Default Parameter Example Values
 
 Swagger allows you to provide examples for fields inside your models using the ```example``` field in the ```@ApiModelProperty``` tag. If possible, make these examples such that they will always be valid (the operation will always execute with them, regardless of the conditions). If you cannot ensure the validity of an example value, use one that a user can reasonably expect to see, and note the requirements in the ```value``` field of the ```ApiModelProperty``` tag.
 
@@ -125,7 +125,7 @@ Note that endpoint paths may contain fields to be filled in. For example:
 
 specifies that networkSUID and networkViewSUID will be replaced by values that will be recognized only in a running instance of Cytoscape. In such cases, it is not possible to put example values in your documentation, as they depend on an execution environment that may be dynamic.
 
-## Use ```@ApiImplicitParams``` when Parameters Cannot be Models 
+## Recommendation: Use ```@ApiImplicitParams``` when Parameters Cannot be Models 
 
 For a parameter having a simple or Modeled type, the ```@ApiParam``` tag combines with JAX-RS tags to enable Swagger to include proper type information on an operation's Swagger page. However, some types cannot be specified as simple or Modeled types, and map to a known type only at runtime. An example of this is an ```InputStream``` parameter that reads a JSON-encoded Cytoscape type such as ```org.cytoscape.rest.internal.model.NewColumn```. Regardless, it is possible to include the type on the Swagger page as if it was defined as a Model. 
 
@@ -170,7 +170,7 @@ According to the JAX-RS rules, the _is_ parameter is bound to the HTTP payload. 
 
 ```@ApiImplicitParams``` should be used to include documentation for any non-modeled type used by any parameter. 
 
-## Use ```@ApiOperation(response)``` when a Response can't be a Model
+## Recommendation: Use ```@ApiOperation(response)``` when a Response can't be a Model
 
 When you cannot directly use a Model as your method’s return type, JAX-RS allows you to return a Response. A Response allows you to manually set response HTTP codes, utilize streaming output, and many other customizations, but cannot be introspected by Swagger to produce documentation. 
 
