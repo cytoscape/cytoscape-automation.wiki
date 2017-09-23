@@ -92,7 +92,7 @@ Take note that a POJO class called ```DiffusionResultColumns``` is referenced, b
 
 ### Improving the User Experience via Cytoscape Functions
 
-Exposing our TaskFactories as Commands and offering usable feedback for users was a definite improvement, however, the documentation exposed to users was less informative than we wanted (or called for in the [App Developer Swagger Best Practices](./App-Developers:-Swagger-Best-Practices) page). The state of the documentation at this point is illustrated in the Swagger UI shown below (with deficiencies highlighted in red):
+Exposing our TaskFactories as Commands and offering usable feedback for users was a definite improvement, however, the documentation exposed to users was less informative than we wanted (or called for in the [App Developer Swagger Best Practices](./App-Developers:-Swagger-Best-Practices) page). The state of the documentation at this point is illustrated in the Swagger UI shown below (with deficiencies shown in red):
 
 <img src="./resources/diffusion_command_swagger.png">
 
