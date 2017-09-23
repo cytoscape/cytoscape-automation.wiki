@@ -33,10 +33,12 @@ An app should include documentation for each endpoint it exposes, where the docu
 |@ApiResponse|message|
 |@ApiModel|value,description|
 |@ApiModelProperty|value|
+|@ApiImplicitParams|list of @ApiImplicitParam|
+|@ApiImplicitParam|value,datatype,paramtype|
 
 Swagger tags allow the option of using Markdown syntax to enhance the appearance of your documentation, and allows you to include code snippets, text formatting, and HTTP links. 
 
-Note that while Swagger uses tags beginning with ```@Api``` to construct page content, it also leverages JAX-RS tags (which define an actual endpoint, for example: ```@Path```, ```@Produces```, ```@Consumes```) to supplement the page with additional HTTP-oriented content. JAX-RS tags use and function are described in [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps).
+Note that while Swagger uses tags beginning with ```@Api``` to construct page content, it also leverages JAX-RS tags (e.g., ```@Path```, ```@Produces```, ```@Consumes```) to supplement the page with additional HTTP-oriented content. JAX-RS tags define the actual endpoint so it can be called; their use and function are described in [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps).
 
 ### ```@Api``` - App Name Tag
 
