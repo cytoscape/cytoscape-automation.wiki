@@ -21,7 +21,7 @@ To position your apps (and Cytoscape Automation in general) to best serve both n
 
 Combining this content with Swagger's availability, layout and _Try it now_ button will enable users to spend time developing their workflows instead of trying to understand app Commands and Functions.
 
-## Swagger Tag Primer
+## Use of Swagger Tags
 
 An app should include documentation for each endpoint it exposes, where the documentation explains the intended use, context, and details of actual usage. In addition, it should describe each parameter and the endpoint result concisely. This saves the reader from having to guess purpose and usage from names and titles. Swagger allows the following tags for these purposes:
 
@@ -38,11 +38,11 @@ Swagger tags allow the option of using Markdown syntax to enhance the appearance
 
 Note that while Swagger uses tags beginning with ```@Api``` to construct page content, it also leverages JAX-RS tags (which define an actual endpoint, for example: ```@Path```, ```@Produces```, ```@Consumes```) to supplement the page with additional HTTP-oriented content. JAX-RS tags use and function are described in [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps).
 
-### App Name Tag
+### @Api - App Name Tag
 
 For the sake of organization in the Swagger UI, your app should be assigned a tag consisting of ```App: ``` followed by the actual name of the app. This Swagger tag enables Swagger to group pages for app operations under a single heading, thus making them easier to find.
 
-A Java snippet from the Best Practices Sample App illustrates:
+A Java snippet from the [Best Practices Sample App](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-best-practices-sample) illustrates:
 
 ```java
 @Api(tags="Apps: Best Practices")
@@ -58,14 +58,14 @@ This Swagger tag produces the 'Apps: Best Practices' heading, as shown in the Sw
 
 Individual app operations can be found by expanding the 'Apps: Best Practices' heading.
 
-### Operation Tags
+### @ApiOperation - Operation Tag
 
 App authors should use operation tags to provide a narrative describing intended use and context of an endpoint, and the specifics of its use in practice, and a description of parameters and return results. For example: 
 
 ```java
 @ApiOperation(
     value = "Replace the teacher",
-    notes = "Replaces the classes teacher.\n\nYou can use this to 'edit' the teacher's information by replacing their entire record with a newer one.", 
+    notes = "Replaces the classes teacher.\n\nYou can use this to 'edit' the teacher's information by replacing their entire record with a newer one.\n\nBest not to do this before a holiday.", 
     response=Person.class)
 @Path("teacher")
 @PUT
