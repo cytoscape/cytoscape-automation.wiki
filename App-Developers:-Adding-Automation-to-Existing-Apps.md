@@ -10,7 +10,7 @@ The main choices focus on whether the app will expose Cytoscape Commands, Cytosc
 
 Regardless of specific trade-offs, it is **_critical_** that apps provide excellent documentation that enables script writers to successfully call apps -- documentation should have very high priority in the development process. It is addressed on this page and in the [App Developer Swagger Best Practices](./App-Developers:-Swagger-Best-Practices) page.
 
-For more information, see the [Cytoscape Automation FAQ](https://docs.google.com/document/d/1QTrT-9ylhI4OX5DkauMo2ujLIqeg3WDUDwl77KLtfVY/edit#).
+For more information, see the [Cytoscape Automation FAQ](https://docs.google.com/document/d/1QTrT-9ylhI4OX5DkauMo2ujLIqeg3WDUDwl77KLtfVY).
 
 ## Implementation and Functionality Decisions
 
