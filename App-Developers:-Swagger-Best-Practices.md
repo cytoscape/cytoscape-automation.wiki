@@ -131,11 +131,21 @@ Regardless, your field description should explain how or where values may be fou
 
 ## Recommendation: Use ```@ApiImplicitParams``` when Parameters Cannot be Models 
 
-For a parameter having a simple or Modeled type, the ```@ApiParam``` tag combines with JAX-RS tags to enable Swagger to include proper type information on an operation's Swagger page. However, some types cannot be specified as simple or Modeled types, and map to a known type only at runtime. An example of this is an ```InputStream``` parameter that reads a JSON-encoded Cytoscape type such as ```org.cytoscape.rest.internal.model.NewColumn```. Regardless, it is possible to include the type on the Swagger page as if it was defined as a Model. 
+For parameters that are primitives or Swagger-annotated POJOs, the combination of @ApiParam and JAX-RS tags inform Swagger of the data models to be included in an operation’s Swagger page. However, it may occasionally be necessary to accept input parameters in a more efficient manner, such as streaming data. An example of this is the ```InputStream``` parameter used in CyREST’s ```TableResource``` class. 
 
-You should do this by using the ```@ApiImplicitParams``` tag -- the type's Model will be inferred by Swagger introspection of the type.
+```java
+public Response createColumn(
+	@ApiParam(value="Network ID") @PathParam("networkId") Long networkId, 
+	@ApiParam(value="Table Type", allowableValues="defaultnode,defaultedge,defaultnetwork") 		
+	     @PathParam("tableType") String tableType,
+	… final InputStream is) {
+   ...
+}
+```
 
-A Java snippet from CyREST demonstrates this:
+Within the ```createColumn``` method, this parameter is used to read a JSON-encoded stream, which is more efficient than loading an entire data model into memory. If we we were to leave the method without additional annotations, Swagger would be able to provide little information on the expected structure of the input stream. 
+
+Fortunately, we can do this explicitly. We can describe the Model for this JSON-encoded stream using the org.cytoscape.rest.internal.model.NewColumn POJO, and  include this type using the @ApiImplicitParams annotation.
 
 ```java
 @Path("/v1/networks/{networkId}/tables")
