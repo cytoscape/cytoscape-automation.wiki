@@ -131,7 +131,7 @@ Regardless, your field description should explain how or where values may be fou
 
 ## Recommendation: Use ```@ApiImplicitParams``` when Parameters Cannot be Models 
 
-For parameters that are primitives or Swagger-annotated POJOs, the combination of @ApiParam and JAX-RS tags inform Swagger of the data models to be included in an operation’s Swagger page. However, it may occasionally be necessary to accept input parameters in a more efficient manner, such as streaming data. An example of this is the ```InputStream``` parameter used in CyREST’s ```TableResource``` class. 
+For parameters that are primitives or Swagger-annotated POJOs, the combination of @ApiParam and JAX-RS tags inform Swagger of the data models to be included in an operation’s Swagger page. However, it may occasionally be necessary to accept input parameters in a more efficient manner, such as streaming data. An example of this is the ```java.io.InputStream``` parameter used in CyREST’s ```TableResource``` class. 
 
 ```java
 public Response createColumn(
@@ -195,7 +195,7 @@ public Response diffuseWithOptions(@ApiParam(value = "Diffusion Parameters", req
 }
 ```
 
-Within the ```diffuseWithOptions``` method, a Response object is created and returned with a custom status code. If this method were left without additional annotations, Swagger would be able to provide little information on the expected structure of the return data.
+Within the ```diffuseWithOptions``` method, a ```javax.ws.rs.core.Response``` object is created and returned with a custom status code. If this method were left without additional annotations, Swagger would be able to provide little information on the expected structure of the return data.
 
 As with input parameters, we can set output models explicitly. We can describe the model for our return data using the ```DiffusionAppResponse``` class, and include this type using the ```response``` field of the ```@ApiOperation``` annotation.
 
