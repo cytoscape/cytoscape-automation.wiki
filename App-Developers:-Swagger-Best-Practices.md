@@ -186,12 +186,18 @@ According to the JAX-RS rules, the _is_ parameter is bound to the HTTP payload. 
 
 ## Recommendation: Use ```@ApiOperation(response)``` when a Response can't be a Model
 
-When you cannot directly use a Model as your method’s return type, JAX-RS allows you to return a Response. A Response allows you to manually set response HTTP codes, utilize streaming output, and many other customizations, but cannot be introspected by Swagger to produce documentation. 
+For return values that are primitives or Swagger-annotated POJOs, Swagger can infer the data model to be included in an operation’s Swagger page. However, it may occasionally be necessary to produce return values that customize features of the response payload, such as the response type (201, 404, etc), or provide streaming output instead of an entire data object. An example of a return value that uses customization is that of the Diffusion App’s ```diffuseWithOptions``` method.
 
-However, it is possible to include defined Models in Swagger directly --
-you should do this by using the ```response``` property of the ```@ApiOperations``` tag. The type's Model will be inferred by Swagger introspection of the type and will be included on the Swagger page.
+```java
+public Response diffuseWithOptions(@ApiParam(value = "Diffusion Parameters", required = true) DiffusionParameters diffusionParameters)
+{
+   ...
+}
+```
 
-A Java snippet from Diffusion illustrates this:
+Within the ```diffuseWithOptions``` method, a Response object is created and returned with a custom status code. If this method were left without additional annotations, Swagger would be able to provide little information on the expected structure of the return data.
+
+As with input parameters, we can set output models explicitly. We can describe the model for our return data using the ```DiffusionAppResponse``` class, and include this type using the ```response``` field of the ```@ApiOperation``` annotation.
 
 ```java
 @POST
@@ -207,8 +213,6 @@ public Response diffuseWithOptions(@ApiParam(value = "Diffusion Parameters", req
    ...
 }
 ```
-
-In this example, the ```DiffusionAppResponse``` class will be returned by the ```diffuseWithOptions``` operation, as indicated by the ```response``` property for the ```@ApiOperation```. (While ```diffuseWithOptions``` could technically directly return the ```DiffusionAppResponse``` class, Swagger would not have been able to include ```DiffusionAppResponse``` on the Swagger page because the class is defined in another module.)  
 
 >Note that ```DiffusionAppResponse``` must be derived from the ```CIResponse``` in order to comply with [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices). It is defined as follows:
 
