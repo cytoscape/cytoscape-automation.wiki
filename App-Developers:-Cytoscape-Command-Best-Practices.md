@@ -141,6 +141,34 @@ The message field of the CIError is generated from the message field of the Java
 
 Details about the enclosing CIError model can be found in the [CIError Section of the Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices#cierror) wiki page.
 
+#### Recommended JSON Practices
+
+When deciding on the representation of data in JSON, care should be taken to ensure that the representation conforms to pre-existing Cytoscape conventions and that the JSON returned satisfies the needs of the command's caller while containing no unnecessary information.
+
+The [Cytoscape JSON Utilities Sample](./../tree/master/for-app-developers/cy-automation-cy-rest-json-util-sample) contains a reference implementation of the common Cytoscape data models and their JSON representations. Before implementing any JSON to represent Cytoscape objects, check to see what is covered in this sample app.
+
+As a general practice, JSON representations should contain references instead representations of an entire object where possible. For example, nodes, edges, networks, and many other Cytoscape objects can be referenced by their SUID, a unique ```long``` number. Such a representation can be seen below:
+
+```json 
+{ "SUID":101 }
+``` 
+This reference is enough to call other commands to get a much more comprehensive representation of the object it represents:
+
+```json
+{
+  "data": {
+    "id": 63,
+    "SUID": 63,
+    "shared name": "Node 1",
+    "name": "Node 1",
+    "selected": false,
+    "int_column": 1
+  }
+}
+```
+
+Keeping the size of JSON returns to a minimum ensures that scripts can run a command faster, with less transfer of data per execution.
+
 ### Command Long Description
 
 The ServiceProperties.COMMAND_LONG_DESCRIPTION property is set when a service is registered, and can be seen in the code snippet below:
