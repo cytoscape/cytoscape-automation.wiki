@@ -145,7 +145,7 @@ Details about the enclosing CIError model can be found in the [CIError Section o
 
 When deciding on the representation of data in JSON, care should be taken to ensure that the representation conforms to pre-existing Cytoscape conventions and that the JSON returned satisfies the needs of the command's caller while containing no unnecessary information.
 
-The [Cytoscape JSON Utilities Sample](./../tree/master/for-app-developers/cy-automation-cy-rest-json-util-sample) contains a reference implementation of the common Cytoscape data models and their JSON representations. Before implementing any JSON to represent Cytoscape objects, check to see what is covered in this sample app.
+The [Standard Cytoscape JSON Models wiki page](./Standard-Cytoscape-JSON-Models) contains a list of standard JSON representations used within Cytoscape. The [Cytoscape JSON Utilities Sample](./../tree/master/for-app-developers/cy-automation-cy-rest-json-util-sample) contains a reference implementation of how to produce these using utilities within Cytoscape. Before implementing any JSON to represent Cytoscape objects, check to see what established standards exist.
 
 As a general practice, JSON representations should contain references instead representations of an entire object where possible. For example, nodes, edges, networks, and many other Cytoscape objects can be referenced by their SUID, a unique ```long``` number. Such a representation can be seen below:
 
