@@ -17,3 +17,5 @@
 * #### [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices)
 * #### [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
 * #### [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
+
+* #### [Standard Cytoscape JSON Models](./Standard-Cytoscape-JSON-Models)
