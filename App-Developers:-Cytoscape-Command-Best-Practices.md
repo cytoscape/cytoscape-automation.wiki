@@ -150,7 +150,7 @@ The [Cytoscape JSON Utilities Sample](./../tree/master/for-app-developers/cy-aut
 As a general practice, JSON representations should contain references instead representations of an entire object where possible. For example, nodes, edges, networks, and many other Cytoscape objects can be referenced by their SUID, a unique ```long``` number. Such a representation can be seen below:
 
 ```json 
-{ "SUID":101 }
+{ "SUID":63 }
 ``` 
 This reference is enough to call other commands to get a much more comprehensive representation of the object it represents:
 
@@ -167,7 +167,7 @@ This reference is enough to call other commands to get a much more comprehensive
 }
 ```
 
-Keeping the size of JSON returns to a minimum ensures that scripts can run a command faster, with less transfer of data per execution.
+Sending all of the latter information is unnecessary in most cases, and should only be used when specific details are needed. Keeping the size of JSON returns to a minimum ensures that scripts can run a command faster, with less transfer of data per execution, and more easily comprehensible results.
 
 ### Command Long Description
 
