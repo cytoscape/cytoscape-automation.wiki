@@ -176,7 +176,7 @@ Tunable descriptions can then be seen in Data Type section in the Swagger UI.
 
 Long description text supports the use of Markdown, which can be used for styling, making links, and providing formatted code examples. Including clear and explicit instructions using the long description is strongly advised.
 
-## Command Documentation Checklist
+## Best Practices Checklist
 
 After implementing a Command, it is advised to use the checklist below to evaluate if your command follows best practices in output and documentation.
 
