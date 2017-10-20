@@ -175,3 +175,38 @@ Tunable descriptions can then be seen in Data Type section in the Swagger UI.
 <img src="./resources/tunable_long_description_swagger_ui.png">
 
 Long description text supports the use of Markdown, which can be used for styling, making links, and providing formatted code examples. Including clear and explicit instructions using the long description is strongly advised.
+
+## Command Documentation Checklist
+
+After implementing a Command, it is advised to use the checklist below to evaluate if your command follows best practices in output and documentation.
+
+### COMMAND_DESCRIPTION
+
+- [ ] Does it adequately guide the user to the command?
+- [ ] Is it brief?
+
+### COMMAND_LONG_DESCRIPTION 
+
+- [ ] Does it guide a novice user through using the command? 
+- [ ] Does it explain any necessary preconditions, multiple modes of execution, or parameter interdependencies?
+- [ ] Does it explain any conditions that can cause errors?
+
+### COMMAND_EXAMPLE_JSON
+
+- [ ] Is it displayed in the Swagger page (it won’t display if the JSON is invalid) 
+- [ ] Is it representative of a reasonable output?
+
+### Tunables
+
+- [ ] Does each tunable longDescription inform the novice user of its purpose?
+- [ ] Does each tunable longDescription describe its expected format? 
+- [ ] If a tunable has any specific values (such as ‘all’, ‘selected’, etc.), are these listed and described?
+- [ ] Does each tunable have an exampleStringValue?
+- [ ] Is each tunable exampleStringValue representative of a reasonable input?
+- [ ] Does each tunable explain any conditions that can cause errors?
+
+### JSON Output
+
+- [ ] Does your command produce valid JSON?
+- [ ] Does your command use CyJSONUtil to produce JSON for any Cytoscape models?
+- [ ] Does your command use references where possible to maintain efficient output?
