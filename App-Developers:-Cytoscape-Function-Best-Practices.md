@@ -261,12 +261,13 @@ After implementing one or several CyREST functions, it is advised to use the che
 
 ### Data Models 
 
-- [ ] 
+- [ ] Do your apps functions use data models that can be expressed as POJOs for input and output?
+- [ ] Are all your output functions wrapped in a CI Response?
 
 ### Error Handling
 
-- [ ]
+- [ ] Do your app functions report errors using CI Errors?
 
 ### Documentation
 
-- [ ]
+- [ ] Are your app functions documented in accordance with [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)?
