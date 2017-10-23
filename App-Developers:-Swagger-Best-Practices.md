@@ -227,6 +227,28 @@ public Response diffuseWithOptions(@ApiParam(value = "Diffusion Parameters", req
 
 When using Swagger to document a function it is advised to use the checklist below to evaluate if your command follows best practices in documentation.
 
-### ```@Api```
+### @Api
 
-- [ ] 
+- [ ] Does your app tag start with the prefix "Apps: "?
+- [ ] Does your app tag uniquely identify your app?
+
+### @ApiOperation
+
+- [ ] Do all your operations have an ```@ApiOperation``` tag?
+
+### @ApiOperation value
+
+- [ ] Do all your ```@ApiOperation``` tags have a ```value``` field?
+- [ ] Are all these fields sufficiently brief? They should all display without difficulty in the Swagger UI.
+- [ ] Do all these fields adequately differentiate each operation from all the others in Cytoscape?
+
+### @ApiOperation notes
+
+- [ ] Do all your ```@ApiOperation``` tags have a ```notes``` field?
+- [ ] Do all these fields guide a novice user through using the operation?
+- [ ] Do all these fields explain any necessary preconditions, multiple modes of execution, or parameter interdependencies?
+- [ ] Do all these fields explain any conditions that can cause errors?
+
+### @ApiModel
+
+- [ ] Does each operation indicate a valid @ApiModel annotation?
