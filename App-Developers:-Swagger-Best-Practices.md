@@ -222,3 +222,11 @@ public Response diffuseWithOptions(@ApiParam(value = "Diffusion Parameters", req
     public static class DiffusionAppResponse extends CIResponse<DiffusionResultColumns>{
     }
 ```
+
+## Best Practices Checklist
+
+When using Swagger to document a function it is advised to use the checklist below to evaluate if your command follows best practices in documentation.
+
+### ```@Api```
+
+- [ ] 
