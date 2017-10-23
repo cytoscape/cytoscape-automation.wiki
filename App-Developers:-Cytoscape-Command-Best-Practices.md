@@ -210,8 +210,8 @@ After implementing a Command, it is advised to use the checklist below to evalua
 
 ### COMMAND_DESCRIPTION
 
-- [ ] Does it adequately guide the user to the command?
-- [ ] Is it brief?
+- [ ] Does it differentiate each command from all the others in Cytoscape?
+- [ ] Is it sufficiently brief? It should display without difficulty in the Swagger UI.
 
 ### COMMAND_LONG_DESCRIPTION 
 
