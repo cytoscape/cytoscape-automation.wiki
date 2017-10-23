@@ -248,3 +248,25 @@ All app automation operations should return meaningful, human interpretable erro
 ## Documentation
 
 CyREST recognizes Swagger annotations, and uses them to create rich and interactive documentation. Using Swagger to annotate your Cytoscape Functions is a highly encouraged best practice and is covered in detail in the [Swagger Best Practices wiki page](./App-Developers:-Swagger-Best-Practices).
+
+## Best Practices Checklist
+
+After implementing one or several CyREST functions, it is advised to use the checklist below to evaluate if your function follows best practices in output and documentation.
+
+### Path
+
+- [ ] Does every path to a function in your app use a namespace that references your app?
+- [ ] Is every path to a function in your app unique?
+- [ ] Does every path to a function in your app use versioning?
+
+### Data Models 
+
+- [ ] 
+
+### Error Handling
+
+- [ ]
+
+### Documentation
+
+- [ ]
