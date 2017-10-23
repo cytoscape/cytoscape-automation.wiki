@@ -249,6 +249,19 @@ When using Swagger to document a function it is advised to use the checklist bel
 - [ ] Do all these fields explain any necessary preconditions, multiple modes of execution, or parameter interdependencies?
 - [ ] Do all these fields explain any conditions that can cause errors?
 
+### @ApiOperation response
+
+- [ ] Do all your ```@ApiOperation``` annotations have a ```response``` field?
+- [ ] Do all these fields point to well documented API Models?
+
 ### @ApiModel
 
-- [ ] Does each operation indicate a valid @ApiModel annotation?
+- [ ] Does each API Model have a valid @ApiModel annotation?
+- [ ] Does each @ApiModel annotation have a ```value``` field to differentiate it from other models?
+- [ ] Does each @ApiModel annotation have a ```description``` field to describe the model in prose?
+
+### @ApiModelProperty
+
+- [ ] Does every public field in an API Model have a valid @ApiModelProperty annotation?
+- [ ] Does each @ApiModelProperty annotation have a ```value``` field to differentiate it from other fields?
+- [ ] Does each @ApiModelProperty annotation have a ```description``` field to describe the field in prose?
