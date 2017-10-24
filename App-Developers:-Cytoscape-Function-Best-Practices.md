@@ -253,6 +253,8 @@ CyREST recognizes Swagger annotations, and uses them to create rich and interact
 
 After implementing one or several CyREST functions, it is advised to use the checklist below to evaluate if your function follows best practices in output and documentation.
 
+Links in checklist headings will direct you to any relevant portions of the Best Practices document.
+
 ### [Path](#app-resource-paths)
 
 - [ ] Does every path to a function in your app use a namespace that references your app?
