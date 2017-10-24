@@ -274,7 +274,7 @@ Links in checklist headings will direct you to any relevant portions of the Best
 - [ ] Does it explain any necessary preconditions, multiple modes of execution, or parameter interdependencies?
 - [ ] Does it explain any conditions that can cause errors?
 
-### COMMAND_EXAMPLE_JSON
+### [COMMAND_EXAMPLE_JSON](#command-example-json)
 
 - [ ] Is it displayed in the Swagger page (it won’t display if the JSON is invalid) 
 - [ ] Is it representative of a reasonable output?
@@ -285,7 +285,7 @@ Links in checklist headings will direct you to any relevant portions of the Best
 - [ ] Does each tunable longDescription describe its expected format? 
 - [ ] If a tunable has any specific values (such as ‘all’, ‘selected’, etc.), are these listed and described?
 
-### Tunable Example Strings
+### [Tunable Example String Value](#tunable-example-string-value)
 
 - [ ] Does each tunable have an exampleStringValue?
 - [ ] Is each tunable exampleStringValue representative of a reasonable input?
