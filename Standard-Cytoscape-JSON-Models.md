@@ -1,4 +1,5 @@
 This page lists the accepted JSON representations of the Cytoscape Application Data Model. Using these models when Cytoscape objects are returned from automation functions or commands constitutes a best practice.
+The [Cytoscape JSON Utilities Sample](./../tree/master/for-app-developers/cy-automation-cy-rest-json-util-sample) contains a reference implementation of how to produce these using utilities within Cytoscape, and should be used wherever possible instead of re-implementing any representation.
 
 ## CyNode.java
 
