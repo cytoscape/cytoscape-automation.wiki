@@ -239,13 +239,14 @@ When using Swagger to document a function it is advised to use the checklist bel
 ### @ApiOperation value
 
 - [ ] Do all your ```@ApiOperation``` tags have a ```value``` field?
+- [ ] Do all these fields clearly identify the purpose of each operation? 
+- [ ] Do all these fields differentiate each operation from all the others in Cytoscape?
 - [ ] Are all these fields sufficiently brief? They should all display without difficulty in the Swagger UI.
-- [ ] Do all these fields adequately differentiate each operation from all the others in Cytoscape?
 
 ### @ApiOperation notes
 
 - [ ] Do all your ```@ApiOperation``` tags have a ```notes``` field?
-- [ ] Do all these fields guide a novice user through using the operation?
+- [ ] Do all these fields guide a user through using the operation?
 - [ ] Do all these fields explain any necessary preconditions, multiple modes of execution, or parameter interdependencies?
 - [ ] Do all these fields explain any conditions that can cause errors?
 
@@ -258,10 +259,11 @@ When using Swagger to document a function it is advised to use the checklist bel
 
 - [ ] Does each API Model have a valid @ApiModel annotation?
 - [ ] Does each @ApiModel annotation have a ```value``` field to differentiate it from other models?
-- [ ] Does each @ApiModel annotation have a ```description``` field to describe the model in prose?
+- [ ] Does each @ApiModel annotation have a ```description``` field to fully describe the model to the user?
 
 ### @ApiModelProperty
 
 - [ ] Does every public field in an API Model have a valid @ApiModelProperty annotation?
 - [ ] Does each @ApiModelProperty annotation have a ```value``` field to differentiate it from other fields?
 - [ ] Does each @ApiModelProperty annotation have a ```description``` field to describe the field in prose?
+- [ ] Does each @ApiModelProperty annotation have an ```example``` field representative of a reasonable input?
