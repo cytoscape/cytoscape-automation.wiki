@@ -185,7 +185,8 @@ public void start(BundleContext bc) throws InvalidSyntaxException
    TaskFactory returnAValueTaskFactory = new ReturnJSONTaskFactory();
    registerAllServices(bc, returnAValueTaskFactory, returnAValueTaskFactoryProperties);
    ...
-}```
+}
+```
 
 The command long description can then be seen in the Implementation Notes section of the Swagger UI.
 
