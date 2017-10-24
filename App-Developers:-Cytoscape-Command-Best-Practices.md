@@ -192,8 +192,8 @@ The space allotted to a long description is large, and the description text supp
 The Tunable long description field can be set for any Tunable annotation to provide a more detailed description. An example implementation can be seen in the code snippet below:
 
 ```java
-@Tunable (description="Name", longDescription="The value to return in the result's name field")
-public String name = "";
+@Tunable (..., longDescription="The value to return in the result's ```name``` field", ...)
+	public String name = "";
 ```
 
 Tunable descriptions can then be seen in Data Type section in the Swagger UI.
@@ -203,6 +203,19 @@ Tunable descriptions can then be seen in Data Type section in the Swagger UI.
 <img src="./resources/tunable_long_description_swagger_ui.png">
 
 Long description text supports the use of Markdown, which can be used for styling, making links, and providing formatted code examples. Including clear and explicit instructions using the long description is strongly advised.
+
+### Tunable Example String Value
+
+The Tunable example string value field can be set for any Tunable annotation to provide an example of a string that a Tunable value can be expected to be set to. An example implementation can be seen in the code snippet below:
+
+```java
+@Tunable (..., exampleStringValue="Mort")
+	public String name = "";
+```
+
+#### Swagger UI Tunable Example String Values
+
+<img src="./resources/tunable_example_string_value_swagger_ui.png">
 
 ## Best Practices Checklist
 
