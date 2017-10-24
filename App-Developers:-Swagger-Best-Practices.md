@@ -227,6 +227,8 @@ public Response diffuseWithOptions(@ApiParam(value = "Diffusion Parameters", req
 
 When using Swagger to document a function it is advised to use the checklist below to evaluate if your command follows best practices in documentation.
 
+Links in checklist headings will direct you to any relevant portions of the Best Practices document.
+
 ### [@Api](#api---app-name-tag)
 
 - [ ] Does your app tag start with the prefix "Apps: "?
