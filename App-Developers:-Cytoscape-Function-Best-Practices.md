@@ -253,21 +253,21 @@ CyREST recognizes Swagger annotations, and uses them to create rich and interact
 
 After implementing one or several CyREST functions, it is advised to use the checklist below to evaluate if your function follows best practices in output and documentation.
 
-### Path
+### [Path](#app-resource-paths)
 
 - [ ] Does every path to a function in your app use a namespace that references your app?
 - [ ] Is every path to a function in your app unique?
 - [ ] Does every path to a function in your app use versioning?
 
-### Data Models 
+### [Data Models](#data-models)
 
 - [ ] Do your apps functions use data models that can be expressed as POJOs for input and output?
 - [ ] Are all your output functions wrapped in a CI Response?
 
-### Error Handling
+### [Error Handling](#meaningful-errors)
 
 - [ ] Do your app functions report errors using CI Errors?
 
-### Documentation
+### [Documentation](#documentation)
 
 - [ ] Are your app functions documented in accordance with [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)?
