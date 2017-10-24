@@ -208,13 +208,15 @@ Long description text supports the use of Markdown, which can be used for stylin
 
 After implementing a Command, it is advised to use the checklist below to evaluate if your command follows best practices in output and documentation.
 
-### COMMAND_DESCRIPTION
+Links in checklist headings will direct you to any relevant portions of the Best Practices document.
+
+### [COMMAND_DESCRIPTION](#command-description)
 
 - [ ] Does it differentiate each command from all the others in Cytoscape?
 - [ ] Do it clearly identify the purpose of the command? 
 - [ ] Is it sufficiently brief? It should display without difficulty in the Swagger UI.
 
-### COMMAND_LONG_DESCRIPTION 
+### [COMMAND_LONG_DESCRIPTION](#command-long-description)
 
 - [ ] Does it guide a novice user through using the command? 
 - [ ] Does it explain any necessary preconditions, multiple modes of execution, or parameter interdependencies?
@@ -225,16 +227,19 @@ After implementing a Command, it is advised to use the checklist below to evalua
 - [ ] Is it displayed in the Swagger page (it won’t display if the JSON is invalid) 
 - [ ] Is it representative of a reasonable output?
 
-### Tunables
+### [Tunable Long Description](#tunable-long-description)
 
 - [ ] Does each tunable longDescription inform the novice user of its purpose?
 - [ ] Does each tunable longDescription describe its expected format? 
 - [ ] If a tunable has any specific values (such as ‘all’, ‘selected’, etc.), are these listed and described?
+
+### Tunable Example Strings
+
 - [ ] Does each tunable have an exampleStringValue?
 - [ ] Is each tunable exampleStringValue representative of a reasonable input?
 - [ ] Does each tunable explain any conditions that can cause errors?
 
-### JSON Output
+### [JSON Output](#json-capable-commands)
 
 - [ ] Does your command produce valid JSON?
 - [ ] Does your command use CyJSONUtil to produce JSON for any Cytoscape models?
