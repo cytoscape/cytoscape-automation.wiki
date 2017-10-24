@@ -227,41 +227,41 @@ public Response diffuseWithOptions(@ApiParam(value = "Diffusion Parameters", req
 
 When using Swagger to document a function it is advised to use the checklist below to evaluate if your command follows best practices in documentation.
 
-### @Api
+### [@Api](#api---app-name-tag)
 
 - [ ] Does your app tag start with the prefix "Apps: "?
 - [ ] Does your app tag uniquely identify your app?
 
-### @ApiOperation
+### [@ApiOperation](#apioperation---operation-tag)
 
 - [ ] Do all your operations have an ```@ApiOperation``` tag?
 
-### @ApiOperation value
+#### @ApiOperation value
 
 - [ ] Do all your ```@ApiOperation``` tags have a ```value``` field?
 - [ ] Do all these fields clearly identify the purpose of each operation? 
 - [ ] Do all these fields differentiate each operation from all the others in Cytoscape?
 - [ ] Are all these fields sufficiently brief? They should all display without difficulty in the Swagger UI.
 
-### @ApiOperation notes
+#### @ApiOperation notes
 
 - [ ] Do all your ```@ApiOperation``` tags have a ```notes``` field?
 - [ ] Do all these fields guide a user through using the operation?
 - [ ] Do all these fields explain any necessary preconditions, multiple modes of execution, or parameter interdependencies?
 - [ ] Do all these fields explain any conditions that can cause errors?
 
-### @ApiOperation response
+#### [@ApiOperation response](#recommendation-use-apioperationresponse-when-a-response-cant-be-a-model)
 
-- [ ] Do all your ```@ApiOperation``` annotations have a ```response``` field?
+- [ ] Do any of your ```@ApiOperation``` annotations require a ```response``` field?
 - [ ] Do all these fields point to well documented API Models?
 
-### @ApiModel
+### [@ApiModel](#apimodel--apimodelproperty---model-tags)
 
 - [ ] Does each API Model have a valid @ApiModel annotation?
 - [ ] Does each @ApiModel annotation have a ```value``` field to differentiate it from other models?
 - [ ] Does each @ApiModel annotation have a ```description``` field to fully describe the model to the user?
 
-### @ApiModelProperty
+### [@ApiModelProperty](#apimodel--apimodelproperty---model-tags)
 
 - [ ] Does every public field in an API Model have a valid @ApiModelProperty annotation?
 - [ ] Does each @ApiModelProperty annotation have a ```value``` field to differentiate it from other fields?
