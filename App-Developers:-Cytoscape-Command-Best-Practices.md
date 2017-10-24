@@ -174,10 +174,18 @@ Sending all of the latter information is unnecessary in most cases, and should o
 The ServiceProperties.COMMAND_LONG_DESCRIPTION property is set when a service is registered, and can be seen in the code snippet below:
 
 ```java
-String returnAValueLongDescription = "Returns a JSON Object containing a ```name``` and a ```values``` field. The ```name``` field is set by the request message body. The ```values``` field is preset.";
-...		
-returnAValueTaskFactoryProperties.setProperty(COMMAND_LONG_DESCRIPTION, returnAValueLongDescription);
-```
+
+public void start(BundleContext bc) throws InvalidSyntaxException 
+{  
+   ...
+   String returnAValueLongDescription = "Returns a JSON Object containing a ```name``` and a ```values``` field. The ```name``` field is set by the request message body. The ```values``` field is preset.";
+   ...		
+   returnAValueTaskFactoryProperties.setProperty(COMMAND_LONG_DESCRIPTION, returnAValueLongDescription);
+   ...
+   TaskFactory returnAValueTaskFactory = new ReturnJSONTaskFactory();
+   registerAllServices(bc, returnAValueTaskFactory, returnAValueTaskFactoryProperties);
+   ...
+}```
 
 The command long description can then be seen in the Implementation Notes section of the Swagger UI.
 
@@ -187,13 +195,43 @@ The command long description can then be seen in the Implementation Notes sectio
 
 The space allotted to a long description is large, and the description text supports the use of Markdown, which can be used for styling, making links, and providing formatted code examples. Including clear and explicit instructions using the long description is strongly advised.
 
+### Command Example JSON
+
+The ServiceProperties.COMMAND_EXAMPLE_JSON property is set when a service is registered, and can be seen in the code snippet below:
+
+```java
+public static final String getExample() {
+   return ReturnJSONTask.getJson(new SampleResult("Hodor", Arrays.asList(1, 2, 3)));
+}
+
+...
+  	
+public void start(BundleContext bc) throws InvalidSyntaxException 
+{
+   ...
+   returnAValueTaskFactoryProperties.setProperty(COMMAND_EXAMPLE_JSON, getExample());
+   ...
+   TaskFactory returnAValueTaskFactory = new ReturnJSONTaskFactory();
+   registerAllServices(bc, returnAValueTaskFactory, returnAValueTaskFactoryProperties);
+   ...
+}
+```
+
+The generated example JSON can then be seen in the Example Value section of the Swagger UI.
+
+#### Swagger UI Command Example JSON
+
+<img src="./resources/command_example_json_swagger_ui.png">
+
+This provides users with an example of data that can be returned by the command. Care should be taken to ensure that the example data matches the output the command generates. In our example, we ensured this by using the Task's own methods to generate the example json.
+
 ### Tunable Long Description
 
 The Tunable long description field can be set for any Tunable annotation to provide a more detailed description. An example implementation can be seen in the code snippet below:
 
 ```java
-@Tunable (description="Name", longDescription="The value to return in the result's name field")
-public String name = "";
+@Tunable (..., longDescription="The value to return in the result's ```name``` field", ...)
+	public String name = "";
 ```
 
 Tunable descriptions can then be seen in Data Type section in the Swagger UI.
@@ -203,6 +241,19 @@ Tunable descriptions can then be seen in Data Type section in the Swagger UI.
 <img src="./resources/tunable_long_description_swagger_ui.png">
 
 Long description text supports the use of Markdown, which can be used for styling, making links, and providing formatted code examples. Including clear and explicit instructions using the long description is strongly advised.
+
+### Tunable Example String Value
+
+The Tunable example string value field can be set for any Tunable annotation to provide an example of a string that a Tunable value can be expected to be set to. An example implementation can be seen in the code snippet below:
+
+```java
+@Tunable (..., exampleStringValue="Mort")
+	public String name = "";
+```
+
+#### Swagger UI Tunable Example String Values
+
+<img src="./resources/tunable_example_string_value_swagger_ui.png">
 
 ## Best Practices Checklist
 
