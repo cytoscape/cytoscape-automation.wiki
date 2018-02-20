@@ -69,3 +69,88 @@ Dedicated applications such as [Insomnia](https://insomnia.rest/) are also avail
 <img src="./resources/insomnia_screenshot.png">
 
 Each tool has unique features and usage and provide valuable alternatives when experimenting with Cytoscape Automation.
+
+## Examples
+
+Below are some simple examples of REST operations that can be used to try out Cytoscape Automation.
+
+### Get data from Cytoscape (GET)
+
+* Get all networks as a list of SUIDs
+
+```
+GET http://localhost:1234/v1/networks
+```
+
+* Get Visual Style names
+
+```
+GET http://localhost:1234/v1/styles
+```
+
+* Get Visual Style named _Directed_ as JSON
+
+```
+GET http://localhost:1234/v1/styles/Directed
+```
+
+* GET list of layout algorithms
+
+```
+GET http://localhost:1234/v1/apply/layouts
+```
+
+* Apply _force-directed_ layout to network with SUID 53
+
+```
+GET http://localhost:1234/v1/apply/layouts/force-directed/53
+```
+
+### Create new objects in Cytoscape
+
+* Send network and tables as JSON
+    * Network to be sent:
+    
+```JSON
+{
+      "data": {
+            "name": "my network 1"
+      },
+      "elements": {
+            "nodes":[...],
+            "edges":[...]
+      }
+}
+```
+
+```
+POST http://localhost:1234/v1/networks
+```
+
+#### Update existing data
+* Add new nodes to existing network with SUID 52
+
+```
+PUT http://localhost:1234/v1/networks/52
+```
+
+#### Delete existing objects
+* Delete all networks in current session
+
+```
+DELETE http://localhost:1234/v1/networks
+```
+
+* Delete a network with SUID 52
+
+```
+DELETE http://localhost:1234/v1/networks/52
+```
+
+* Delete a node with SUID 1200
+
+```
+DELETE http://localhost:1234/v1/networks/52/nodes/1200
+```
+
+
