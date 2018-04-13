@@ -95,5 +95,5 @@ public Response myAppFunction() {
 }
 ```
 
-Note that we included an ```@APIOperation``` annotation for ```myAppFunction```. See the previous example, [Returning a CIResponse String](#returning-a-ciresponse-string) for a detailed explanation of why this is done.
+Note that we included an ```@APIOperation``` annotation for ```myAppFunction```. See the previous example, [Returning a CIResponse by manually building a response String](#returning-a-ciresponse-by-manually-building-a-response-string) for a detailed explanation of why this is done.
 
