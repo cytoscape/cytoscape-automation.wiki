@@ -15,6 +15,7 @@ A collection of sample scripts that use Cytoscape Automation
 ## App Developers
 ### [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps)
 How to add Automation to an App you already maintain
+### [Building CI Responses] How to build CI Responses for your Automation Functions.
 ### [Exercising Your App](./App-Developers:-Exercising-Your-App)
 How to access an app's automation features from clients, web browsers, and the Swagger UI
 ### [Using Scripting to Test Your App](./App-Developers:-Using-Scripting-to-Test-Your-App)
