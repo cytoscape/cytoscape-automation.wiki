@@ -40,13 +40,13 @@ This version number can be treated as a Major Version according to the [Semantic
 
 ## Data Models
 
-Your function should return results or errors in the CIResponse standardized data model described below. There are a number of ways to achieve this, including manually building and returning the CIResponse model. 
+Your function should return results or errors in the standardized CIResponse and CI Error data models described below. These models are shared between Cytoscape Cyber-infrastructure services, such as Diffusion and CyNDEx, and allow the responses from those services to be uniformly handled by those calling them. There are a number of ways to return these models, documented in detail in the [Building CI Responses](./Building-CI-Responses) wiki page. 
 
-In this section, we describe the model and describe an easier and more maintainable way to build and return it -- it works well for the common case of the function's return data being completely formed ahead of building the CIResponse model. We describe a more complex (streaming) method at the end of this section.
+In this section, we describe the model and its various parts.
 
 ### CIResponse
 
-```CIResponse``` is a standardized data model that is used in multiple Cytoscape Cyberinfrastructure services (e.g., [Diffusion](https://github.com/idekerlab/diffusion)) to return the results of an operation execution. 
+```CIResponse``` is a standardized data model that is used in multiple Cytoscape Cyberinfrastructure services  to return the results of an operation execution. 
 
 The model follows the JSON format below:
 
