@@ -4,7 +4,7 @@ There are a number of ways to build a CI Response from within an App. If you are
 
 ### Note: App Maven Dependencies
 
-The `ci-api` Cytoscape models and utilities are very useful in creating CI Responses and errors, and are used throughout the following code. They remove boilerplate code and are reduce errors. They are provided in the Cytoscape API. To use these models, you can use the following code snippet in the dependencies section of your `pom.xml` file (use the `cytoscape.api.version` va:
+The `ci-api` Cytoscape models and utilities are very useful in creating CI Responses and errors, and are used throughout the following code. They remove boilerplate code and are reduce errors. They are provided in the Cytoscape API. To use these models, you can use the following code snippet in the dependencies section of your `pom.xml` file:
 
 ```xml
 <dependency>
