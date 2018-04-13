@@ -36,6 +36,8 @@ Since you may decide to evolve your app's REST APIs in future implementations, i
 
 To ensure this, you should include a version number in your resource (e.g., v1). This way, you can add new resources under a new version (e.g., v2) and still use the same path elements without breaking existing API contracts -- a resource _v2/classroom/teacher_ can change its functionality without impacting _v1/classroom/teacher_ clients.
 
+This version number can be treated as a Major Version according to the [Semantic Versioning](https://semver.org/) standard: the functionality of and data models used by this version of a resource must be compatible in subsequent releases. If a change is made that is incompatible (for example, a new parameter is required in the resource request), the version number of the resource should incremented.
+
 ## Data Models
 
 Your function should return results or errors in the CIResponse standardized data model described below. There are a number of ways to achieve this, including manually building and returning the CIResponse model. 
@@ -259,7 +261,7 @@ Links in checklist headings will direct you to any relevant portions of the Best
 
 - [ ] Does every path to a function in your app use a namespace that references your app?
 - [ ] Is every path to a function in your app unique?
-- [ ] Does every path to a function in your app use versioning?
+- [ ] Does every path to a function in your app use correct versioning?
 
 ### [Data Models](#data-models)
 
