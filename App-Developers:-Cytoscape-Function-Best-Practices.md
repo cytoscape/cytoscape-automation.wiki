@@ -84,6 +84,8 @@ public class CIError {
 
 If an app operation succeeds, it should return a value as valid JSON in the ```data``` field. If it returns no value, the ```data``` field should be empty. Either way, the ```errors``` array should be empty.
 
+Developers should also be aware that there are a number of data models provided by Cytoscape itself; if you are exporting Cytoscape data such as CyNetwork or CyNode, it is best practice to use one of the JSON models described in the [Standard Cytoscape JSON Models](/Standard-Cytoscape-JSON-Models) wiki page.
+
 ### CIResponse Errors
 
 If an app operation fails, it should return one or more entry in the ```errors``` array, and the contents of the ```data``` field should be treated as invalid if it is not empty. Even if invalid, non-empty ```data``` should always be parsable JSON.
