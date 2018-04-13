@@ -9,6 +9,7 @@
 * #### [Sample Scripts](./../tree/master/for-scripters)
 ### App Developers
 * #### [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps)
+* #### [Building CI Responses](./Building-CI-Responses)
 * #### [Exercising Your App](./App-Developers:-Exercising-Your-App)
 * #### [Using Scripting to Test Your App](./App-Developers:-Using-Scripting-to-Test-Your-App)
 
