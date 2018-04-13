@@ -1,4 +1,6 @@
-There are a number of ways to build a CI Response from within an App. If you are adding automation using Functions, there are a variety of methods available, offering a great deal of flexibility in how to produce a valid response. If you are adding automation using Commands, this will be done automatically by CyREST.
+This page describes how developers creating Cytoscape Automation Functions can generate valid CI Response data. The CI Response model is a data standard shared by multiple Cytoscape Cyber-infrastructure services, such as Diffusion and CyNDEx, and is described in greater detail in the [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices#data-models) wiki page for App Developers.
+
+There are a number of ways to build a CI Response from within an App. If you are adding Automation using Functions, you will have a great deal of flexibility in how to produce your data, from streaming, to automatic mapping via JAX-RS, to manual construction using strings. Familiarizing yourself with all these options will allow you to choose a method that requires less coding and is more appropriate to the automation function you are building.
 
 ### Note: App Maven Dependencies
 
