@@ -5,7 +5,9 @@ This wiki contains supporting documentation for Cytoscape Automation scripters a
 
 ### [FAQ](https://docs.google.com/document/d/1QTrT-9ylhI4OX5DkauMo2ujLIqeg3WDUDwl77KLtfVY/edit#)
 Frequently Asked Questions about Cytoscape Automation -- a _good_ place to start
-### [Trying Automation](./Trying-Automation)
+### [Getting Started with Automation in R] (https://cytoscape.github.io/cytoscape-tutorials/presentations/modules/prep-advanced-automation/index.html#/)
+Step-wise installation instructions leading to RCy3 vignettes.
+### [Understanding Automation](./Trying-Automation)
 How to easily experiment with Cytoscape Automation
 ## Script Writers
 ### [Workflow Index](./Workflow-Index)
