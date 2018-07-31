@@ -2,7 +2,7 @@
 
 Resources are organized into categories below. 
 
-<!--For tutorial examples, check out the **[collection of tutorials and protocols](https://github.com/cytoscape/cytoscape-tutorials/wiki)**. -->
+For tutorial examples, check out the **[collection of tutorials and protocols](https://github.com/cytoscape/cytoscape-tutorials/wiki)**.
 
 # Getting Started
 | <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Getting Started with Automation in R](https://cytoscape.github.io/cytoscape-tutorials/presentations/modules/prep-advanced-automation/index.html#/) | 
