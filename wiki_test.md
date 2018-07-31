@@ -18,17 +18,17 @@ Additional recommended resources for getting started include [Understanding Auto
 | Collection of sample scripts using the r2cytoscape library | Collection of scripts using py2cytoscape utility | A basic sample script to automate a Cytoscape workflow using cyRest and node.js | 
 
 # For App Developers
-### [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps)
+#### [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps)
 How to add Automation to an App you already maintain
-### [Building CI Responses](./Building-CI-Responses) 
+#### [Building CI Responses](./Building-CI-Responses) 
 How to build CI Responses for your Automation Functions.
-### [Exercising Your App](./App-Developers:-Exercising-Your-App)
+#### [Exercising Your App](./App-Developers:-Exercising-Your-App)
 How to access an app's automation features from clients, web browsers, and the Swagger UI
-### [Using Scripting to Test Your App](./App-Developers:-Using-Scripting-to-Test-Your-App)
+#### [Using Scripting to Test Your App](./App-Developers:-Using-Scripting-to-Test-Your-App)
 How to write integration tests in a scripting language to test your App
-### [Sample Apps](./../tree/master/for-app-developers)
+#### [Sample Apps](./../tree/master/for-app-developers)
 A collection of sample Apps that implement Cytoscape Automation
-### Best Practices
+#### Best Practices
 * [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices)
 ... to follow when implementing Cytoscape Functions via JAX-RS
 * [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
@@ -36,7 +36,7 @@ A collection of sample Apps that implement Cytoscape Automation
 * [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
 ... to follow when implementing Cytoscape Commands
 ## Web developers
-### [Adding Automation to Web Pages](./App-Developers:-Adding-Automation-to-Web-Pages)
+#### [Adding Automation to Web Pages](./App-Developers:-Adding-Automation-to-Web-Pages)
 How to add Automation to web page
 
 # Scripts
@@ -69,7 +69,33 @@ How to add Automation to web page
 | :--- |
 | rWikiPathways and RCy3 | 
 
+| [Basic fundamentals](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/basic-fundamentals.Rmd) | 
+| :--- |
+| Introduction to cyREST using R | 
 
+| [Working with igraph](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/basic-igraph.Rmd) | 
+| :--- |
+| Working with igraph | 
+
+| [Visual Styles](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/basic-visual-styles.Rmd) | 
+| :--- |
+| Visual Styles | 
+
+| [Cytoscape - R connection test](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/check-cytoscape-connection.R) | 
+| :--- |
+| This script will show you how to connect to Cytoscape from R using CyREST | 
+
+| [Check library installation](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/check-library-installation.R) | 
+| :--- |
+| This script will load the appropriate libraries and ensure they are functional | 
+
+| [Utility functions](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/utility-functions.R) | 
+| :--- |
+| Utility functions | 
+
+| [Utility tests](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/utility-tests.R) | 
+| :--- |
+| Utility tests |
 
 ## Python Scripts
 | [Advanced cancer networks and data](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data.ipynb) | 
@@ -79,6 +105,38 @@ How to add Automation to web page
 | [Advanced View API](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-view-api.ipynb) |
 | :--- | 
 | Sample Jupyter Notebook to demonstrate how users can manipulate Cytoscape network views directly from Python code |
+
+| [Copycat layout via CyRest](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/app-copycat-example.md) |
+| :--- | 
+| Python notebook with instructions and sample code for calling copycat layout through Cytoscape CyREST endpoints |
+
+| [eXamine Automation Tutorial 1](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/app-examine-pathway.md) |
+| :--- | 
+| This case study demonstrates how to use the REST API of eXamine to study an annotated module in Cytoscape |
+
+| [eXamine Automation Tutorial 2](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/app-examine-karate.md) |
+| :--- | 
+| This case study demonstrates how to use the REST API of eXamine to study a small, annotated graph in Cytoscape |
+
+| [Automation of the PathLinker App paper Lovastatin Analysis](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/app-pathlinker-levostatin.md) |
+| :--- | 
+| Automation of the PathLinker App paper Lovastatin Analysis |
+
+| [Use Case for "Automating the PathLinker App for Cytoscape" - F1000, 2018](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/app-pathlinker-simple.md) |
+| :--- | 
+| Use Case for "Automating the PathLinker App for Cytoscape" - F1000, 2018 |
+
+| [Cytoscape Reactome FI Example](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/app-reactomefi-example.md) |
+| :--- | 
+| This example demonstrates a workflow using ReactomeFIViz CyREST API to perform a comparison pathway and network analysis for TCGA BRCA (breast invasive carcinoma) and OV (ovarian serous cystadenocarcinoma) mutation data |
+
+| [Basic features demo](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-feature-demos.ipynb) |
+| :--- | 
+| Basic features demo |
+
+| [Basic fundamentals](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-fundamentals.ipynb) |
+| :--- | 
+| Basic fundamentals |
 
 ## JavaScript
 | [JavaScript basic workflow](https://github.com/cytoscape/cytoscape-automation/tree/master/for-scripters/JavaScript/basic-workflow) | 
