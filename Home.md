@@ -97,7 +97,7 @@ How to add Automation to web page
 | :--- |
 | Utility tests |
 
-| [Using Rcy3 ](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/bioc2018_Rcy3_intro/230_Isserlin_RCy3_Intro.html) |
+| [Using Rcy3 ](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/bioc2018_Rcy3_intro/230_Isserlin_RCy3_Intro.Rmd) |
 | :--- |
 | Introduction to using [Bioconductor package RCy3](https://bioconductor.org/packages/release/bioc/html/RCy3.html) to directly communicate with Cytoscape from R. Three use cases are demonstrated including querying existing interaction databases with a set of genes to create network, creating a correlation network using aMatReader, and a basic enrichment anlaysis. Workshop given at [BIOC2018](http://bioc2018.bioconductor.org/). |
 
