@@ -1,3 +1,5 @@
+<img src="https://github.com/cytoscape/cytoscape-automation/blob/gh-pages/assets/images/Cytoscape_3_automation_1000.png" width="350">
+
 [Cytoscape](http://www.cytoscape.org/) is an open source bioinformatics platform for visualizing molecular interaction networks and integrating these with expression profiles and other high throughput data sets. This wiki contains supporting documentation for Cytoscape Automation scripters and developers.
 
 Resources are organized into categories below. 
