@@ -19,29 +19,6 @@ Additional recommended resources for getting started include [Understanding Auto
 | ![R scripts](https://github.com/cytoscape/cytoscape-automation/blob/master/font-mfizz_2-3_script_70_0_f17605_none.png "R scripts") | ![Python scripts](https://github.com/cytoscape/cytoscape-automation/blob/master/devicons_1-8-0_python_70_0_f17605_none.png "Python scripts") | ![JavaScript](https://github.com/cytoscape/cytoscape-automation/blob/master/ionicons_2-0-1_social-javascript_70_0_f17605_none.png "JavaScript") |
 | Collection of sample scripts using the r2cytoscape library | Collection of scripts using py2cytoscape utility | A basic sample script to automate a Cytoscape workflow using cyRest and node.js | 
 
-# For App Developers
-#### [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps)
-How to add Automation to an App you already maintain
-#### [Building CI Responses](./Building-CI-Responses) 
-How to build CI Responses for your Automation Functions.
-#### [Exercising Your App](./App-Developers:-Exercising-Your-App)
-How to access an app's automation features from clients, web browsers, and the Swagger UI
-#### [Using Scripting to Test Your App](./App-Developers:-Using-Scripting-to-Test-Your-App)
-How to write integration tests in a scripting language to test your App
-#### [Sample Apps](./../tree/master/for-app-developers)
-A collection of sample Apps that implement Cytoscape Automation
-#### Best Practices
-* [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices)
-... to follow when implementing Cytoscape Functions via JAX-RS
-* [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
-... to follow when documenting automation functions
-* [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
-... to follow when implementing Cytoscape Commands
-## Web developers
-#### [Adding Automation to Web Pages](./App-Developers:-Adding-Automation-to-Web-Pages)
-How to add Automation to web page
-
-# Scripts
 ## R scripts
 | [Advanced cancer networks and data](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/advanced-cancer-networks-and-data-rcy3.Rmd) | 
 | :--- |
@@ -150,11 +127,34 @@ How to add Automation to web page
 | :--- |
 | A basic sample script to automate a Cytoscape workflow using cyRest and node.js | 
 
-#### Sharing
+# For App Developers
+#### [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps)
+How to add Automation to an App you already maintain
+#### [Building CI Responses](./Building-CI-Responses) 
+How to build CI Responses for your Automation Functions.
+#### [Exercising Your App](./App-Developers:-Exercising-Your-App)
+How to access an app's automation features from clients, web browsers, and the Swagger UI
+#### [Using Scripting to Test Your App](./App-Developers:-Using-Scripting-to-Test-Your-App)
+How to write integration tests in a scripting language to test your App
+#### [Sample Apps](./../tree/master/for-app-developers)
+A collection of sample Apps that implement Cytoscape Automation
+#### Best Practices
+* [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices)
+... to follow when implementing Cytoscape Functions via JAX-RS
+* [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
+... to follow when documenting automation functions
+* [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
+... to follow when implementing Cytoscape Commands
+## Web developers
+#### [Adding Automation to Web Pages](./App-Developers:-Adding-Automation-to-Web-Pages)
+How to add Automation to web page
+
+# Join the Community
+### Sharing
 Please feel free to use, share, copy or adapt any of the materials you find here. They are all implicitly published under the CC0 waiver for maximum reuse potential.
 
 ### Questions
-
 Contact [Cytoscape Help Desk](https://groups.google.com/forum/#!forum/cytoscape-helpdesk) with any questions about Cytoscape usage. 
 
+### Issues
 To report any issues with the tutorial content, click "Issues" above and open a new issue.
