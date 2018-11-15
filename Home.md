@@ -2,7 +2,9 @@
 
 [Cytoscape](http://www.cytoscape.org/) is an open source bioinformatics platform for visualizing molecular interaction networks and integrating these with expression profiles and other high throughput data sets. This wiki contains supporting documentation for Cytoscape Automation scripters and developers.
 
-Resources are organized into categories below. 
+Resources are organized into categories below, leveraging R and Python libraries:
+ * [RCy3 package](https://bioconductor.org/packages/release/bioc/html/RCy3.html)
+ * [py2cytoscape utility](https://py2cytoscape.readthedocs.io/en/latest/)
 
 For tutorial examples, check out the **[collection of tutorials and protocols](https://github.com/cytoscape/cytoscape-tutorials/wiki)**.
 
@@ -17,7 +19,7 @@ Additional recommended resources for getting started include [Understanding Auto
 | [R scripts](#r-scripts) | [Python scripts](#python-scripts) | [JavaScript](#javascript) | 
 | :---: | :---: | :---: |
 | ![R scripts](https://github.com/cytoscape/cytoscape-automation/blob/master/font-mfizz_2-3_script_70_0_f17605_none.png "R scripts") | ![Python scripts](https://github.com/cytoscape/cytoscape-automation/blob/master/devicons_1-8-0_python_70_0_f17605_none.png "Python scripts") | ![JavaScript](https://github.com/cytoscape/cytoscape-automation/blob/master/ionicons_2-0-1_social-javascript_70_0_f17605_none.png "JavaScript") |
-| Collection of sample scripts using the r2cytoscape library | Collection of scripts using py2cytoscape utility | A basic sample script to automate a Cytoscape workflow using cyRest and node.js | 
+| Collection of sample scripts using the [RCy3 package](https://bioconductor.org/packages/release/bioc/html/RCy3.html) | Collection of scripts using [py2cytoscape utility](https://py2cytoscape.readthedocs.io/en/latest/) | A basic sample script to automate a Cytoscape workflow using cyRest and node.js | 
 
 ## R scripts
 | [Advanced cancer networks and data](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/advanced-cancer-networks-and-data-rcy3.Rmd) | 
