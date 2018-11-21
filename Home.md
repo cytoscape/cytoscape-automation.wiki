@@ -21,11 +21,11 @@ Additional recommended resources for getting started include [Understanding Auto
 | ![R scripts](https://github.com/cytoscape/cytoscape-automation/blob/master/font-mfizz_2-3_script_70_0_f17605_none.png "R scripts") | ![Python scripts](https://github.com/cytoscape/cytoscape-automation/blob/master/devicons_1-8-0_python_70_0_f17605_none.png "Python scripts") | ![JavaScript](https://github.com/cytoscape/cytoscape-automation/blob/master/ionicons_2-0-1_social-javascript_70_0_f17605_none.png "JavaScript") |
 | Collection of sample scripts using the [RCy3 package](https://bioconductor.org/packages/release/bioc/html/RCy3.html) | Collection of scripts using [py2cytoscape utility](https://py2cytoscape.readthedocs.io/en/latest/) | A basic sample script to automate a Cytoscape workflow using cyRest and node.js | 
 
-# [For App Developers](#apps)
-| [Java](#java) | [Testing](#testing) | [Best practices](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-best-practices-sample) | [Web](#web) |
+# [For App Developers](#for-app-developers-1)
+| [Java](#java) | [Testing](#testing) | [Best practices](#best-practices) | [Web](#web-developers) |
 | :---: | :---: | :---: | :---: |
 | ![Java](https://github.com/cytoscape/cytoscape-automation/blob/master/devicons_1-8-0_java_70_0_f17605_none.png "Java") | ![Testing](https://github.com/cytoscape/cytoscape-automation/blob/master/icomoon-free_2014-12-23_clipboard_70_0_f17605_none.png "Testing") | ![Best practices](https://github.com/cytoscape/cytoscape-automation/blob/master/ionicons_2-0-1_checkmark-round_70_0_f17605_none.png "Best practices") | ![Web](https://github.com/cytoscape/cytoscape-automation/blob/master/ligature-symbols_2-11-0_web_70_0_f17605_none.png "web") |
-| Java | Testing | Example of adding Functions by using comprehensive JAX-RS and Swagger annotations. | Web |
+| Java | Testing | Example of adding Functions by using comprehensive JAX-RS and Swagger annotations | How to add Automation to web page |
 
 # Scripts
 ## R scripts
@@ -87,7 +87,7 @@ Additional recommended resources for getting started include [Understanding Auto
 
 | [Using Rcy3 ](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/bioc2018_Rcy3_intro/230_Isserlin_RCy3_Intro.Rmd) |
 | :--- |
-| Introduction to using [Bioconductor package RCy3](https://bioconductor.org/packages/release/bioc/html/RCy3.html) to directly communicate with Cytoscape from R. Three use cases are demonstrated including querying existing interaction databases with a set of genes to create network, creating a correlation network using aMatReader, and a basic enrichment anlaysis. Workshop given at [BIOC2018](http://bioc2018.bioconductor.org/). |
+| Introduction to using [Bioconductor package RCy3](https://bioconductor.org/packages/release/bioc/html/RCy3.html) to directly communicate with Cytoscape from R. Three use cases are demonstrated including querying existing interaction databases with a set of genes to create network, creating a correlation network using aMatReader, and a basic enrichment analysis. Workshop given at [BIOC2018](http://bioc2018.bioconductor.org/). |
 
 
 ## Python Scripts
@@ -137,25 +137,30 @@ Additional recommended resources for getting started include [Understanding Auto
 | A basic sample script to automate a Cytoscape workflow using cyRest and node.js | 
 
 # For App Developers
-#### [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps)
+## Java
+##3 [Adding Automation to Existing Apps](./App-Developers:-Adding-Automation-to-Existing-Apps)
 How to add Automation to an App you already maintain
-#### [Building CI Responses](./Building-CI-Responses) 
+### [Building CI Responses](./Building-CI-Responses) 
 How to build CI Responses for your Automation Functions.
-#### [Exercising Your App](./App-Developers:-Exercising-Your-App)
+### [Exercising Your App](./App-Developers:-Exercising-Your-App)
 How to access an app's automation features from clients, web browsers, and the Swagger UI
-#### [Using Scripting to Test Your App](./App-Developers:-Using-Scripting-to-Test-Your-App)
+### [Using Scripting to Test Your App](./App-Developers:-Using-Scripting-to-Test-Your-App)
 How to write integration tests in a scripting language to test your App
-#### [Sample Apps](./../tree/master/for-app-developers)
+### [Sample Apps](./../tree/master/for-app-developers)
 A collection of sample Apps that implement Cytoscape Automation
-#### Best Practices
+
+## Testing
+
+## Best Practices
 * [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices)
 ... to follow when implementing Cytoscape Functions via JAX-RS
 * [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
 ... to follow when documenting automation functions
 * [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
 ... to follow when implementing Cytoscape Commands
+
 ## Web developers
-#### [Adding Automation to Web Pages](./App-Developers:-Adding-Automation-to-Web-Pages)
+### [Adding Automation to Web Pages](./App-Developers:-Adding-Automation-to-Web-Pages)
 How to add Automation to web page
 
 # Join the Community
