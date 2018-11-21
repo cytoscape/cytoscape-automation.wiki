@@ -176,19 +176,19 @@ How to add Automation to an App you already maintain
 How to build CI Responses for your Automation Functions.
 ### [Exercising Your App](./App-Developers:-Exercising-Your-App)
 How to access an app's automation features from clients, web browsers, and the Swagger UI
-### [Using Scripting to Test Your App](./App-Developers:-Using-Scripting-to-Test-Your-App)
-How to write integration tests in a scripting language to test your App
 ### [Sample Apps](./../tree/master/for-app-developers)
 A collection of sample Apps that implement Cytoscape Automation
 
 ## Testing
+### [Using Scripting to Test Your App](./App-Developers:-Using-Scripting-to-Test-Your-App)
+How to write integration tests in a scripting language to test your App
 
 ## Best Practices
-* [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices)
+### [Cytoscape Function Best Practices](./App-Developers:-Cytoscape-Function-Best-Practices)
 ... to follow when implementing Cytoscape Functions via JAX-RS
-* [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
+### [Swagger Best Practices](./App-Developers:-Swagger-Best-Practices)
 ... to follow when documenting automation functions
-* [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
+### [Cytoscape Command Best Practices](./App-Developers:-Cytoscape-Command-Best-Practices)
 ... to follow when implementing Cytoscape Commands
 
 ## Web developers
