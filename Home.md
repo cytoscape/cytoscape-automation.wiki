@@ -25,7 +25,7 @@ Additional recommended resources for getting started include [Understanding Auto
 | [Java](#java) | [Testing](#testing) | [Best practices](#best-practices) | [Web](#web-developers) |
 | :---: | :---: | :---: | :---: |
 | ![Java](https://github.com/cytoscape/cytoscape-automation/blob/master/devicons_1-8-0_java_70_0_f17605_none.png "Java") | ![Testing](https://github.com/cytoscape/cytoscape-automation/blob/master/icomoon-free_2014-12-23_clipboard_70_0_f17605_none.png "Testing") | ![Best practices](https://github.com/cytoscape/cytoscape-automation/blob/master/ionicons_2-0-1_checkmark-round_70_0_f17605_none.png "Best practices") | ![Web](https://github.com/cytoscape/cytoscape-automation/blob/master/ligature-symbols_2-11-0_web_70_0_f17605_none.png "web") |
-| Java | Testing | Best practices | How to add Automation to web page |
+| Automation in Java App Development | Using Automation to Test your app | Best practices | How to add Automation to web page |
 
 # Scripts
 ## R scripts
