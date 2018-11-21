@@ -29,9 +29,29 @@ Additional recommended resources for getting started include [Understanding Auto
 
 # Scripts
 ## R scripts
-| [Advanced cancer networks and data](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/advanced-cancer-networks-and-data-rcy3.Rmd) | 
+| [Overview of RCy3](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Overview-of-RCy3.html) | 
 | :--- |
-| An R Markdown Notebook that encapsulates a common bioinformatics workflow |
+| An R Markdown Vignette introducing RCy3 |
+
+| [Importing Data](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Importing-data.html) | 
+| :--- |
+| An R Markdown Vignette describing data import |
+
+| [Network functions and visualization](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Network-functions-and-visualization.html) | 
+| :--- |
+| Network functions and visualization |
+
+| [Group nodes](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Group-nodes.html) | 
+| :--- |
+| Group nodes |
+
+| [Custom Graphics and Labels](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Custom-Graphics.html) | 
+| :--- |
+| Custom Graphics and Labels |
+
+| [Advanced cancer networks and data](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Cancer-networks-and-data.html) | 
+| :--- |
+| An R Markdown Vignette that encapsulates a common bioinformatics workflow |
 
 | [Advanced human network analysis](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/advanced-human-network-analysis.R) | 
 | :--- |
@@ -45,7 +65,7 @@ Additional recommended resources for getting started include [Understanding Auto
 | :--- |
 | Finding essential genes with CyTargetLinker | 
 
-| [idmapper vignette](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/app-idmapper-vignette.md) | 
+| [idmapper vignette](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Identifier-mapping.html) | 
 | :--- |
 | Translate identifiers from one database to another using idmapper | 
 
@@ -53,7 +73,11 @@ Additional recommended resources for getting started include [Understanding Auto
 | :--- |
 | Automation with KEGGscape app | 
 
-| [rWikiPathways and RCy3](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/app-wikipathways-vignette.md) | 
+| [Cytoscape and NDEx](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Cytoscape-and-NDEx.html) | 
+| :--- |
+| Cytoscape and NDEx | 
+
+| [rWikiPathways and RCy3](https://bioconductor.org/packages/release/bioc/vignettes/rWikiPathways/inst/doc/rWikiPathways-and-RCy3.html) | 
 | :--- |
 | rWikiPathways and RCy3 | 
 
@@ -61,9 +85,13 @@ Additional recommended resources for getting started include [Understanding Auto
 | :--- |
 | Introduction to cyREST using R | 
 
-| [Working with igraph](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/basic-igraph.Rmd) | 
+| [Working with igraph](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Cytoscape-and-iGraph.html) | 
 | :--- |
 | Working with igraph | 
+
+| [Working with graphNEL](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Cytoscape-and-graphNEL.html) | 
+| :--- |
+| Working with graphNEL | 
 
 | [Visual Styles](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/basic-visual-styles.Rmd) | 
 | :--- |
@@ -76,6 +104,10 @@ Additional recommended resources for getting started include [Understanding Auto
 | [Check library installation](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/check-library-installation.R) | 
 | :--- |
 | This script will load the appropriate libraries and ensure they are functional | 
+
+| [Upgrading existing scripts](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Upgrading-existing-scripts.html) | 
+| :--- |
+| Upgrading existing scripts | 
 
 | [Utility functions](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/utility-functions.R) | 
 | :--- |
