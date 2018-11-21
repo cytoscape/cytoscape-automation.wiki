@@ -15,12 +15,19 @@ For tutorial examples, check out the **[collection of tutorials and protocols](h
 
 Additional recommended resources for getting started include [Understanding Automation](./Trying-Automation) and the [FAQ](https://docs.google.com/document/d/1QTrT-9ylhI4OX5DkauMo2ujLIqeg3WDUDwl77KLtfVY/edit#).
 
-# For Script Writers
+# [For Script Writers](#scripts)
 | [R scripts](#r-scripts) | [Python scripts](#python-scripts) | [JavaScript](#javascript) | 
 | :---: | :---: | :---: |
 | ![R scripts](https://github.com/cytoscape/cytoscape-automation/blob/master/font-mfizz_2-3_script_70_0_f17605_none.png "R scripts") | ![Python scripts](https://github.com/cytoscape/cytoscape-automation/blob/master/devicons_1-8-0_python_70_0_f17605_none.png "Python scripts") | ![JavaScript](https://github.com/cytoscape/cytoscape-automation/blob/master/ionicons_2-0-1_social-javascript_70_0_f17605_none.png "JavaScript") |
 | Collection of sample scripts using the [RCy3 package](https://bioconductor.org/packages/release/bioc/html/RCy3.html) | Collection of scripts using [py2cytoscape utility](https://py2cytoscape.readthedocs.io/en/latest/) | A basic sample script to automate a Cytoscape workflow using cyRest and node.js | 
 
+# [For App Developers](#apps)
+| [Java](#java) | [Testing](#testing) | [Best practices](https://github.com/cytoscape/cytoscape-automation/tree/master/for-app-developers/cy-automation-cy-rest-best-practices-sample) | [Web](#web) |
+| :---: | :---: | :---: | :---: |
+| ![Java](https://github.com/cytoscape/cytoscape-automation/blob/master/devicons_1-8-0_java_70_0_f17605_none.png "Java") | ![Testing](https://github.com/cytoscape/cytoscape-automation/blob/master/icomoon-free_2014-12-23_clipboard_70_0_f17605_none.png "Testing") | ![Best practices](https://github.com/cytoscape/cytoscape-automation/blob/master/ionicons_2-0-1_checkmark-round_70_0_f17605_none.png "Best practices") | ![Web](https://github.com/cytoscape/cytoscape-automation/blob/master/ligature-symbols_2-11-0_web_70_0_f17605_none.png "web") |
+| Java | Testing | Example of adding Functions by using comprehensive JAX-RS and Swagger annotations. | Web |
+
+# Scripts
 ## R scripts
 | [Advanced cancer networks and data](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/advanced-cancer-networks-and-data-rcy3.Rmd) | 
 | :--- |
