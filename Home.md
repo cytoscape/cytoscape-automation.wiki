@@ -61,17 +61,21 @@ Additional recommended resources for getting started include [Understanding Auto
 | :--- |
 | Cytoscape and NDEx | 
 
-| [Extending Networks with CyTargetLinker](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/R/UseCase2/Usecase2_DEGs_Pathway_Network.Rmd) | 
+| [Extending DEG Networks with CyTargetLinker](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/R/UseCase2/Usecase2_DEGs_Pathway_Network.Rmd) | 
 | :--- |
 | Extending a network of differentially expressed genes with checmical interactions from WikiPathways using the CyTargetLinker app for Cytoscape | 
+
+| [Extending Disease Networks with CyTargetLinker](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/R/UseCase1/UseCase1_RettSyndrome_Compound_Disease_Network.Rmd) | 
+| :--- |
+| Extending a Rett Syndrome network with checmical interactions and disease associations using the CyTargetLinker app for Cytoscape | 
 
 | [KEGGscape](https://github.com/idekerlab/KEGGscape/blob/master/usecase/f1000-cyauto-workflow.Rmd) | 
 | :--- |
 | Automation with KEGGscape app | 
 
-| [rWikiPathways and RCy3](https://bioconductor.org/packages/release/bioc/vignettes/rWikiPathways/inst/doc/rWikiPathways-and-RCy3.html) | 
+| [rWikiPathways and RCy3](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/rWikiPathways-and-RCy3.nb.html) | 
 | :--- |
-| rWikiPathways and RCy3 | 
+| How to work with pathways in Cytoscape by combining the usage of the rWikiPathways package for WikiPathways and the RCy3 pacakge | 
 
 | [Working with iGraph](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Cytoscape-and-iGraph.html) | 
 | :--- |
