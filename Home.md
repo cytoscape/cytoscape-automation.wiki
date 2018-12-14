@@ -29,6 +29,7 @@ Additional recommended resources for getting started include [Understanding Auto
 
 # Scripts
 ## R scripts
+### Training Vignettes
 | [Overview of RCy3](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Overview-of-RCy3.nb.html) | 
 | :--- |
 | An R Markdown Vignette introducing RCy3 |
@@ -49,10 +50,6 @@ Additional recommended resources for getting started include [Understanding Auto
 | :--- |
 | Custom Graphics and Labels |
 
-| [Cancer Networks and Data](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Cancer-networks-and-data.nb.html) | 
-| :--- |
-| An R Markdown Vignette that encapsulates a bioinformatics analysis of TCGA data on breast and ovarian cancer in the context of STRING networks |
-
 | [Identifier Mapping](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Identifier-mapping.nb.html) | 
 | :--- |
 | Translate identifiers from one database to another using idmapper | 
@@ -61,6 +58,20 @@ Additional recommended resources for getting started include [Understanding Auto
 | :--- |
 | Cytoscape and NDEx | 
 
+| [rWikiPathways and RCy3](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/rWikiPathways-and-RCy3.nb.html) | 
+| :--- |
+| How to work with pathways in Cytoscape by combining the usage of the rWikiPathways package for WikiPathways and the RCy3 pacakge | 
+
+### Workshops and Use Cases
+| [Cytoscape Automation with RCy3 ](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/230_Isserlin_RCy3_intro.nb.html) |
+| :--- |
+| Introduction to using [Bioconductor package RCy3](https://bioconductor.org/packages/release/bioc/html/RCy3.html) to directly communicate with Cytoscape from R. Three use cases are demonstrated including querying existing interaction databases with a set of genes to create network, creating a correlation network using aMatReader, and a basic enrichment analysis. Workshop given at [BIOC2018](http://bioc2018.bioconductor.org/). |
+
+| [Cancer Networks and Data](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Cancer-networks-and-data.nb.html) | 
+| :--- |
+| An R Markdown Vignette that encapsulates a bioinformatics analysis of TCGA data on breast and ovarian cancer in the context of STRING networks |
+
+### External Links
 | [Extending DEG Networks with CyTargetLinker](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/R/UseCase2/Usecase2_DEGs_Pathway_Network.Rmd) | 
 | :--- |
 | Extending a network of differentially expressed genes with checmical interactions from WikiPathways using the CyTargetLinker app for Cytoscape | 
@@ -72,23 +83,6 @@ Additional recommended resources for getting started include [Understanding Auto
 | [KEGGscape](https://github.com/idekerlab/KEGGscape/blob/master/usecase/f1000-cyauto-workflow.Rmd) | 
 | :--- |
 | Automation with KEGGscape app | 
-
-| [rWikiPathways and RCy3](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/rWikiPathways-and-RCy3.nb.html) | 
-| :--- |
-| How to work with pathways in Cytoscape by combining the usage of the rWikiPathways package for WikiPathways and the RCy3 pacakge | 
-
-| [Working with iGraph](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Cytoscape-and-iGraph.html) | 
-| :--- |
-| Working with igraph | 
-
-| [Working with graphNEL](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Cytoscape-and-graphNEL.html) | 
-| :--- |
-| Working with graphNEL | 
-
-| [Using Rcy3 ](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/bioc2018_Rcy3_intro/230_Isserlin_RCy3_intro.Rmd) |
-| :--- |
-| Introduction to using [Bioconductor package RCy3](https://bioconductor.org/packages/release/bioc/html/RCy3.html) to directly communicate with Cytoscape from R. Three use cases are demonstrated including querying existing interaction databases with a set of genes to create network, creating a correlation network using aMatReader, and a basic enrichment analysis. Workshop given at [BIOC2018](http://bioc2018.bioconductor.org/). |
-
 
 ## Python Scripts
 | [Advanced cancer networks and data](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data.ipynb) | 
