@@ -61,11 +61,11 @@ Additional recommended resources for getting started include [Understanding Auto
 | :--- |
 | Cytoscape and NDEx | 
 
-| [Finding essential genes with CyTargetLinker](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/app-cytargetlinker-essential-genes.md) | 
+| [Extending Networks with CyTargetLinker](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/R/UseCase2/Usecase2_DEGs_Pathway_Network.Rmd) | 
 | :--- |
-| Finding essential genes with CyTargetLinker | 
+| Extending a network of differentially expressed genes with checmical interactions from WikiPathways using the CyTargetLinker app for Cytoscape | 
 
-| [KEGGscape](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/app-keggscape.md) | 
+| [KEGGscape](https://github.com/idekerlab/KEGGscape/blob/master/usecase/f1000-cyauto-workflow.Rmd) | 
 | :--- |
 | Automation with KEGGscape app | 
 
