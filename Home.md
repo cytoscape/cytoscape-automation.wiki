@@ -29,93 +29,57 @@ Additional recommended resources for getting started include [Understanding Auto
 
 # Scripts
 ## R scripts
-| [Overview of RCy3](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Overview-of-RCy3.html) | 
+| [Overview of RCy3](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Overview-of-RCy3.nb.html) | 
 | :--- |
 | An R Markdown Vignette introducing RCy3 |
 
-| [Importing Data](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Importing-data.html) | 
+| [Importing Data](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Importing-data.nb.html) | 
 | :--- |
 | An R Markdown Vignette describing data import |
 
-| [Network functions and visualization](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Network-functions-and-visualization.html) | 
+| [Network functions and visualization](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Network-functions-and-visualization.nb.html) | 
 | :--- |
 | Network functions and visualization |
 
-| [Group nodes](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Group-nodes.html) | 
+| [Group nodes](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Group-nodes.nb.html) | 
 | :--- |
 | Group nodes |
 
-| [Custom Graphics and Labels](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Custom-Graphics.html) | 
+| [Custom Graphics and Labels](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Custom-Graphics.nb.html) | 
 | :--- |
 | Custom Graphics and Labels |
 
-| [Advanced cancer networks and data](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Cancer-networks-and-data.html) | 
+| [Cancer Networks and Data](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Cancer-networks-and-data.nb.html) | 
 | :--- |
-| An R Markdown Vignette that encapsulates a common bioinformatics workflow |
+| An R Markdown Vignette that encapsulates a bioinformatics analysis of TCGA data on breast and ovarian cancer in the context of STRING networks |
 
-| [Advanced human network analysis](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/advanced-human-network-analysis.R) | 
+| [Identifier Mapping](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Identifier-mapping.nb.html) | 
 | :--- |
-| Basic workflow to import and annotate human interactome data set | 
+| Translate identifiers from one database to another using idmapper | 
 
-| [Advanced structure based visualization](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/advanced-structure-based-viz.R) | 
+| [Cytoscape and NDEx](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Cytoscape-and-NDEx.nb.html) | 
 | :--- |
-| Graph-Structure-Aware Visualization | 
+| Cytoscape and NDEx | 
 
 | [Finding essential genes with CyTargetLinker](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/app-cytargetlinker-essential-genes.md) | 
 | :--- |
 | Finding essential genes with CyTargetLinker | 
 
-| [idmapper vignette](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Identifier-mapping.html) | 
-| :--- |
-| Translate identifiers from one database to another using idmapper | 
-
 | [KEGGscape](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/app-keggscape.md) | 
 | :--- |
 | Automation with KEGGscape app | 
-
-| [Cytoscape and NDEx](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Cytoscape-and-NDEx.html) | 
-| :--- |
-| Cytoscape and NDEx | 
 
 | [rWikiPathways and RCy3](https://bioconductor.org/packages/release/bioc/vignettes/rWikiPathways/inst/doc/rWikiPathways-and-RCy3.html) | 
 | :--- |
 | rWikiPathways and RCy3 | 
 
-| [Basic fundamentals](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/basic-fundamentals.Rmd) | 
-| :--- |
-| Introduction to cyREST using R | 
-
-| [Working with igraph](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Cytoscape-and-iGraph.html) | 
+| [Working with iGraph](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Cytoscape-and-iGraph.html) | 
 | :--- |
 | Working with igraph | 
 
 | [Working with graphNEL](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Cytoscape-and-graphNEL.html) | 
 | :--- |
 | Working with graphNEL | 
-
-| [Visual Styles](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/basic-visual-styles.Rmd) | 
-| :--- |
-| Visual Styles | 
-
-| [Cytoscape - R connection test](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/check-cytoscape-connection.R) | 
-| :--- |
-| This script will show you how to connect to Cytoscape from R using CyREST | 
-
-| [Check library installation](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/check-library-installation.R) | 
-| :--- |
-| This script will load the appropriate libraries and ensure they are functional | 
-
-| [Upgrading existing scripts](http://bioconductor.org/packages/release/bioc/vignettes/RCy3/inst/doc/Upgrading-existing-scripts.html) | 
-| :--- |
-| Upgrading existing scripts | 
-
-| [Utility functions](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/utility-functions.R) | 
-| :--- |
-| Utility functions | 
-
-| [Utility tests](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/utility-tests.R) | 
-| :--- |
-| Utility tests |
 
 | [Using Rcy3 ](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/bioc2018_Rcy3_intro/230_Isserlin_RCy3_intro.Rmd) |
 | :--- |
