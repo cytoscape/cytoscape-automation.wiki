@@ -15,10 +15,10 @@ For tutorial examples, check out the **[collection of tutorial presentations and
 
 Additional recommended resources for getting started include [Understanding Automation](./Trying-Automation) and the [FAQ](https://docs.google.com/document/d/1QTrT-9ylhI4OX5DkauMo2ujLIqeg3WDUDwl77KLtfVY/edit#).
 
-# [For Script Writers](#scripts)
-| [R scripts](#r-scripts) | [Python scripts](#python-scripts) | [JavaScript](#javascript) | 
+# [For Script Writers](#notebooks-and-scripts)
+| [R notebooks and scripts](#r-notebooks-and-scripts) | [Python notebooks](#python-notebooks) | [JavaScript](#javascript) | 
 | :---: | :---: | :---: |
-| ![R scripts](https://github.com/cytoscape/cytoscape-automation/blob/master/font-mfizz_2-3_script_70_0_f17605_none.png "R scripts") | ![Python scripts](https://github.com/cytoscape/cytoscape-automation/blob/master/devicons_1-8-0_python_70_0_f17605_none.png "Python scripts") | ![JavaScript](https://github.com/cytoscape/cytoscape-automation/blob/master/ionicons_2-0-1_social-javascript_70_0_f17605_none.png "JavaScript") |
+| ![R noteboooks and scripts](https://github.com/cytoscape/cytoscape-automation/blob/master/font-mfizz_2-3_script_70_0_f17605_none.png "R notebooks and scripts") | ![Python notebooks](https://github.com/cytoscape/cytoscape-automation/blob/master/devicons_1-8-0_python_70_0_f17605_none.png "Python notebooks") | ![JavaScript](https://github.com/cytoscape/cytoscape-automation/blob/master/ionicons_2-0-1_social-javascript_70_0_f17605_none.png "JavaScript") |
 | Collection of sample scripts using the [RCy3 package](https://bioconductor.org/packages/release/bioc/html/RCy3.html) | Collection of scripts using [py2cytoscape utility](https://py2cytoscape.readthedocs.io/en/latest/) | A basic sample script to automate a Cytoscape workflow using cyRest and node.js | 
 
 # [For App Developers](#for-app-developers-1)
@@ -27,8 +27,10 @@ Additional recommended resources for getting started include [Understanding Auto
 | ![Java](https://github.com/cytoscape/cytoscape-automation/blob/master/devicons_1-8-0_java_70_0_f17605_none.png "Java") | ![Testing](https://github.com/cytoscape/cytoscape-automation/blob/master/icomoon-free_2014-12-23_clipboard_70_0_f17605_none.png "Testing") | ![Best practices](https://github.com/cytoscape/cytoscape-automation/blob/master/ionicons_2-0-1_checkmark-round_70_0_f17605_none.png "Best practices") | ![Web](https://github.com/cytoscape/cytoscape-automation/blob/master/ligature-symbols_2-11-0_web_70_0_f17605_none.png "web") |
 | Automation in Java App Development | Using Automation to Test your app | Best practices | How to add Automation to web page |
 
-# Scripts
-## R scripts
+# Notebooks and Scripts
+## R Notebooks and scripts
+Select from the examples described below or go straight to the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cytoscape-automation/for-scripters/R/notebooks/)
+
 ### Training Vignettes
 | [Overview of RCy3](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Overview-of-RCy3.nb.html) | 
 | :--- |
@@ -84,7 +86,7 @@ Additional recommended resources for getting started include [Understanding Auto
 | :--- |
 | Automation with KEGGscape app | 
 
-## Python Scripts
+## Python Notebooks
 | [Advanced cancer networks and data](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data.ipynb) | 
 | :--- |
 | Python script representing a common bioinformatics workflow. |
