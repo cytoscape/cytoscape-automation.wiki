@@ -82,6 +82,10 @@ Select from the examples described below or go straight to the collection of [Cy
 | :--- |
 | Extending a Rett Syndrome network with checmical interactions and disease associations using the CyTargetLinker app for Cytoscape | 
 
+| [Pathway Analysis with WikiPathways](https://bioconductor.org/packages/release/bioc/vignettes/rWikiPathways/inst/doc/Pathway-Analysis.html) | 
+| :--- |
+| Covers a wide range of analytical and visualization techniques involved in a typical pathway analysis. You will be performing functional enrichment analysis on a differential gene expression dataset that compares lung cancer biopses versus normal tissue. The enrichment analysis will be performed against Gene Ontology, as an introduction to the most common type of enrichment, commonly referred to as _GO Analysis_. This will serve as the foundation for more advanced enrichment analysis against a pathway database, which is called _Pathway Analysis_. | 
+
 | [KEGGscape](https://github.com/idekerlab/KEGGscape/blob/master/usecase/f1000-cyauto-workflow.Rmd) | 
 | :--- |
 | Automation with KEGGscape app | 
