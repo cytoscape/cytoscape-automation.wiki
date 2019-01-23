@@ -95,6 +95,11 @@ Select from the examples described below or go straight to the collection of [Cy
 | :--- |
 | Python script representing a common bioinformatics workflow. |
 
+| [Network Assisted Genomic Analysis (NAGA)](https://github.com/shfong/naga/blob/master/notebooks/tutorial.ipynb) | 
+| :--- |
+| Re-prioritizes significant single nucleotide polymorphisms (SNPs) to genes using network diffusion methods including random walk and heat diffusion. |
+
+
 | [Advanced View API](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-view-api.ipynb) |
 | :--- | 
 | Sample Jupyter Notebook to demonstrate how users can manipulate Cytoscape network views directly from Python code |
