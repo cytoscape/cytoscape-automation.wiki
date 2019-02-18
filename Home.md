@@ -28,8 +28,8 @@ Additional recommended resources for getting started include [Understanding Auto
 | Automation in Java App Development | Using Automation to Test your app | Best practices | How to add Automation to web page |
 
 # Notebooks and Scripts
-## R Notebooks and scripts
-Select from the examples described below or go straight to the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cytoscape-automation/for-scripters/R/notebooks/)
+## [R Notebooks and scripts](http://cytoscape.github.io/cytoscape-automation/for-scripters/R/notebooks/)
+Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cytoscape-automation/for-scripters/R/notebooks/) or browse from the examples described below.
 
 ### Training Vignettes
 | [Overview of RCy3](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Overview-of-RCy3.nb.html) | 
