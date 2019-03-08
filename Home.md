@@ -77,6 +77,10 @@ Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cyt
 | :--- |
 | An R Markdown Vignette that encapsulates a bioinformatics analysis of TCGA data on breast and ovarian cancer in the context of STRING networks |
 
+| [AP-MS Network Analysis](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/AP-MS-network-analysis.nb.html) |
+| :--- |
+| Describes how to use data from an affinity purification-mass spectrometry experiment to generate relevant interaction networks, enriching the networks with information from public resources, analyzing the networks and creating effective visualizations. |
+
 ### External Links
 | [Extending DEG Networks with CyTargetLinker](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/R/UseCase2/Usecase2_DEGs_Pathway_Network.Rmd) | 
 | :--- |
