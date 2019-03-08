@@ -64,6 +64,10 @@ Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cyt
 | :--- |
 | How to work with pathways in Cytoscape by combining the usage of the rWikiPathways package for WikiPathways and the RCy3 pacakge | 
 
+| [Phylogenetic trees](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Phylogenetic-trees.nb.html) | 
+| :--- |
+| How to work with phylogenetic trees in Cytoscape by converting Newick files to igraph and then importing and styling in Cytoscape using the RCy3 pacakge | 
+
 ### Workshops and Use Cases
 | [Cytoscape Automation with RCy3 ](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/230_Isserlin_RCy3_intro.nb.html) |
 | :--- |
