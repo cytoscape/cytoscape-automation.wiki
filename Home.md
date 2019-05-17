@@ -185,3 +185,5 @@ Contact [Cytoscape Help Desk](https://groups.google.com/forum/#!forum/cytoscape-
 
 ### Issues
 To report any issues with the tutorial content, click "Issues" above and open a new issue.
+
+```Note to repository maintainers: Please *DO NOT* move this page ... the Cytoscape Automation paper refers directly to it.```
