@@ -1,13 +1,5 @@
 <img src="https://github.com/cytoscape/cytoscape-automation/blob/master/Cytoscape_3_automation_1000.png" width="350">
 
-[Cytoscape](http://www.cytoscape.org/) is an open source bioinformatics platform for visualizing molecular interaction networks and integrating these with expression profiles and other high throughput data sets. This wiki contains supporting documentation for Cytoscape Automation scripters and developers.
-
-Resources are organized into categories below, leveraging R and Python libraries:
- * [RCy3 package](https://bioconductor.org/packages/release/bioc/html/RCy3.html)
- * [py2cytoscape utility](https://py2cytoscape.readthedocs.io/en/latest/)
-
-For additional tutorials on general Cytoscape usage, check out the [collection of tutorial presentations and protocols](https://github.com/cytoscape/cytoscape-tutorials/wiki).
-
 # Getting Started
 | <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Getting Started with Automation in R](https://cytoscape.github.io/cytoscape-tutorials/presentations/modules/prep-advanced-automation/index.html#/) | 
 | :--- |
