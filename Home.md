@@ -45,14 +45,6 @@ Or, visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io
 | :--- |
 | Network functions and visualization |
 
-| [Group nodes](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Group-nodes.nb.html) | 
-| :--- |
-| Group nodes |
-
-| [Custom Graphics and Labels](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Custom-Graphics.nb.html) | 
-| :--- |
-| Custom Graphics and Labels |
-
 | [Identifier Mapping](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Identifier-mapping.nb.html) | 
 | :--- |
 | Translate identifiers from one database to another using idmapper | 
@@ -60,14 +52,6 @@ Or, visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io
 | [Cytoscape and NDEx](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Cytoscape-and-NDEx.nb.html) | 
 | :--- |
 | Cytoscape and NDEx | 
-
-| [rWikiPathways and RCy3](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/rWikiPathways-and-RCy3.nb.html) | 
-| :--- |
-| How to work with pathways in Cytoscape by combining the usage of the rWikiPathways package for WikiPathways and the RCy3 pacakge | 
-
-| [Phylogenetic trees](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Phylogenetic-trees.nb.html) | 
-| :--- |
-| How to work with phylogenetic trees in Cytoscape by converting Newick files to igraph and then importing and styling in Cytoscape using the RCy3 pacakge | 
 
 ### Workshops and Use Cases
 | [Cytoscape Automation with RCy3 ](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/230_Isserlin_RCy3_intro.nb.html) |
@@ -85,7 +69,7 @@ Or, visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io
 ### External Links
 | [Extending DEG Networks with CyTargetLinker](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/R/UseCase2/Usecase2_DEGs_Pathway_Network.Rmd) | 
 | :--- |
-| Extending a network of differentially expressed genes with checmical interactions from WikiPathways using the CyTargetLinker app for Cytoscape | 
+| Extending a network of differentially expressed genes with chemical interactions from WikiPathways using the CyTargetLinker app for Cytoscape | 
 
 | [Extending Disease Networks with CyTargetLinker](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/R/UseCase1/UseCase1_RettSyndrome_Compound_Disease_Network.Rmd) | 
 | :--- |
@@ -94,10 +78,6 @@ Or, visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io
 | [Pathway Analysis with WikiPathways](https://bioconductor.org/packages/release/bioc/vignettes/rWikiPathways/inst/doc/Pathway-Analysis.html) | 
 | :--- |
 | Covers a wide range of analytical and visualization techniques involved in a typical pathway analysis. You will be performing functional enrichment analysis on a differential gene expression dataset that compares lung cancer biopses versus normal tissue. The enrichment analysis will be performed against Gene Ontology, as an introduction to the most common type of enrichment, commonly referred to as _GO Analysis_. This will serve as the foundation for more advanced enrichment analysis against a pathway database, which is called _Pathway Analysis_. | 
-
-| [KEGGscape](https://github.com/idekerlab/KEGGscape/blob/master/usecase/f1000-cyauto-workflow.Rmd) | 
-| :--- |
-| Automation with KEGGscape app | 
 
 ## Python Notebooks
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/cytoscape/cytoscape-automation/master?urlpath=lab/tree/for-scripters/Python)
