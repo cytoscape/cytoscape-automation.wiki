@@ -21,16 +21,7 @@ Additional recommended resources for getting started include [Understanding Auto
 
 # Notebooks and Scripts
 ## R Notebooks and scripts
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/cytoscape/cytoscape-automation/master?urlpath=rstudio) 
-Launch RStudio online using the Binder badge above. Then follow these steps:
-1. In RStudio, go to the *Terminal* tab and run this command to launch Cytoscape:
-```
-xvfb-run bash ~/cytoscape-unix-3.7.2/cytoscape.sh
-```
-2. Wait ~15 seconds for Cytoscape to launch. You will see a karaf prompt in the Terminal when complete (ignore messages about OpenCL). You will *not* see the Cytoscape desktop, as it is running in the background. You can see status messages in the Console.
-3. Open any of the Rmd files in the working directory of RStudio. Feel free to run or modify any of the provided scripts, but note that your changes will not be saved. *Binder provides only a temporary online space to try out Cytoscape in R.*
-
-Or, visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cytoscape-automation/for-scripters/R/notebooks/) to view HTML versions or download Rmd files for local usage. Brief descriptions and links are also provided below...
+Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cytoscape-automation/for-scripters/R/notebooks/) to view HTML versions or download Rmd files for local usage. Brief descriptions and links are also provided below...
 
 ### Training Vignettes
 | [Overview of RCy3](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Overview-of-RCy3.nb.html) | 
@@ -80,16 +71,7 @@ Or, visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io
 | Covers a wide range of analytical and visualization techniques involved in a typical pathway analysis. You will be performing functional enrichment analysis on a differential gene expression dataset that compares lung cancer biopses versus normal tissue. The enrichment analysis will be performed against Gene Ontology, as an introduction to the most common type of enrichment, commonly referred to as _GO Analysis_. This will serve as the foundation for more advanced enrichment analysis against a pathway database, which is called _Pathway Analysis_. | 
 
 ## Python Notebooks
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/cytoscape/cytoscape-automation/master?urlpath=lab/tree/for-scripters/Python)
-Launch JupyterLab using the Binder badge above. Then follow these steps:
-1. In JupyterLab, go to the *Terminal* tab and run this command to launch Cytoscape:
-```
-xvfb-run bash ~/cytoscape-unix-3.7.2/cytoscape.sh
-```
-2. Wait ~15 seconds for Cytoscape to launch. You will see a karaf prompt in the Terminal when complete (ignore messages about OpenCL). You will *not* see the Cytoscape desktop, as it is running in the background.
-3. Open any of the .ipynb files in the working directory of JuypterLab. Feel free to run or modify any of the provided scripts, but note that your changes will not be saved. *Binder provides only a temporary online space to try out Cytoscape in Python.*
-
-Or, browse the links below to view Python notebooks as rendered by GitHub...
+Browse the links below to view Python notebooks as rendered by GitHub...
 
 | [Advanced cancer networks and data](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data.ipynb) | 
 | :--- |
