@@ -77,10 +77,13 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | Python script representing a common bioinformatics workflow. |
 
+| [Basic Data Visualization](https://github.com/nrnb/gsod2019_kozo_nishida/blob/master/ipynb/Python/basic-data-visualization.ipynb)
+| :--- |
+| Jupyter Notebook for Basic Data Visualization |
+
 | [Network Assisted Genomic Analysis (NAGA)](https://github.com/shfong/naga/blob/master/notebooks/tutorial.ipynb) | 
 | :--- |
 | Re-prioritizes significant single nucleotide polymorphisms (SNPs) to genes using network diffusion methods including random walk and heat diffusion. |
-
 
 | [Advanced View API](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-view-api.ipynb) |
 | :--- | 
@@ -109,6 +112,14 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | [Cytoscape Reactome FI Example](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/app-reactomefi-example.md) |
 | :--- | 
 | This example demonstrates a workflow using ReactomeFIViz CyREST API to perform a comparison pathway and network analysis for TCGA BRCA (breast invasive carcinoma) and OV (ovarian serous cystadenocarcinoma) mutation data |
+
+| [Importing Data from Tables](https://github.com/nrnb/gsod2019_kozo_nishida/blob/master/ipynb/Python/Importing_data.ipynb)
+| :--- |
+| Jupyter Notebook for Importing Data from Tables |
+
+| [Saving Results](https://github.com/nrnb/gsod2019_kozo_nishida/blob/master/ipynb/Python/saving_results.ipynb)
+| :--- |
+| Jupyter Notebook for Saving Results |
 
 | [Basic features demo](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-feature-demos.ipynb) |
 | :--- | 
