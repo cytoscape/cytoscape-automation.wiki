@@ -141,6 +141,10 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- | 
 | Basic fundamentals |
 
+| [Loading Networks](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/loading-networks.ipynb) |
+| :--- | 
+| Jupyter Notebook for Loading Networks |
+
 ## JavaScript
 | [JavaScript basic workflow](https://github.com/cytoscape/cytoscape-automation/tree/master/for-scripters/JavaScript/basic-workflow) | 
 | :--- |
