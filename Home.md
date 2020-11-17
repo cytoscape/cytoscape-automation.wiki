@@ -125,6 +125,10 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | Jupyter Notebook for Saving Results |
 
+| [WikiPathways and py4cytoscape](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/wikiPathways-and-py4cytoscape.ipynb)
+| :--- |
+| py4cytoscape leverages the WikiPathways API to communicate between Python and WikiPathways, allowing any pathway to be queried, interrogated and downloaded in both data and image formats.  |
+
 | [Basic features demo](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-feature-demos.ipynb) |
 | :--- | 
 | Basic features demo |
