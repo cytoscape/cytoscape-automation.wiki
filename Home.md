@@ -77,6 +77,10 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | Python script representing a common bioinformatics workflow. |
 
+| [Affinity purification-mass spectrometry network analysis (APMS)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/affinity-purification-mass-spectrometry.ipynb) | 
+| :--- |
+| This notebook describes how to use data from an affinity purification-mass spectrometry experiment to generate relevant interaction networks, enriching the networks with information from public resources, analyzing the networks and creating effective visualizations. |
+
 | [Basic Data Visualization](https://github.com/nrnb/gsod2019_kozo_nishida/blob/master/ipynb/Python/basic-data-visualization.ipynb)
 | :--- |
 | Jupyter Notebook for Basic Data Visualization |
