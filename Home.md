@@ -85,6 +85,15 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | Jupyter Notebook for Basic Data Visualization |
 
+| [Differentially expressed genes](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/differentially-expressed-genes-network-analysis.ipynb)
+| :--- |
+| This protocol describes a network analysis workflow in Cytoscape for a set of differentially expressed genes. Points covered:
+
+- Retrieving relevant networks from public databases
+- Network functional enrichment analysis
+- Integration and visualization of experimental data
+- Exporting network visualizations |
+
 | [Network Assisted Genomic Analysis (NAGA)](https://github.com/shfong/naga/blob/master/notebooks/tutorial.ipynb) | 
 | :--- |
 | Re-prioritizes significant single nucleotide polymorphisms (SNPs) to genes using network diffusion methods including random walk and heat diffusion. |
