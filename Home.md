@@ -97,6 +97,10 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | Points covered: Select a set of nodes based on node degree and attribute filters. Create a subnetwork based on selected nodes. Hide a set of nodes based on filters. |
 
+| [Identifier mapping](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/identifier-mapping.ipynb)
+| :--- |
+| This vignette will show you how to map or translate identifiers from one database (e.g., Ensembl) to another (e.g, Entrez Gene). This is a common requirement for data analysis. |
+
 | [Network Assisted Genomic Analysis (NAGA)](https://github.com/shfong/naga/blob/master/notebooks/tutorial.ipynb) | 
 | :--- |
 | Re-prioritizes significant single nucleotide polymorphisms (SNPs) to genes using network diffusion methods including random walk and heat diffusion. |
