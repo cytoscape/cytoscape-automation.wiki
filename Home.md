@@ -101,6 +101,10 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | This vignette will show you how to map or translate identifiers from one database (e.g., Ensembl) to another (e.g, Entrez Gene). This is a common requirement for data analysis. |
 
+| [Importing Network From Table](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/importing-network-from-table.ipynb)
+| :--- |
+| In this vignette, the data table represents protein-protein interaction data from a mass-spectrometry experiment. |
+
 | [Network Assisted Genomic Analysis (NAGA)](https://github.com/shfong/naga/blob/master/notebooks/tutorial.ipynb) | 
 | :--- |
 | Re-prioritizes significant single nucleotide polymorphisms (SNPs) to genes using network diffusion methods including random walk and heat diffusion. |
