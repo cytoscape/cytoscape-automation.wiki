@@ -73,7 +73,7 @@ Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cyt
 ## Python Notebooks
 Browse the links below to view Python notebooks as rendered by GitHub...
 
-| [Advanced cancer networks and data _(Outdated)_](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data.ipynb) | 
+| [Advanced cancer networks and data (Outdated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data.ipynb) | 
 | :--- |
 | Python script representing a common bioinformatics workflow. |
 
@@ -109,7 +109,7 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | Re-prioritizes significant single nucleotide polymorphisms (SNPs) to genes using network diffusion methods including random walk and heat diffusion. |
 
-| [Advanced View API **(Outdated)**](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-view-api.ipynb) |
+| [Advanced View API (Outdated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-view-api.ipynb) |
 | :--- | 
 | Sample Jupyter Notebook to demonstrate how users can manipulate Cytoscape network views directly from Python code |
 
