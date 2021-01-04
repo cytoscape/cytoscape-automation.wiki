@@ -11,7 +11,7 @@ Additional recommended resources for getting started include [Understanding Auto
 | [R notebooks and scripts](#r-notebooks-and-scripts) | [Python notebooks](#python-notebooks) | [JavaScript](#javascript) | 
 | :---: | :---: | :---: |
 | ![R noteboooks and scripts](https://github.com/cytoscape/cytoscape-automation/blob/master/font-mfizz_2-3_script_70_0_f17605_none.png "R notebooks and scripts") | ![Python notebooks](https://github.com/cytoscape/cytoscape-automation/blob/master/devicons_1-8-0_python_70_0_f17605_none.png "Python notebooks") | ![JavaScript](https://github.com/cytoscape/cytoscape-automation/blob/master/ionicons_2-0-1_social-javascript_70_0_f17605_none.png "JavaScript") |
-| Collection of sample scripts using the [RCy3 package](https://bioconductor.org/packages/release/bioc/html/RCy3.html) | Collection of scripts using [py2cytoscape utility](https://py2cytoscape.readthedocs.io/en/latest/) | A basic sample script to automate a Cytoscape workflow using cyRest and node.js | 
+| Collection of sample scripts using the [RCy3 package](https://bioconductor.org/packages/release/bioc/html/RCy3.html) | Collection of scripts using [py4cytoscape utility](https://py4cytoscape.readthedocs.io/en/latest/) | A basic sample script to automate a Cytoscape workflow using cyRest and node.js | 
 
 # [For App Developers](#for-app-developers-1)
 | [Java](#java) | [Testing](#testing) | [Best practices](#best-practices) | [Web](#web-developers) |
