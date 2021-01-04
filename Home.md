@@ -73,7 +73,7 @@ Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cyt
 ## Python Notebooks
 Browse the links below to view Python notebooks as rendered by GitHub...
 
-| [Advanced cancer networks and data **(Outdated)**](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data.ipynb) | 
+| [Advanced cancer networks and data _(Outdated)_](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data.ipynb) | 
 | :--- |
 | Python script representing a common bioinformatics workflow. |
 
