@@ -9,7 +9,7 @@
 
 ### Libraries
  * #### [RCy3 package](https://bioconductor.org/packages/release/bioc/html/RCy3.html)
- * #### [py2cytoscape utility](https://py2cytoscape.readthedocs.io/en/latest/)
+ * #### [py4cytoscape utility](https://py4cytoscape.readthedocs.io/en/latest/index.html)
 
 ### Scripters
 * #### [Workflow Index](./Workflow-Index)
