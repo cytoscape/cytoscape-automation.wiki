@@ -77,7 +77,7 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | Python script representing a common bioinformatics workflow. |
 
-| [Affinity purification-mass spectrometry network analysis (APMS)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/affinity-purification-mass-spectrometry.ipynb) | 
+| [Affinity purification-mass spectrometry network analysis](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/affinity-purification-mass-spectrometry.ipynb) | 
 | :--- |
 | This notebook describes how to use data from an affinity purification-mass spectrometry experiment to generate relevant interaction networks, enriching the networks with information from public resources, analyzing the networks and creating effective visualizations. |
 
@@ -105,7 +105,7 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | In this vignette, the data table represents protein-protein interaction data from a mass-spectrometry experiment. |
 
-| [Network Assisted Genomic Analysis (NAGA)](https://github.com/shfong/naga/blob/master/notebooks/tutorial.ipynb) | 
+| [Network Assisted Genomic Analysis](https://github.com/shfong/naga/blob/master/notebooks/tutorial.ipynb) | 
 | :--- |
 | Re-prioritizes significant single nucleotide polymorphisms (SNPs) to genes using network diffusion methods including random walk and heat diffusion. |
 
@@ -153,11 +153,11 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | The most common use of expression data in Cytoscape is to set the visual attributes of the nodes in a network according to expression data. This creates a powerful visualization, portraying functional relation and experimental response at the same time.   |
 
-| [Basic features demo](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-feature-demos.ipynb) |
+| [Basic features demo (Outdated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-feature-demos.ipynb) |
 | :--- | 
 | Basic features demo |
 
-| [Basic fundamentals](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-fundamentals.ipynb) |
+| [Basic fundamentals (Outdated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-fundamentals.ipynb) |
 | :--- | 
 | Basic fundamentals |
 
