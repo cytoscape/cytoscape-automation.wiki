@@ -73,7 +73,7 @@ Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cyt
 ## Python Notebooks
 Browse the links below to view Python notebooks as rendered by GitHub...
 
-| [Advanced cancer networks and data (Outdated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data.ipynb) | 
+| [Advanced cancer networks and data (Deprecated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data.ipynb) | 
 | :--- |
 | Python script representing a common bioinformatics workflow. |
 
@@ -109,7 +109,7 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | Re-prioritizes significant single nucleotide polymorphisms (SNPs) to genes using network diffusion methods including random walk and heat diffusion. |
 
-| [Advanced View API (Outdated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-view-api.ipynb) |
+| [Advanced View API (Deprecated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-view-api.ipynb) |
 | :--- | 
 | Sample Jupyter Notebook to demonstrate how users can manipulate Cytoscape network views directly from Python code |
 
@@ -153,11 +153,11 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | The most common use of expression data in Cytoscape is to set the visual attributes of the nodes in a network according to expression data. This creates a powerful visualization, portraying functional relation and experimental response at the same time.   |
 
-| [Basic features demo (Outdated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-feature-demos.ipynb) |
+| [Basic features demo (Deprecated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-feature-demos.ipynb) |
 | :--- | 
 | Basic features demo |
 
-| [Basic fundamentals (Outdated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-fundamentals.ipynb) |
+| [Basic fundamentals (Deprecated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-fundamentals.ipynb) |
 | :--- | 
 | Basic fundamentals |
 
