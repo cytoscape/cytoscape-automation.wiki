@@ -157,10 +157,6 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- | 
 | Basic features demo |
 
-| [Basic fundamentals (Deprecated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-fundamentals.ipynb) |
-| :--- | 
-| Basic fundamentals |
-
 | [Loading Networks](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/loading-networks.ipynb) |
 | :--- | 
 | Jupyter Notebook for Loading Networks |
