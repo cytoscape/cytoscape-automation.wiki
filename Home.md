@@ -159,10 +159,6 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | The most common use of expression data in Cytoscape is to set the visual attributes of the nodes in a network according to expression data. This creates a powerful visualization, portraying functional relation and experimental response at the same time.   |
 
-| [Basic features demo (Deprecated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-feature-demos.ipynb) |
-| :--- | 
-| Basic features demo |
-
 | [Loading Networks](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/loading-networks.ipynb) |
 | :--- | 
 | Jupyter Notebook for Loading Networks |
