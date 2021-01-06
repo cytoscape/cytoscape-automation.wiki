@@ -74,7 +74,10 @@ Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cyt
 | [Basic tutorials](https://py4cytoscape.readthedocs.io/en/latest/tutorials/index.html) | 
 | :--- |
 | Basic tutorials in py4cytoscape doc. |
+
+
 Browse the links below to view Python notebooks as rendered by GitHub...
+
 
 | [Advanced cancer networks and data (Deprecated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data.ipynb) | 
 | :--- |
