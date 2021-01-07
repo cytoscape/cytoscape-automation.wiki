@@ -70,7 +70,7 @@ Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cyt
 | :--- |
 | Covers a wide range of analytical and visualization techniques involved in a typical pathway analysis. You will be performing functional enrichment analysis on a differential gene expression dataset that compares lung cancer biopses versus normal tissue. The enrichment analysis will be performed against Gene Ontology, as an introduction to the most common type of enrichment, commonly referred to as _GO Analysis_. This will serve as the foundation for more advanced enrichment analysis against a pathway database, which is called _Pathway Analysis_. | 
 
-## Python Notebooks and scripts
+## Python Notebooks
 | [Basic tutorials](https://py4cytoscape.readthedocs.io/en/latest/tutorials/index.html) | 
 | :--- |
 | Basic tutorials in py4cytoscape doc. |
