@@ -115,7 +115,7 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | Re-prioritizes significant single nucleotide polymorphisms (SNPs) to genes using network diffusion methods including random walk and heat diffusion. |
 
-| [Advanced View API (Deprecated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-view-api.ipynb) |
+| [Advanced View API](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-view-api-new.ipynb) |
 | :--- | 
 | Sample Jupyter Notebook to demonstrate how users can manipulate Cytoscape network views directly from Python code |
 
