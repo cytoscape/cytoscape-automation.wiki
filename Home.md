@@ -131,13 +131,9 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- | 
 | This case study demonstrates how to use the REST API of eXamine to study a small, annotated graph in Cytoscape |
 
-| [Automation of the PathLinker App paper Lovastatin Analysis (Deprecated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/app-pathlinker-levostatin.md) |
+| [Automation of the PathLinker App paper Lovastatin Analysis](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/automation-of-the-pathLinker-app-paper-lovastatin-analysis.ipynb) |
 | :--- | 
 | Automation of the PathLinker App paper Lovastatin Analysis |
-
-| [Use Case for "Automating the PathLinker App for Cytoscape" - F1000, 2018 (Deprecated)](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/app-pathlinker-simple.md) |
-| :--- | 
-| Use Case for "Automating the PathLinker App for Cytoscape" - F1000, 2018 |
 
 | [Cytoscape Reactome FI Example](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/app-reactomefi-example.md) |
 | :--- | 
