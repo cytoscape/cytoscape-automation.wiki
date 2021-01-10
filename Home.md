@@ -5,7 +5,7 @@
 | :--- |
 | Step-wise installation instructions leading to RCy3 vignettes |
 
-| <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Getting Started with Automation in R](https://cytoscape.github.io/cytoscape-tutorials/presentations/modules/prep-advanced-automation/index.html#/) | 
+| <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Getting Started with Automation in Python](https://py4cytoscape.readthedocs.io/en/latest/tutorials/index.html) | 
 | :--- |
 | Step-wise installation instructions leading to RCy3 vignettes |
 
