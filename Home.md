@@ -7,7 +7,7 @@
 
 | <img src="https://github.com/cytoscape/cytoscape-tutorials/blob/gh-pages/assets/images/font-awesome_4-7-0_map-marker_50_0_f17605_none.png" width="40"/>[Getting Started with Automation in Python](https://py4cytoscape.readthedocs.io/en/latest/tutorials/index.html) | 
 | :--- |
-| Step-wise installation instructions leading to RCy3 vignettes |
+| Basic tutorials in py4cytoscape doc. |
 
 Additional recommended resources for getting started include [Understanding Automation](./Trying-Automation) and the [FAQ](https://docs.google.com/document/d/1QTrT-9ylhI4OX5DkauMo2ujLIqeg3WDUDwl77KLtfVY/edit#).
 
@@ -75,10 +75,6 @@ Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cyt
 | Covers a wide range of analytical and visualization techniques involved in a typical pathway analysis. You will be performing functional enrichment analysis on a differential gene expression dataset that compares lung cancer biopses versus normal tissue. The enrichment analysis will be performed against Gene Ontology, as an introduction to the most common type of enrichment, commonly referred to as _GO Analysis_. This will serve as the foundation for more advanced enrichment analysis against a pathway database, which is called _Pathway Analysis_. | 
 
 ## Python Notebooks
-| [Basic tutorials](https://py4cytoscape.readthedocs.io/en/latest/tutorials/index.html) | 
-| :--- |
-| Basic tutorials in py4cytoscape doc. |
-
 
 Browse the links below to view Python notebooks as rendered by GitHub...
 
