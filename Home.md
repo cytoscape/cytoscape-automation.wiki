@@ -95,6 +95,14 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | Jupyter Notebook for Custom Graphics and Labels. |
 
+| [Cytoscape Ecosystem Tutorial NDEX2](https://github.com/cytoscape/cytoscape-ismb-2020/blob/master/Python/cytoscape-ecosystem-tutorial-ndex2.ipynb)
+| :--- |
+| The ndex2 package provides a convenient wrapper around the NDEx server API. NDEx networks are transfered in the CX (Cytoscape Exchange) format and ndex2 includes the NiceCX Python object to simplify the use of CX data. |
+
+| [Cytoscape Ecosystem Tutorial py4cytoscape](https://github.com/cytoscape/cytoscape-ismb-2020/blob/master/Python/cytoscape-ecosystem-tutorial-py4cytoscape.ipynb)
+| :--- |
+| py4Cytoscape is a python package that connects python to a locally running instance of the Cytoscape desktop software via CyREST. |
+
 | [Differentially expressed genes](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/differentially-expressed-genes-network-analysis.ipynb)
 | :--- |
 | This protocol describes a network analysis workflow in Cytoscape for a set of differentially expressed genes. Points covered: Retrieving relevant networks from public databases, Network functional enrichment analysis, Integration and visualization of experimental data, Exporting network visualizations. |
