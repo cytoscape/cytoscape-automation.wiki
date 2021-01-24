@@ -79,11 +79,11 @@ Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cyt
 Browse the links below to view Python notebooks as rendered by GitHub...
 
 
-| [Advanced cancer networks and data](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data-new.ipynb) | 
+| [Advanced Cancer Networks and Data](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data-new.ipynb) | 
 | :--- |
 | Python script representing a common bioinformatics workflow. |
 
-| [Affinity purification-mass spectrometry network analysis](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/affinity-purification-mass-spectrometry.ipynb) | 
+| [Affinity Purification-mass Spectrometry Network Analysis](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/affinity-purification-mass-spectrometry.ipynb) | 
 | :--- |
 | This notebook describes how to use data from an affinity purification-mass spectrometry experiment to generate relevant interaction networks, enriching the networks with information from public resources, analyzing the networks and creating effective visualizations. |
 
@@ -103,15 +103,15 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | py4Cytoscape is a python package that connects python to a locally running instance of the Cytoscape desktop software via CyREST. |
 
-| [Differentially expressed genes](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/differentially-expressed-genes-network-analysis.ipynb)
+| [Differentially Expressed Genes](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/differentially-expressed-genes-network-analysis.ipynb)
 | :--- |
 | This protocol describes a network analysis workflow in Cytoscape for a set of differentially expressed genes. Points covered: Retrieving relevant networks from public databases, Network functional enrichment analysis, Integration and visualization of experimental data, Exporting network visualizations. |
 
-| [Filtering networks](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/filtering-networks.ipynb)
+| [Filtering Networks](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/filtering-networks.ipynb)
 | :--- |
 | Points covered: Select a set of nodes based on node degree and attribute filters. Create a subnetwork based on selected nodes. Hide a set of nodes based on filters. |
 
-| [Identifier mapping](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/identifier-mapping.ipynb)
+| [Identifier Mapping](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/identifier-mapping.ipynb)
 | :--- |
 | This vignette will show you how to map or translate identifiers from one database (e.g., Ensembl) to another (e.g, Entrez Gene). This is a common requirement for data analysis. |
 
@@ -127,7 +127,7 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- | 
 | Sample Jupyter Notebook to demonstrate how users can manipulate Cytoscape network views directly from Python code |
 
-| [Copycat layout via CyRest](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/app-copycat-example.md) |
+| [Copycat Layout via CyRest](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/app-copycat-example.md) |
 | :--- | 
 | Python notebook with instructions and sample code for calling copycat layout through Cytoscape CyREST endpoints |
 
@@ -139,7 +139,7 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- | 
 | This case study demonstrates how to use the REST API of eXamine to study a small, annotated graph in Cytoscape |
 
-| [Automation of the PathLinker App paper Lovastatin Analysis](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/automation-of-the-pathLinker-app-paper-lovastatin-analysis.ipynb) |
+| [Automation of the PathLinker App Paper Lovastatin Analysis](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/automation-of-the-pathLinker-app-paper-lovastatin-analysis.ipynb) |
 | :--- | 
 | Automation of the PathLinker App paper Lovastatin Analysis |
 
