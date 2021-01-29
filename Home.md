@@ -155,14 +155,6 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | Jupyter Notebook for Saving Results |
 
-| [scNetViz Use Case #1](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/scNetViz_use_case_1.ipynb)
-| :--- |
-| Jupyter Notebook for scNetViz Use Case #1 |
-
-| [scNetViz Use Case #2](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/scNetViz_use_case_2.ipynb)
-| :--- |
-| Jupyter Notebook for scNetViz Use Case #2 |
-
 | [WikiPathways and py4cytoscape](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/wikiPathways-and-py4cytoscape.ipynb)
 | :--- |
 | py4cytoscape leverages the WikiPathways API to communicate between Python and WikiPathways, allowing any pathway to be queried, interrogated and downloaded in both data and image formats.  |
