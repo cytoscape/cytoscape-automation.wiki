@@ -159,11 +159,11 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | Jupyter Notebook for Importing Data from Tables |
 
-| [scNetViz: Use case #1](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/scNetViz_use_case_1.ipynb)
+| [scNetViz: EMBL-EBI Single Cell Expression Atlas](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/scNetViz_use_case_1.ipynb)
 | :--- |
 | In this example, we will browse a single cell expression atlas, explore a particular dataset, perform differential expression analysis based on provided categories, generate networks from the top genes from each category, and functionally characterize and visualize the networks. |
 
-| [scNetViz: Use case #2](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/scNetViz_use_case_2.ipynb)
+| [scNetViz: Your Own scRNA-Seq Dataset](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/scNetViz_use_case_2.ipynb)
 | :--- |
 | In this example, we will import normalized scRNA-seq data and cluster assignments from local files, generate cell plots, perform differential expression analysis based on provided categories, visualize as a combined heatmap and generate networks from the top genes from each category. |
 
