@@ -61,11 +61,11 @@ Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cyt
 | :--- |
 | Describes how to use data from an affinity purification-mass spectrometry experiment to generate relevant interaction networks, enriching the networks with information from public resources, analyzing the networks and creating effective visualizations. |
 
-| [scNetViz: EMBL-EBI Single Cell Expression Atlas](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/notebooks/use-case-1.nb.html)
+| [scNetViz: EMBL-EBI Single Cell Expression Atlas](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/use-case-1.nb.html)
 | :--- |
 | In this example, we will browse a single cell expression atlas, explore a particular dataset, perform differential expression analysis based on provided categories, generate networks from the top genes from each category, and functionally characterize and visualize the networks. |
 
-| [scNetViz: Your Own scRNA-Seq Dataset](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/notebooks/use-case-2.nb.html)
+| [scNetViz: Your Own scRNA-Seq Dataset](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/use-case-2.nb.html)
 | :--- |
 | In this example, we will import normalized scRNA-seq data and cluster assignments from local files, generate cell plots, perform differential expression analysis based on provided categories, visualize as a combined heatmap and generate networks from the top genes from each category. |
 
