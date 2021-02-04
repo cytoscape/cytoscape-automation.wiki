@@ -24,6 +24,24 @@ Additional recommended resources for getting started include [Understanding Auto
 | Automation in Java App Development | Using Automation to Test your app | Best practices | How to add Automation to web page |
 
 # Notebooks and Scripts
+
+## Cytoscape GUI tutorials and its automation using R or Python
+
+
+| GUI tutorial (reveal.js) | R notebook (R Markdown) | Python notebook (Jupyter Notebook) |
+| --- | --- | --- |
+| [Affinity Purification-Mass Spectrometry Network Analysis](https://cytoscape.org/cytoscape-tutorials/protocols/AP-MS-network-analysis/#/) | [link](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/AP-MS-network-analysis.nb.html) | [link](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/affinity-purification-mass-spectrometry.ipynb) |
+| [Variant Data Analysis](https://cytoscape.org/cytoscape-tutorials/protocols/variant-data-analysis/#/) | [link](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Cancer-networks-and-data.nb.html) | [link](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data.ipynb) |
+| [Differentially expressed genes](https://cytoscape.org/cytoscape-tutorials/protocols/differentially-expressed-genes/#/) | [link](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/R/notebooks/Differentially-expressed-genes.Rmd) | [link](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/differentially-expressed-genes-network-analysis.ipynb) |
+| [WikiPathways App](https://cytoscape.github.io/cytoscape-tutorials/protocols/wikipathways-app/#/) | [link](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/rWikiPathways-and-RCy3.nb.html) | [link](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/wikiPathways-and-py4cytoscape.ipynb) |
+| [Basic data visualization](https://cytoscape.github.io/cytoscape-tutorials/protocols/basic-data-visualization/#/) | [link](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/basic-data-visualization.nb.html) | [link](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-data-visualization.ipynb) |
+| [Filtering by Selection](https://cytoscape.github.io/cytoscape-tutorials/protocols/filtering-by-selection/#/) | [link](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Filtering-Networks.nb.html) | [link](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/filtering-networks.ipynb) |
+| [Identifier mapping](https://cytoscape.org/cytoscape-tutorials/protocols/identifier-mapping/#/) | [link](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Identifier-mapping.nb.html) | [link](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/identifier-mapping.ipynb) |
+| [Import network from table](https://cytoscape.org/cytoscape-tutorials/protocols/importing-network-from-table/#/) | [link](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/ImportNetworkFromTable.nb.html) | [link](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/importing-network-from-table.ipynb) |
+| [Importing data from table](https://cytoscape.org/cytoscape-tutorials/protocols/importing-data-from-tables/#/) | [link](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Importing-data.nb.html) | [link](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/importing-data-from-tables.ipynb) |
+| [Loading networks](https://cytoscape.org/cytoscape-tutorials/protocols/loading-networks/#/) | [link](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/loading-networks.nb.html) | [link](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/loading-networks.ipynb) |
+
+
 ## R Notebooks and scripts
 Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cytoscape-automation/for-scripters/R/notebooks/index.html) to view HTML versions or download Rmd files for local usage. Brief descriptions and links are also provided below...
 
