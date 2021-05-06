@@ -205,10 +205,18 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- | 
 | Jupyter Notebook for Loading Networks |
 
+| [Loading Networks](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/loading-networks.ipynb) |
+| :--- | 
+| Jupyter Notebook for Loading Networks |
+
+| [Jupyter Bridge Basic](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/jupyter-bridge-basic.ipynb) |
+| :--- | 
+| Jupyter Notebook for Jupyter Bridge Basic Tutorial |
+
 ## JavaScript
-| [JavaScript basic workflow](https://github.com/cytoscape/cytoscape-automation/tree/master/for-scripters/JavaScript/basic-workflow) | 
+| [JavaScript basic workflow](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/jupyter-bridge-workflow.ipynb) | 
 | :--- |
-| A basic sample script to automate a Cytoscape workflow using cyRest and node.js | 
+| Jupyter Notebook for Jupyter Bridge Workflow Tutorial| 
 
 # For App Developers
 ## Java
