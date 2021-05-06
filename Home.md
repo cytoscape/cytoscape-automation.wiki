@@ -205,9 +205,9 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- | 
 | Jupyter Notebook for Loading Networks |
 
-| [Loading Networks](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/loading-networks.ipynb) |
+| [Jupyter Bridge Workflow Example](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/jupyter-bridge-workflow.ipynb) |
 | :--- | 
-| Jupyter Notebook for Loading Networks |
+| Jupyter Notebook for Jupyter Bridge Workflow Example |
 
 | [Jupyter Bridge Basic](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/jupyter-bridge-basic.ipynb) |
 | :--- | 
