@@ -68,7 +68,7 @@ Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cyt
 
 | [Jupyter Bridge](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/jupyter-bridge-rcy3.nb.html)
 | :--- |
-| Jupyter Bridge basic tutorial.|
+| Jupyter Bridge basic tutorial|
 
 ### Workshops and Use Cases
 | [Cytoscape Automation with RCy3 ](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/230_Isserlin_RCy3_intro.nb.html) |
