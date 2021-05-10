@@ -66,6 +66,10 @@ Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cyt
 | :--- |
 | Cytoscape and NDEx | 
 
+| [Jupyter Bridge](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/jupyter-bridge-rcy3.nb.html)
+| :--- |
+| Jupyter Bridge basic tutorial.|
+
 ### Workshops and Use Cases
 | [Cytoscape Automation with RCy3 ](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/230_Isserlin_RCy3_intro.nb.html) |
 | :--- |
@@ -87,9 +91,6 @@ Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cyt
 | :--- |
 | In this example, we will import normalized scRNA-seq data and cluster assignments from local files, generate cell plots, perform differential expression analysis based on provided categories, visualize as a combined heatmap and generate networks from the top genes from each category. |
 
-| [Jupyter Bridge](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/jupyter-bridge-rcy3.nb.html)
-| :--- |
-| Jupyter Bridge basic tutorial.|
 
 ### External Links
 | [Extending DEG Networks with CyTargetLinker](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/R/UseCase2/Usecase2_DEGs_Pathway_Network.Rmd) | 
