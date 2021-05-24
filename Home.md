@@ -43,7 +43,7 @@ Additional recommended resources for getting started include [Understanding Auto
 
 
 ## R Notebooks and scripts
-Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.github.io/cytoscape-automation/for-scripters/R/notebooks/index.html) to view HTML versions or download Rmd files for local usage. Brief descriptions and links are also provided below...
+Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/index.html) to view HTML versions or download Rmd files for local usage. Brief descriptions and links are also provided below...
 
 ### Training Vignettes
 | [Overview of RCy3](http://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/Overview-of-RCy3.nb.html) | 
