@@ -219,7 +219,7 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | Jupyter Notebook for Jupyter Bridge Basic Tutorial |
 
 ## JavaScript
-| [js4cytoscape](https://github.com/cytoscape/js4cytoscape) | 
+[js4cytoscape](https://github.com/cytoscape/js4cytoscape): JavaScript library for calling Cytoscape Automation via CyREST
 
 
 # For App Developers
