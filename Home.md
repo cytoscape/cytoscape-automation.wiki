@@ -219,9 +219,8 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | Jupyter Notebook for Jupyter Bridge Basic Tutorial |
 
 ## JavaScript
-| [JavaScript basic workflow](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/jupyter-bridge-workflow.ipynb) | 
-| :--- |
-| Jupyter Notebook for Jupyter Bridge Workflow Tutorial| 
+| [js4cytoscape](https://github.com/cytoscape/js4cytoscape) | 
+
 
 # For App Developers
 ## Java
