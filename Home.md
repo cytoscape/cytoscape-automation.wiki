@@ -118,7 +118,7 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | This notebook describes how to use data from an affinity purification-mass spectrometry experiment to generate relevant interaction networks, enriching the networks with information from public resources, analyzing the networks and creating effective visualizations. |
 
-| [Basic Data Visualization](https://github.com/nrnb/gsod2019_kozo_nishida/blob/master/ipynb/Python/basic-data-visualization.ipynb)
+| [Basic Data Visualization](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/basic-data-visualization.ipynb)
 | :--- |
 | Jupyter Notebook for Basic Data Visualization. |
 
@@ -182,7 +182,7 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- | 
 | This example demonstrates a workflow using ReactomeFIViz CyREST API to perform a comparison pathway and network analysis for TCGA BRCA (breast invasive carcinoma) and OV (ovarian serous cystadenocarcinoma) mutation data |
 
-| [Importing Data from Tables](https://github.com/nrnb/gsod2019_kozo_nishida/blob/master/ipynb/Python/Importing_data.ipynb)
+| [Importing Data from Tables](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/importing-data-from-tables.ipynb)
 | :--- |
 | Jupyter Notebook for Importing Data from Tables |
 
