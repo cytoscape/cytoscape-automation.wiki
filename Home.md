@@ -110,7 +110,7 @@ Visit the collection of [Cytoscape Rmd Notebooks](http://cytoscape.org/cytoscape
 Browse the links below to view Python notebooks as rendered by GitHub...
 
 
-| [Advanced Cancer Networks and Data](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data-new.ipynb) | 
+| [Advanced Cancer Networks and Data](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-cancer-networks-and-data.ipynb) | 
 | :--- |
 | Python script representing a common bioinformatics workflow. |
 
@@ -158,7 +158,7 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | Cytoscape includes many automatic layout algorithms, for organizing the network visually. All available layout algorithms are listed in the Layout menu, including any layout aglorithms loaded by apps. This tutorial will describe how to apply a layout to your network, give a few examples of commonly used layout algorithms, and describe how layout algorithm parameters can be adjusted. |
 
-| [Advanced View API](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-view-api-new.ipynb) |
+| [Advanced View API](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/advanced-view-api.ipynb) |
 | :--- | 
 | Sample Jupyter Notebook to demonstrate how users can manipulate Cytoscape network views directly from Python code |
 
