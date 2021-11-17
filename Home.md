@@ -202,10 +202,6 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- |
 | py4cytoscape leverages the WikiPathways API to communicate between Python and WikiPathways, allowing any pathway to be queried, interrogated and downloaded in both data and image formats.  |
 
-| [Visualizing Expression Data](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/visualizing-expression-data.ipynb)
-| :--- |
-| The most common use of expression data in Cytoscape is to set the visual attributes of the nodes in a network according to expression data. This creates a powerful visualization, portraying functional relation and experimental response at the same time.   |
-
 | [Loading Networks](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/loading-networks.ipynb) |
 | :--- | 
 | Jupyter Notebook for Loading Networks |
