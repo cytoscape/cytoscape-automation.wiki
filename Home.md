@@ -214,6 +214,14 @@ Browse the links below to view Python notebooks as rendered by GitHub...
 | :--- | 
 | Jupyter Notebook for Jupyter Bridge Basic Tutorial |
 
+| [WikiPathways Data Visualization Basic](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/wikipathway-data-visualization-basic.ipynb) |
+| :--- | 
+| WikiPathways is a database of biological pathways maintained by and for the scientific community. Each pathway model in the database is annotated with database identfiers, which can be used for computation and data visualization. This workflow describes pathway import and data visualization. |
+
+| [WikiPathways Data Visualization Advanced](https://github.com/cytoscape/cytoscape-automation/blob/master/for-scripters/Python/wikipathway-data-visualization-advanced.ipynb) |
+| :--- | 
+| This workflow describes how to work with multiple WikiPathways pathways in Cytoscape, specifically how to visualize multiple data points on a set of pathways of interest. This analysis assumes that we already have a list of pathways of interest. This list could come from enrichment analysis, but could also be a list of pathways of interest from prior knowledge. |
+
 ## JavaScript
 [js4cytoscape](https://github.com/cytoscape/js4cytoscape): JavaScript library for calling Cytoscape Automation via CyREST
 
